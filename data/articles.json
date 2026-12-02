@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:43:57.347Z",
+  "generatedAt": "2026-12-02T05:41:14.532Z",
   "site": {
     "name": "Buzău365",
     "nameEmphasis": "365",
@@ -159,14 +159,14 @@
     }
   ],
   "counts": {
-    "local": 16,
+    "local": 15,
     "politica": 5,
-    "administratie": 14,
-    "economie": 3,
-    "comunitate": 5,
+    "administratie": 7,
+    "economie": 2,
+    "comunitate": 1,
     "national": 30,
     "sport": 12,
-    "diverse": 35
+    "diverse": 32
   },
   "sources": [
     {
@@ -177,20 +177,20 @@
     },
     {
       "feed": "Buzău Media",
-      "ok": true,
-      "kept": 15,
-      "error": null
+      "ok": false,
+      "kept": 0,
+      "error": "fetch failed"
     },
     {
       "feed": "Știri de Buzău",
       "ok": true,
-      "kept": 24,
+      "kept": 25,
       "error": null
     },
     {
       "feed": "Știri din Surse",
       "ok": true,
-      "kept": 10,
+      "kept": 9,
       "error": null
     },
     {
@@ -214,7 +214,7 @@
     {
       "feed": "Observatorul Buzoian",
       "ok": true,
-      "kept": 8,
+      "kept": 7,
       "error": null
     },
     {
@@ -231,9 +231,9 @@
     },
     {
       "feed": "DC News",
-      "ok": true,
-      "kept": 25,
-      "error": null
+      "ok": false,
+      "kept": 0,
+      "error": "HTTP 525"
     },
     {
       "feed": "Antena 3",
@@ -244,13 +244,13 @@
     {
       "feed": "HotNews",
       "ok": true,
-      "kept": 19,
+      "kept": 20,
       "error": null
     },
     {
       "feed": "Recorder",
       "ok": true,
-      "kept": 2,
+      "kept": 3,
       "error": null
     },
     {
@@ -274,42 +274,376 @@
   ],
   "articles": [
     {
-      "id": "2-600-de-portii-de-fasole-oferite-gratuit-buzoienilor-de-ziua-nationala-a-romani",
-      "title": "2.600 de porții de fasole, oferite gratuit buzoienilor de Ziua Națională a României. Spectacol folcloric în Parcul „I.C. Brătianu”",
-      "summary": "Buzoienii sunt invitați astăzi, 1 Decembrie 2026, să sărbătorească Ziua Națională a României în Parcul Centrului Muzeal „I.C. Brătianu”, unde Consiliul Județean Buzău a pregătit o masă tradițională și un spectacol…",
-      "link": "https://stiridinsursebuzau.ro/2-600-de-portii-de-fasole-oferite-gratuit-buzoienilor-de-ziua-nationala-a-romaniei-spectacol-folcloric-in-parcul-i-c-bratianu/",
-      "source": "Știri din Surse",
+      "id": "buzaul-a-sarbatorit-ziua-nationala-cu-parada-militara-spectacol-si-traditionala-",
+      "title": "Buzăul a sărbătorit Ziua Națională cu parada militară, spectacol și tradiționala fasole cu ciolan | GALERII FOTO",
+      "summary": "",
+      "link": "https://www.observatorulbuzoian.ro/buzaul-a-sarbatorit-ziua-nationala-cu-parada-militara-spectacol-si-traditionala-fasole-cu-ciolan-galerii-foto/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=buzaul-a-sarbatorit-ziua-nationala-cu-parada-militara-spectacol-si-traditionala-fasole-cu-ciolan-galerii-foto",
+      "source": "Observatorul Buzoian",
       "scope": "local",
       "bucket": "buzau",
-      "section": "administratie",
-      "image": "https://stiridinsursebuzau.ro/wp-content/uploads/2026/02/ChatGPT-Image-10-feb.-2026-22_24_01.png",
-      "publishedAt": "2026-12-01T04:20:09.000Z",
+      "section": "diverse",
+      "image": "https://www.observatorulbuzoian.ro/wp-content/uploads/2026/12/Ziua-Nationala-a-Romaniei-11-630x420.jpg",
+      "publishedAt": "2026-12-01T13:56:43.000Z",
       "promoted": false,
-      "coverage": 3,
+      "coverage": 2,
       "alsoIn": [
-        "Buzău Media",
-        "Știri de Buzău"
+        "Șansa News"
       ],
       "variants": [
         {
-          "source": "Știri din Surse",
-          "title": "2.600 de porții de fasole, oferite gratuit buzoienilor de Ziua Națională a României. Spectacol folcloric în Parcul „I.C. Brătianu”",
-          "link": "https://stiridinsursebuzau.ro/2-600-de-portii-de-fasole-oferite-gratuit-buzoienilor-de-ziua-nationala-a-romaniei-spectacol-folcloric-in-parcul-i-c-bratianu/",
-          "publishedAt": "2026-12-01T04:20:09.000Z"
+          "source": "Observatorul Buzoian",
+          "title": "Buzăul a sărbătorit Ziua Națională cu parada militară, spectacol și tradiționala fasole cu ciolan | GALERII FOTO",
+          "link": "https://www.observatorulbuzoian.ro/buzaul-a-sarbatorit-ziua-nationala-cu-parada-militara-spectacol-si-traditionala-fasole-cu-ciolan-galerii-foto/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=buzaul-a-sarbatorit-ziua-nationala-cu-parada-militara-spectacol-si-traditionala-fasole-cu-ciolan-galerii-foto",
+          "publishedAt": "2026-12-01T13:56:43.000Z"
         },
         {
-          "source": "Buzău Media",
-          "title": "Consiliul Județean Buzău: INVITAȚIE!",
-          "link": "https://buzaumedia.ro/stiri-buzau/consiliul-judetean-buzau-invitatie/",
-          "publishedAt": "2026-11-30T13:14:49.000Z"
+          "source": "Șansa News",
+          "title": "De la paradă, la masă! Mii de buzoieni, la coadă pentru tradiționala fasole cu ciolan, de Ziua Națională (foto&video)",
+          "link": "https://sansanews.ro/de-la-parada-la-masa-mii-de-buzoieni-la-coada-pentru-traditionala-fasole-cu-ciolan-de-ziua-nationala-fotovideo/",
+          "publishedAt": "2026-12-01T11:32:35.000Z"
+        },
+        {
+          "source": "Șansa News",
+          "title": "Buzăul sărbătorește Ziua Națională: paradă militară, fasole și spectacole! Unde vor avea loc manifestările de 1 Decembrie",
+          "link": "https://sansanews.ro/buzaul-sarbatoreste-ziua-nationala-parada-militara-fasole-si-spectacole-unde-vor-avea-loc-manifestarile-de-1-decembrie/",
+          "publishedAt": "2026-12-01T07:38:06.000Z"
+        }
+      ]
+    },
+    {
+      "id": "indolenta-autoritatii-locale-transforma-copacii-si-stalpii-in-bombe-cu-ceas-opin",
+      "title": "Indolența autorității locale transformă copacii și stâlpii în bombe cu ceas",
+      "summary": "Unul dintre cele mai grave incidente petrecute în ultimii ani în muncipiul Buzău – dar trecut la capitolul „și altele” atât de autoritatea locală, cât și de instituțiile cu atribuțiuni în a ancheta și a stabilii…",
+      "link": "https://opiniabuzau.ro/indolenta-autoritatii-locale-transforma-copacii-si-stalpii-in-bombe-cu-ceas/",
+      "source": "Opinia Buzău",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "diverse",
+      "image": "",
+      "publishedAt": "2026-12-01T22:12:15.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "cinci-primarii-buzoiene-cheltuie-anual-pentru-salarii-mai-mult-decat-le-intra-in",
+      "title": "Cinci primării buzoiene cheltuie anual pentru salarii mai mult decât le intră în visterie",
+      "summary": "În contextul dezbaterilor pe marginea proiectelor pentru aplicarea unei noi reforme admnistrative, analizele legate de modul în care administrațiile publice – municipii, orașe, comune -, colectează, dar mai ales cum și…",
+      "link": "https://opiniabuzau.ro/cinci-primarii-buzoiene-cheltuie-anual-pentru-salarii-mai-mult-decat-le-intra-in-visterie/",
+      "source": "Opinia Buzău",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "economie",
+      "image": "",
+      "publishedAt": "2026-12-01T22:11:24.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "investitorii-israelieni-de-la-hagag-isi-extind-reteaua-de-gaze-si-intra-puternic",
+      "title": "Investitorii israelieni de la Hagag își extind rețeaua de gaze și intră puternic pe piața din România. Buzăul, pe lista județelor vizate",
+      "summary": "Hagag Energy, platforma de investiții în domeniul energetic a grupului internațional Hagag Europe, își extinde activitatea pe piața gazelor naturale din România, iar Buzăul se numără printre județele vizate de…",
+      "link": "https://opiniabuzau.ro/investitorii-israelieni-de-la-hagag-isi-extind-reteaua-de-gaze-si-intra-puternic-pe-piata-din-romania-buzaul-pe-lista-judetelor-vizate/",
+      "source": "Opinia Buzău",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "diverse",
+      "image": "",
+      "publishedAt": "2026-12-01T22:10:00.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "rm-sarat-prima-intalnire-cu-mediul-de-afaceri-pe-tema-organizarii-parcului-indus",
+      "title": "Rm. Sărat: Prima întâlnire cu mediul de afaceri pe tema organizării Parcului Industrial A7 „Slam Râmnic”",
+      "summary": "Primarul municipiului Râmnicu Sărat, Sorin Cîrjan, a organizat o întâlnire de lucru, la care a invitat, alături de specialiști din administrația locală și colaboratori din cadrul Consiliului Județean, reprezentanți din…",
+      "link": "https://opiniabuzau.ro/rm-sarat-prima-intalnire-cu-mediul-de-afaceri-pe-tema-organizarii-parcului-industrial-a7-slam-ramnic/",
+      "source": "Opinia Buzău",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "local",
+      "image": "",
+      "publishedAt": "2026-12-01T22:09:22.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "spalatoria-nufarul-de-aur-pentru-rusia-opinia-buzau",
+      "title": "Spălătoria „Nufărul de AUR” pentru Rusia",
+      "summary": "Așa-zisul Raport privind anularea alegerilor din 2024, redactat de deputata Laura Gherasim (nu în numele Comisiei pentru cercetarea abuzurilor, corupției și pentru petiții din care face parte, cum vor să inducă ideea…",
+      "link": "https://opiniabuzau.ro/spalatoria-nufarul-de-aur-pentru-rusia/",
+      "source": "Opinia Buzău",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "politica",
+      "image": "",
+      "publishedAt": "2026-12-01T22:08:30.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "hc-buzau-a-plecat-cu-o-victorie-din-europa-craciunescu-zidul-din-poarta-lupilor-",
+      "title": "HC Buzău a plecat cu o victorie din Europa! Crăciunescu, zidul din poarta „lupilor”",
+      "summary": "HC Buzău și-a luat rămas-bun de la EHF European League cu o victorie în deplasare. De Ziua Națională, în ultima partidă din Grupa E, vicecampioana României a trecut de portughezii de la Águas Santas Milaneza cu 28-25…",
+      "link": "https://www.campusbuzau.ro/hc-buzau-a-plecat-cu-o-victorie-din-europa-craciunescu-zidul-din-poarta-lupilor/",
+      "source": "Campus TV Buzău",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "diverse",
+      "image": "",
+      "publishedAt": "2026-12-01T21:44:17.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "bucatari-asiatici-au-pregatit-un-ospat-romanesc-de-ziua-nationala-fasole-cu-ciol",
+      "title": "Bucătari asiatici au pregătit un ospăț românesc de Ziua Națională. Fasole cu ciolan, varză călită și berbecuț la proțap",
+      "summary": "Articolul Bucătari asiatici au pregătit un ospăț românesc de Ziua Națională. Fasole cu ciolan, varză călită și berbecuț la proțap se poate citi integral pe Stiri de Buzau . Bucătarii asiatici de la Garden Restaurant din…",
+      "link": "https://stiridebuzau.ro/bucatari-asiatici-au-pregatit-un-ospat-romanesc-de-ziua-nationala-fasole-cu-ciolan-varza-calita-si-berbecut-la-protap/",
+      "source": "Știri de Buzău",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "diverse",
+      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/vlcsnap-2026-12-01-16h45m12s094-300x169.png",
+      "publishedAt": "2026-12-01T19:06:17.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "frigul-nu-le-a-taiat-pofta-de-fasole-mii-de-buzoieni-la-masa-de-1-decembrie-stir",
+      "title": "Frigul nu le-a tăiat pofta de fasole! Mii de buzoieni, la masa de 1 Decembrie",
+      "summary": "Articolul Frigul nu le-a tăiat pofta de fasole! Mii de buzoieni, la masa de 1 Decembrie se poate citi integral pe Stiri de Buzau . După parada militară de Ziua Națională, mii de buzoieni au luat drumul Parcului…",
+      "link": "https://stiridebuzau.ro/frigul-nu-le-a-taiat-pofta-de-fasole-mii-de-buzoieni-la-masa-de-1-decembrie/",
+      "source": "Știri de Buzău",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "diverse",
+      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/fasoll-4-300x169.png",
+      "publishedAt": "2026-12-01T19:05:48.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": [],
+      "variants": [
+        {
+          "source": "Știri de Buzău",
+          "title": "Frigul nu le-a tăiat pofta de fasole! Mii de buzoieni, la masa de 1 Decembrie",
+          "link": "https://stiridebuzau.ro/frigul-nu-le-a-taiat-pofta-de-fasole-mii-de-buzoieni-la-masa-de-1-decembrie/",
+          "publishedAt": "2026-12-01T19:05:48.000Z"
         },
         {
           "source": "Știri de Buzău",
-          "title": "Fasole cu ciolan și spectacol folcloric de 1 Decembrie, în Parcul Brătianu din Buzău. Peste 2.000 de porții pregătite pentru buzoieni",
-          "link": "https://stiridebuzau.ro/fasole-cu-ciolan-si-spectacol-folcloric-de-1-decembrie-in-parcul-bratianu-din-buzau-peste-2-000-de-portii-pregatite-pentru-buzoieni/",
-          "publishedAt": "2026-11-30T10:23:52.000Z"
+          "title": "Mii de buzoieni au înfruntat frigul pentru parada de 1 Decembrie. Peste 450 de militari au defilat pe Calea Eroilor",
+          "link": "https://stiridebuzau.ro/mii-de-buzoieni-au-infruntat-frigul-pentru-parada-de-1-decembrie-peste-450-de-militari-au-defilat-pe-calea-eroilor/",
+          "publishedAt": "2026-12-01T19:01:32.000Z"
+        },
+        {
+          "source": "Știri de Buzău",
+          "title": "Ceremonie militară și defilare de Ziua Națională, la Buzău. Programul manifestărilor de 1 Decembrie",
+          "link": "https://stiridebuzau.ro/ceremonie-militara-si-defilare-de-ziua-nationala-la-buzau-programul-manifestarilor-de-1-decembrie/",
+          "publishedAt": "2026-11-30T10:07:52.000Z"
         }
       ]
+    },
+    {
+      "id": "traiasca-romania-buzoienii-au-sarbatorit-ziua-nationala-campus-tv-buzau",
+      "title": "Trăiască România! Buzoienii au sărbătorit Ziua Națională",
+      "summary": "Câteva mii de buzoieni au fost prezenți astăzi pe Calea Eroilor pentru a asista la ceremoniile dedicate Zilei Naționale. Parada militară, așteptată cu nerăbdare de toți cei prezenți, a fost impresionantă, chiar dacă…",
+      "link": "https://www.campusbuzau.ro/traiasca-romania-buzoienii-au-sarbatorit-ziua-nationala/",
+      "source": "Campus TV Buzău",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "diverse",
+      "image": "",
+      "publishedAt": "2026-12-01T16:04:00.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "intre-mandria-nationala-si-grijile-cotidiene-de-ziua-nationala-buzoienii-au-vorb",
+      "title": "Între mândria națională și grijile cotidiene. De Ziua Națională, buzoienii au vorbit despre România",
+      "summary": "Un sondaj realizat de INSCOP Research, la solicitarea platformei de știri Informat.ro, arată că peste 85% dintre români se declară mândri de naționalitatea lor. Cu toate acestea, doar 44,4% dintre respondenți consideră…",
+      "link": "https://www.campusbuzau.ro/intre-mandria-nationala-si-grijile-cotidiene-de-ziua-nationala-buzoienii-au-vorbit-despre-romania/",
+      "source": "Campus TV Buzău",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "diverse",
+      "image": "",
+      "publishedAt": "2026-12-01T16:03:00.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "la-multi-ani-romania-sa-vina-fasolea-campus-tv-buzau",
+      "title": "La Mulți Ani, România! Să vină fasolea!",
+      "summary": "2.100 de porții de fasole, de post dar și de dulce, au fost pregătite pen tru buzoienii care au sărbătorit Ziua Naționala în incinta Complexului “I.C Brătianu”. Pofticioșii au înfruntat frigul și au stat civilizat la…",
+      "link": "https://www.campusbuzau.ro/la-multi-ani-romania-sa-vina-fasolea/",
+      "source": "Campus TV Buzău",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "diverse",
+      "image": "https://www.campusbuzau.ro/wp-content/uploads/2026/12/vlcsnap-2026-12-01-16h39m14s441-1024x576.png",
+      "publishedAt": "2026-12-01T16:02:00.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "gerul-nu-i-a-tinut-acasa-peste-2-000-de-buzoieni-la-parada-de-1-decembrie-campus",
+      "title": "Gerul nu i-a ținut acasă! Peste 2.000 de buzoieni, la parada de 1 Decembrie",
+      "summary": "În ciuda temperaturilor scăzute, peste 2.000 de buzoieni au asistat astăzi la parada militară organizată pe Calea Eroilor cu ocazia Zilei Naționale a României. Ceremonialul militar și religios organizat de Instituția…",
+      "link": "https://www.campusbuzau.ro/gerul-nu-i-a-tinut-acasa-peste-2000-de-buzoieni-la-parada-de-1-decembrie/",
+      "source": "Campus TV Buzău",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "diverse",
+      "image": "https://www.campusbuzau.ro/wp-content/uploads/2026/12/toma-drapel.jpg",
+      "publishedAt": "2026-12-01T16:01:00.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "inspectorii-dsvsa-vor-confisca-produsele-din-carne-vandute-ilegal-pe-facebook-co",
+      "title": "Inspectorii DSVSA vor confisca produsele din carne vândute ilegal pe Facebook. Controale înainte de Crăciun, inclusiv prin metoda „clientului misterios”",
+      "summary": "Persoanele care vând carne de porc, cârnați, tobă, caltaboși sau alte preparate tradiționale obținute în gospodăriile proprii, fără documentele sanitar-veterinare necesare, riscă amenzi și confiscarea produselor…",
+      "link": "https://stiridinsursebuzau.ro/inspectorii-dsvsa-vor-confisca-produsele-din-carne-vandute-ilegal-pe-facebook-controale-inainte-de-craciun-inclusiv-prin-metoda-clientului-misterios/",
+      "source": "Știri din Surse",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "diverse",
+      "image": "https://stiridinsursebuzau.ro/wp-content/uploads/2026/02/ChatGPT-Image-10-feb.-2026-22_24_01.png",
+      "publishedAt": "2026-12-01T14:08:30.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "gigant-alimentar-preia-o-fabrica-noua-in-buzau-la-pietroasele-tranzactie-de-pest",
+      "title": "Gigant alimentar preia o fabrică nouă în Buzău, la Pietroasele. Tranzacție de peste 30 de milioane de euro",
+      "summary": "Grupul Cris-Tim Family Holding a finalizat achiziția principalului său competitor pe segmentul de mâncăruri gata preparate, compania Via Trend Ready Meals, împreună cu subsidiara acesteia, Snack 4U Concept, cel mai mare…",
+      "link": "https://sansanews.ro/gigant-alimentar-preia-o-fabrica-noua-in-buzau-la-pietroasele-tranzactie-de-peste-30-de-milioane-de-euro/",
+      "source": "Șansa News",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "economie",
+      "image": "https://sansanews.ro/wp-content/uploads/2026/12/Snack4U_-30-1024x683-1024x683.jpg",
+      "publishedAt": "2026-12-01T14:06:20.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "deputatul-oana-matache-mesaj-de-ziua-nationala-cinste-inaintasilor-buzaului-stir",
+      "title": "Deputatul Oana Matache, mesaj de Ziua Națională: „Cinste înaintașilor Buzăului!”",
+      "summary": "Deputatul PSD de Buzău, Oana Matache, a transmis, cu prilejul Zilei Naționale a României, un mesaj dedicat eroilor buzoieni și personalităților istorice care au contribuit la înfăptuirea Marii Uniri de la 1918…",
+      "link": "https://stiridinsursebuzau.ro/deputatul-oana-matache-mesaj-de-ziua-nationala-cinste-inaintasilor-buzaului/",
+      "source": "Știri din Surse",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "politica",
+      "image": "https://stiridinsursebuzau.ro/wp-content/uploads/2026/02/ChatGPT-Image-10-feb.-2026-22_24_01.png",
+      "publishedAt": "2026-12-01T14:01:21.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "senatorul-tepelus-a-defilat-cu-tehnica-din-dotare-observatorul-buzoian",
+      "title": "Senatorul Țepeluș a defilat cu tehnica din dotare",
+      "summary": "https://www.observatorulbuzoian.ro/feed/ Anul acesta, de Ziua Națională, buzoienii au văzut pe Calea Eroilor doar câteva plutoane de militari, fără niciun blindat sau camion. Probabil, la prețurile actuale, nici Armata…",
+      "link": "https://www.observatorulbuzoian.ro/senatorul-tepelus-a-defilat-cu-tehnica-din-dotare/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=senatorul-tepelus-a-defilat-cu-tehnica-din-dotare",
+      "source": "Observatorul Buzoian",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "diverse",
+      "image": "",
+      "publishedAt": "2026-12-01T13:53:50.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "1-decembrie-ziua-care-uneste-toti-romanii-la-multi-ani-romania-foto-video-sansa-",
+      "title": "1 Decembrie, ziua care unește toți românii! La mulți ani, România! (foto+video)",
+      "summary": "Gerul nu i-a împiedicat pe buzoieni să participe la festivitățile de Ziua Națională a României. Circa 2.000 de buzoieni au ales să iasă din casă și să meargă pe Calea Eroilor, pentru a asista la manifestările dedicate…",
+      "link": "https://sansanews.ro/1-decembrie-ziua-care-uneste-toti-romanii-la-multi-ani-romania-fotovideo/",
+      "source": "Șansa News",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "diverse",
+      "image": "https://sansanews.ro/wp-content/uploads/2026/12/1-decembrie-pe-Calea-Eroilor-1024x473.jpeg",
+      "publishedAt": "2026-12-01T10:25:58.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "comasarea-comunelor-din-buzau-un-demers-dificil-putini-primari-sunt-convinsi-de-",
+      "title": "Comasarea comunelor din Buzău, un demers dificil. Puțini primari sunt convinși de avantajele reorganizării",
+      "summary": "Articolul Comasarea comunelor din Buzău, un demers dificil. Puțini primari sunt convinși de avantajele reorganizării se poate citi integral pe Stiri de Buzau . Reorganizarea administrativă voluntară a comunelor din…",
+      "link": "https://stiridebuzau.ro/comasarea-comunelor-din-buzau-un-demers-dificil-putini-primari-sunt-convinsi-de-avantajele-reorganizarii/",
+      "source": "Știri de Buzău",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "politica",
+      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/11/vlcsnap-2026-11-27-09h07m57s137-300x169.png",
+      "publishedAt": "2026-12-01T08:46:22.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "frig-de-iarna-la-manifestarile-de-1-decembrie-sute-de-oameni-sunt-asteptati-la-p",
+      "title": "Frig de iarnă la manifestările de 1 Decembrie. Sute de oameni sunt așteptați la paradă",
+      "summary": "Articolul Frig de iarnă la manifestările de 1 Decembrie. Sute de oameni sunt așteptați la paradă se poate citi integral pe Stiri de Buzau . Vremea rece nu îi ține pe buzoieni departe de manifestările dedicate Zilei…",
+      "link": "https://stiridebuzau.ro/frig-de-iarna-la-manifestarile-de-1-decembrie-sute-de-oameni-sunt-asteptati-la-parada/",
+      "source": "Știri de Buzău",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "diverse",
+      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/11/parada-ziua-nat-1-300x169.png",
+      "publishedAt": "2026-12-01T08:44:16.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "retelele-de-apa-si-canalizare-din-judetul-buzau-monitorizate-de-la-distanta-lucr",
+      "title": "Rețelele de apă și canalizare din județul Buzău, monitorizate de la distanță. Lucrările, aproape de finalizare",
+      "summary": "Articolul Rețelele de apă și canalizare din județul Buzău, monitorizate de la distanță. Lucrările, aproape de finalizare se poate citi integral pe Stiri de Buzau . Noul sistem prin care rețelele de apă și canalizare din…",
+      "link": "https://stiridebuzau.ro/retelele-de-apa-si-canalizare-din-judetul-buzau-monitorizate-de-la-distanta-lucrarile-aproape-de-finalizare/",
+      "source": "Știri de Buzău",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "local",
+      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/Screenshot_20261201-225245_WhatsApp-300x173.jpg",
+      "publishedAt": "2026-12-01T08:29:16.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "p-cum-alegem-finisaje-care-rezista-la-apa-murdarie-si-trafic-intens-sansa-news",
+      "title": "(P) Cum alegem finisaje care rezistă la apă, murdărie și trafic intens",
+      "summary": "Într-o locuință folosită zilnic, pardoselile și pereții sunt expuși constant la umezeală, pete și uzură. Holul adună murdăria adusă de afară, bucătăria este expusă stropilor, iar camerele intens circulate necesită…",
+      "link": "https://sansanews.ro/p-cum-alegem-finisaje-care-rezista-la-apa-murdarie-si-trafic-intens/",
+      "source": "Șansa News",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "local",
+      "image": "https://sansanews.ro/wp-content/uploads/2025/07/Anuntul-Buzoian-mic-1024x523.jpg",
+      "publishedAt": "2026-12-01T08:23:22.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
     },
     {
       "id": "cum-sa-te-imbraci-la-parada-de-1-decembrie-din-buzau-sfaturile-nu-vin-din-zona-d",
@@ -327,6 +661,37 @@
       "alsoIn": []
     },
     {
+      "id": "2-600-de-portii-de-fasole-oferite-gratuit-buzoienilor-de-ziua-nationala-a-romani",
+      "title": "2.600 de porții de fasole, oferite gratuit buzoienilor de Ziua Națională a României. Spectacol folcloric în Parcul „I.C. Brătianu”",
+      "summary": "Buzoienii sunt invitați astăzi, 1 Decembrie 2026, să sărbătorească Ziua Națională a României în Parcul Centrului Muzeal „I.C. Brătianu”, unde Consiliul Județean Buzău a pregătit o masă tradițională și un spectacol…",
+      "link": "https://stiridinsursebuzau.ro/2-600-de-portii-de-fasole-oferite-gratuit-buzoienilor-de-ziua-nationala-a-romaniei-spectacol-folcloric-in-parcul-i-c-bratianu/",
+      "source": "Știri din Surse",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "administratie",
+      "image": "https://stiridinsursebuzau.ro/wp-content/uploads/2026/02/ChatGPT-Image-10-feb.-2026-22_24_01.png",
+      "publishedAt": "2026-12-01T04:20:09.000Z",
+      "promoted": false,
+      "coverage": 2,
+      "alsoIn": [
+        "Știri de Buzău"
+      ],
+      "variants": [
+        {
+          "source": "Știri din Surse",
+          "title": "2.600 de porții de fasole, oferite gratuit buzoienilor de Ziua Națională a României. Spectacol folcloric în Parcul „I.C. Brătianu”",
+          "link": "https://stiridinsursebuzau.ro/2-600-de-portii-de-fasole-oferite-gratuit-buzoienilor-de-ziua-nationala-a-romaniei-spectacol-folcloric-in-parcul-i-c-bratianu/",
+          "publishedAt": "2026-12-01T04:20:09.000Z"
+        },
+        {
+          "source": "Știri de Buzău",
+          "title": "Fasole cu ciolan și spectacol folcloric de 1 Decembrie, în Parcul Brătianu din Buzău. Peste 2.000 de porții pregătite pentru buzoieni",
+          "link": "https://stiridebuzau.ro/fasole-cu-ciolan-si-spectacol-folcloric-de-1-decembrie-in-parcul-bratianu-din-buzau-peste-2-000-de-portii-pregatite-pentru-buzoieni/",
+          "publishedAt": "2026-11-30T10:23:52.000Z"
+        }
+      ]
+    },
+    {
       "id": "ziua-nationala-a-romaniei-sarbatorita-astazi-la-buzau-parada-militara-pe-calea-e",
       "title": "Ziua Națională a României, sărbătorită astăzi la Buzău. Paradă militară pe Calea Eroilor, fără tehnică de luptă",
       "summary": "Buzoienii sunt invitați astăzi, marți, 1 Decembrie 2026, să participe la manifestările dedicate Zilei Naționale a României, organizate pe Calea Eroilor din municipiul Buzău. Ceremonia militară și religioasă va începe la…",
@@ -337,21 +702,6 @@
       "section": "diverse",
       "image": "https://stiridinsursebuzau.ro/wp-content/uploads/2026/02/ChatGPT-Image-10-feb.-2026-22_24_01.png",
       "publishedAt": "2026-12-01T04:00:24.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "1-decembrie-2026-opinia-buzau",
-      "title": "1 decembrie 2026",
-      "summary": "Biserica Ortodoxă îi pomenește pe Sfântul Proroc Naum și pe Cuviosul Filaret Milostivul, iar Biserica Romano-Catolică îi comemorează pe Sfânta Florenţa, pustnică, pe Sfântul Rudolf, preot martir, și pe Sfântul Nahum…",
-      "link": "https://opiniabuzau.ro/1-decembrie-2026/",
-      "source": "Opinia Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "comunitate",
-      "image": "",
-      "publishedAt": "2026-11-30T22:01:05.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
@@ -402,21 +752,6 @@
       "alsoIn": []
     },
     {
-      "id": "teleskop-aduce-la-buzau-dezbaterea-despre-formarea-viitorilor-profesionisti-opin",
-      "title": "„Teleskop” aduce la Buzău dezbaterea despre formarea viitorilor profesioniști",
-      "summary": "Viitorul profesional al tinerilor și rolul educației în formarea unor specialiști bine pregătiți vor fi temele unei dezbateri organizate luni, 7 decembrie, la Buzău. Evenimentul, intitulat „E nevoie de un plan (de țară)…",
-      "link": "https://opiniabuzau.ro/teleskop-aduce-la-buzau-dezbaterea-despre-formarea-viitorilor-profesionisti/",
-      "source": "Opinia Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "",
-      "publishedAt": "2026-11-30T11:00:24.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
       "id": "atentie-soferi-restrictii-de-trafic-in-zona-caii-eroilor-de-1-decembrie-stiri-de",
       "title": "Atenție, șoferi! Restricții de trafic în zona Căii Eroilor, de 1 Decembrie",
       "summary": "Articolul Atenție, șoferi! Restricții de trafic în zona Căii Eroilor, de 1 Decembrie se poate citi integral pe Stiri de Buzau . Pentru buna desfășurare a evenimentului, circulația rutieră va fi restricționată luni, 1…",
@@ -427,21 +762,6 @@
       "section": "local",
       "image": "https://stiridebuzau.ro/wp-content/uploads/2026/11/parada-ziua-nat-2-300x169.png",
       "publishedAt": "2026-11-30T10:12:29.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "ceremonie-militara-si-defilare-de-ziua-nationala-la-buzau-programul-manifestaril",
-      "title": "Ceremonie militară și defilare de Ziua Națională, la Buzău. Programul manifestărilor de 1 Decembrie",
-      "summary": "Articolul Ceremonie militară și defilare de Ziua Națională, la Buzău. Programul manifestărilor de 1 Decembrie se poate citi integral pe Stiri de Buzau . Buzoienii sunt invitați să sărbătorească Ziua Națională a României…",
-      "link": "https://stiridebuzau.ro/ceremonie-militara-si-defilare-de-ziua-nationala-la-buzau-programul-manifestarilor-de-1-decembrie/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "comunitate",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2024/11/repetitie-parada-3-300x168.jpg",
-      "publishedAt": "2026-11-30T10:07:52.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
@@ -462,21 +782,6 @@
       "alsoIn": []
     },
     {
-      "id": "foto-biblioteca-vie-la-economic-20-de-profesionisti-12-domenii-si-15-ani-de-expe",
-      "title": "FOTO / „Biblioteca Vie”, la „Economic”: 20 de profesioniști, 12 domenii și 15 ani de experiență",
-      "summary": "Peste 120 de elevi și 20 de profesioniști au participat la cea de-a XV-a ediție a proiectului „Biblioteca Vie”, o inițiativă devenită reper în activitățile de consiliere și orientare în carieră desfășurate la Colegiul…",
-      "link": "https://opiniabuzau.ro/foto-biblioteca-vie-la-economic-20-de-profesionisti-12-domenii-si-15-ani-de-experienta/",
-      "source": "Opinia Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "comunitate",
-      "image": "",
-      "publishedAt": "2026-11-30T10:00:58.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
       "id": "fasolea-de-1-decembrie-a-ajuns-un-preparat-costisitor-cat-platesc-buzoienii-pent",
       "title": "Fasolea de 1 Decembrie a ajuns un preparat costisitor. Cât plătesc buzoienii pentru o oală cu afumătură",
       "summary": "Articolul Fasolea de 1 Decembrie a ajuns un preparat costisitor. Cât plătesc buzoienii pentru o oală cu afumătură se poate citi integral pe Stiri de Buzau . Fasolea cu afumătură, preparatul nelipsit de pe mesele…",
@@ -487,21 +792,6 @@
       "section": "administratie",
       "image": "https://stiridebuzau.ro/wp-content/uploads/2026/11/fasole-e1796029580906-300x189.png",
       "publishedAt": "2026-11-30T09:06:34.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "stoica-ii-indeamna-pe-primari-sa-mearga-din-poarta-n-poarta-si-sa-discute-cu-cet",
-      "title": "Stoica îi îndeamnă pe primari să meargă „din poartă-n poartă” şi să discute cu cetăţenii",
-      "summary": "Ministrul Dezvoltării, Alexandru Stoica, consideră că reforma administrativă „nu se face din pix, din birou”, ci „stând de vorbă deschis cu oamenii care trăiesc zi de zi în aceste comunităţi”. El mai spune că „nu intrăm…",
-      "link": "https://opiniabuzau.ro/stoica-ii-indeamna-pe-primari-sa-mearga-din-poarta-n-poarta-si-sa-discute-cu-cetatenii/",
-      "source": "Opinia Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "",
-      "publishedAt": "2026-11-30T09:00:58.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
@@ -532,81 +822,6 @@
       "section": "local",
       "image": "https://sansanews.ro/wp-content/uploads/2021/11/antrenament-parada-2-1024x683.jpg",
       "publishedAt": "2026-11-30T08:55:13.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "buzoienii-vor-putea-circula-gratuit-cu-autobuzele-in-fiecare-zi-de-vineri-buzau-",
-      "title": "Buzoienii vor putea circula gratuit cu autobuzele în fiecare zi de vineri!",
-      "summary": "Buzoienii ar putea circula gratuit cu autobuzele Trans Bus în fiecare zi de vineri a săptămânii. Cel puțin asta intenționează Primăria Buzău, prin implemetarea proiectului Vinerea Verde, care va permite locuitorilor…",
-      "link": "https://buzaumedia.ro/stiri-buzau/fwd-buzoienii-vor-putea-circula-gratuit-cu-autobuzele-in-fiecare-zi-de-vineri/",
-      "source": "Buzău Media",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "local",
-      "image": "https://buzaumedia.ro/wp-content/uploads/2026/11/vinerea.jpg",
-      "publishedAt": "2026-11-30T08:04:17.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "recolte-bogate-in-acest-an-la-buzau-buzau-media",
-      "title": "Recolte bogate, în acest an, la Buzău!",
-      "summary": "Ploile din primăvară au salvat anul agricol, în județul Buzău. Este anunțul reprezentanților Direcției Agricole, care precizează că fermierii buzoieni au obținut recolte semnificativ mai bune, decât cele din ultimii doi…",
-      "link": "https://buzaumedia.ro/stiri-buzau/fwd-recolte-bogate-in-acest-an-la-buzau/",
-      "source": "Buzău Media",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://buzaumedia.ro/wp-content/uploads/2026/11/culturi.jpg",
-      "publishedAt": "2026-11-30T08:04:07.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "si-in-acest-an-parada-fara-tehnica-militara-la-buzau-de-ziua-nationala-buzau-med",
-      "title": "Și în acest an, paradă fără tehnică militară, la Buzău, de Ziua Națională!",
-      "summary": "Festivitățile militare organizate, la Buzău, de Ziua Națională a României, stau și în acest an sub semnul austerității. În municipiul Buzău, parada forțelor armate din cadrul Garnizoanei Buzău se va limita doar la o…",
-      "link": "https://buzaumedia.ro/stiri-buzau/fwd-si-in-acest-an-parada-fara-tehnica-militara-la-buzau-de-ziua-nationala/",
-      "source": "Buzău Media",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://buzaumedia.ro/wp-content/uploads/2026/11/parada.jpg",
-      "publishedAt": "2026-11-30T08:03:59.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "metalul-buzau-surclasata-de-fc-bacau-pe-propriul-teren-buzau-media",
-      "title": "Metalul Buzău, surclasată de FC Bacău, pe propriul teren!",
-      "summary": "Meci de coșmar pentru Metalul Buzău, pe propriul teren, în fața celor de la FC Bacău. Buzoienii au cedat cu 1-4, după ce la pauză au condus cu 1-0. Prima repriză a fost controlată de echipa buzoiană, care a și avut cele…",
-      "link": "https://buzaumedia.ro/stiri-buzau/fwd-metalul-buzau-surclasata-de-fc-bacau-pe-propriul-teren/",
-      "source": "Buzău Media",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "comunitate",
-      "image": "https://buzaumedia.ro/wp-content/uploads/2026/11/metalul-4.jpg",
-      "publishedAt": "2026-11-30T08:03:49.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "fostul-senator-pnl-pufu-atac-la-baioneta-la-bolojan-opinia-buzau",
-      "title": "Fostul senator PNL Pufu, atac la baionetă la Bolojan",
-      "summary": "Fostul senator PNL Vlad Mircea Pufu, membru al Consiliului de Administrație al Societății Române de Radiodifuziune din partea liberalilor, lansează un atac dur la adresa președintelui PNL, Ilie Bolojan, pe care îl acuză…",
-      "link": "https://opiniabuzau.ro/fostul-senator-pnl-pufu-atac-la-baioneta-la-bolojan/",
-      "source": "Opinia Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "politica",
-      "image": "",
-      "publishedAt": "2026-11-30T08:00:51.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
@@ -701,81 +916,6 @@
       "alsoIn": []
     },
     {
-      "id": "vreme-extrema-in-judetul-buzau-buzau-media",
-      "title": "Vreme extremă în județul Buzău",
-      "summary": "Ca urmare a manifestării fenomenelor meteorologice asociate avertizării de Cod portocaliu, în ultimele 24 de ore, pompierii buzoieni au intervenit în trei misiuni pentru degajarea copacilor căzuți pe carosabil, în…",
-      "link": "https://buzaumedia.ro/stiri-buzau/vreme-extrema-in-judetul-buzau/",
-      "source": "Buzău Media",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://buzaumedia.ro/wp-content/uploads/2026/11/f42fa5b9-ee16-4562-b70c-febefbcddaba.jpg",
-      "publishedAt": "2026-11-29T09:40:24.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "decembrie-aduce-la-buzau-magia-sarbatorilor-si-numeroase-evenimente-pentru-toate",
-      "title": "Decembrie aduce la Buzău magia sărbătorilor și numeroase evenimente pentru toate vârstele!",
-      "summary": "Consiliul Județean Buzău, alături de instituțiile de cultură din subordine, vă invită să vă bucurați de spectacole de teatru, concerte de colinde, expoziții, ateliere creative, Târgul de Crăciun și întâlniri cu Moș…",
-      "link": "https://buzaumedia.ro/stiri-buzau/decembrie-aduce-la-buzau-magia-sarbatorilor-si-numeroase-evenimente-pentru-toate-varstele/",
-      "source": "Buzău Media",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "administratie",
-      "image": "https://buzaumedia.ro/wp-content/uploads/2026/11/920702662_1475243928083655_2985378046725801532_n.jpg",
-      "publishedAt": "2026-11-29T09:35:45.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "victor-negrescu-succesul-unei-guvernari-se-masoara-si-in-bunastarea-oamenilor-nu",
-      "title": "Victor Negrescu: Succesul unei guvernări se măsoară și în bunăstarea oamenilor, nu doar în tabelele Ministerului Finanțelor",
-      "summary": "Victor Negrescu: Cum relansăm economia românească? Este una dintre temele pe care le-am abordat în cadrul Nouvelle Europe Forum 2030, organizat de Camera de Comerț, Industrie și Agricultură Franceză în România (CCIFER)…",
-      "link": "https://buzaumedia.ro/stiri-buzau/succesul-unei-guvernari-se-masoara-si-in-bunastarea-oamenilor-nu-doar-in-tabelele-ministerului-finantelor/",
-      "source": "Buzău Media",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "economie",
-      "image": "https://ci3.googleusercontent.com/meips/ADKq_NYyEpnSZcnMiF-SlNq29IRx3iGn1dsQptFO3zW2iNKx8fVQD8LGZeYNe9lIHjxWSgRU4uRxvCx1S2lMgLdTSc7VxGVYQBe3HWpJiqd3qKcNu3cPEITA1A=s0-d-e1-ft#https://static.xx.fbcdn.net/images/emoji.php/v9/t33/1/16/2705.png",
-      "publishedAt": "2026-11-29T09:25:28.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "elev-buzoian-de-clasa-a-ix-a-admis-deja-la-facultate-buzau-media",
-      "title": "Elev buzoian, de clasa a IX-a, admis deja la facultate!",
-      "summary": "Performanță de excepție pentru un elev de clasa a IX-a, de la Colegiul Național „Bogdan Petriceicu Hasdeu” din Buzău. Este vorba despre Ianis Stanciu, care a fost admis deja la facultate, după ce a câștigat premiul I la…",
-      "link": "https://buzaumedia.ro/stiri-buzau/elev-buzoian-de-clasa-a-ix-a-admis-deja-la-facultate/",
-      "source": "Buzău Media",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://buzaumedia.ro/wp-content/uploads/2026/11/admis.jpg",
-      "publishedAt": "2026-11-29T09:13:48.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "gara-veche-din-ramnicu-sarat-va-deveni-centru-de-educatie-buzau-media",
-      "title": "Gara veche din Râmnicu Sărat va deveni centru de educație!",
-      "summary": "Imobilul în care a funcționat Gara veche din Râmnicu Sărat va intra într-un amplu proces de reabilitare. Clădirea a fost construită după planurile marelui inginer constructor Anghel Saligny și se află de ani buni într-o…",
-      "link": "https://buzaumedia.ro/stiri-buzau/gara-veche-din-ramnicu-sarat-va-deveni-centru-de-educatie/",
-      "source": "Buzău Media",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://buzaumedia.ro/wp-content/uploads/2026/11/gara.jpg",
-      "publishedAt": "2026-11-29T09:12:18.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
       "id": "rafale-de-pana-la-120-km-h-in-judetul-buzau-doua-comune-sub-cod-portocaliu-sansa",
       "title": "Rafale de până la 120 km/h în județul Buzău! Două comune, sub Cod portocaliu",
       "summary": "Vântul continuă să sufle cu putere în județul Buzău, iar în zona de munte va atinge la rafală 120 de kilometri pe oră. Meteorologii au emis un Cod portocaliu de vânt pentru Mânzălești și Bisoca. „Se vor semnala…",
@@ -791,23 +931,8 @@
       "alsoIn": []
     },
     {
-      "id": "cum-se-circula-in-buzau-14-utilaje-actioneaza-pe-drumurile-nationale-si-pe-a7-sa",
-      "title": "Cum se circulă în Buzău? 14 utilaje acționează pe drumurile naționale și pe A7",
-      "summary": "Temperaturile negative de peste noaptea au ținut în alertă drumarii. Potrivit Direcției Regionale De Drumuri și Poduri Buzău, în ultimele ore s-a intervenit preventiv pe drumurile naționale și pe Autostrada Moldovei. În…",
-      "link": "https://sansanews.ro/cum-se-circula-in-buzau-14-utilaje-actioneaza-pe-drumurile-nationale-si-pe-a7/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://sansanews.ro/wp-content/uploads/2026/11/932700647_1837683077570297_8800595525405562423_n-576x1024.jpg",
-      "publishedAt": "2026-11-29T07:10:01.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "cu-emotii-dar-cu-punctele-in-buzunar-campus-tv-buzau",
-      "title": "Cu emoții, dar cu punctele în buzunar!",
+      "id": "cu-emotii-dar-cu-punctele-in-buzunar-hc-buzau-trece-de-minaur-baia-mare-campus-t",
+      "title": "Cu emoții, dar cu punctele în buzunar! HC Buzău trece de Minaur Baia Mare",
       "summary": "Minaur Baia Mare a venit sâmbătă la Buzău de pe locul al doilea, cu pretenții și cu gândul la puncte. Numai că la Sala Romeo Iamandi „lupii” au avut alte planuri. HC Buzău a câștigat cu 37-35, după un meci în care a…",
       "link": "https://www.campusbuzau.ro/cu-emotii-dar-cu-punctele-in-buzunar/",
       "source": "Campus TV Buzău",
@@ -836,21 +961,6 @@
       "alsoIn": []
     },
     {
-      "id": "noapte-cu-vant-puternic-in-buzau-judetul-a-trecut-de-la-cod-galben-la-cod-portoc",
-      "title": "Noapte cu vânt puternic în Buzău! Județul a trecut de la Cod Galben la Cod Portocaliu (video)",
-      "summary": "După câteva ore în care s-a aflat sub avertizare Cod Galben, județul Buzău a intrat, începând cu ora 00:15, sub Cod Portocaliu de vânt puternic. Avertizarea este valabilă până la ora 04:00. Potrivit meteorologilor, în…",
-      "link": "https://sansanews.ro/noapte-cu-vant-puternic-in-buzau-judetul-a-trecut-de-la-cod-galben-la-cod-portocaliu/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://sansanews.ro/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-22.52.32-768x1024.jpeg",
-      "publishedAt": "2026-11-28T22:35:09.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
       "id": "momente-de-panica-la-buzau-un-stalp-s-a-prabusit-peste-o-masina-oprita-la-semafo",
       "title": "Momente de panică la Buzău. Un stâlp s-a prăbușit peste o mașină oprită la semafor",
       "summary": "Articolul Momente de panică la Buzău. Un stâlp s-a prăbușit peste o mașină oprită la semafor se poate citi integral pe Stiri de Buzau . Un incident care putea avea urmări grave s-a produs în municipiul Buzău, unde un…",
@@ -861,52 +971,6 @@
       "section": "diverse",
       "image": "https://stiridebuzau.ro/wp-content/uploads/2026/11/935256091_1880296013856730_3816065939247287695_n-225x300.jpg",
       "publishedAt": "2026-11-28T21:51:40.000Z",
-      "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "Șansa News"
-      ],
-      "variants": [
-        {
-          "source": "Știri de Buzău",
-          "title": "Momente de panică la Buzău. Un stâlp s-a prăbușit peste o mașină oprită la semafor",
-          "link": "https://stiridebuzau.ro/momente-de-panica-la-buzau-un-stalp-s-a-prabusit-peste-o-masina-oprita-la-semafor/",
-          "publishedAt": "2026-11-28T21:51:40.000Z"
-        },
-        {
-          "source": "Șansa News",
-          "title": "Copac prăbușit peste un stâlp, iar acesta peste o mașină oprită la semafor. Buzăul, sub cod galben de vânt",
-          "link": "https://sansanews.ro/copac-prabusit-peste-un-stalp-iar-acesta-peste-o-masina-oprita-la-semafor-buzaul-sub-cod-galben-de-vant/",
-          "publishedAt": "2026-11-28T20:56:38.000Z"
-        }
-      ]
-    },
-    {
-      "id": "primaria-siriu-informare-buzau-media",
-      "title": "Primăria Siriu: INFORMARE",
-      "summary": "Călătorești cu autobuzul sau autocarul în România? Planifică-ți călătoria cu ajutorul aplicației „Mersul interjudețean al autobuzelor”! Autoritatea Rutieră Română – A.R.R. pune la dispoziția publicului călător o…",
-      "link": "https://buzaumedia.ro/stiri-buzau/primaria-siriu-informare-20/",
-      "source": "Buzău Media",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "local",
-      "image": "",
-      "publishedAt": "2026-11-28T19:24:56.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "constantin-toma-angajament-respectat-pe-strada-frasinet-se-circula-din-nou-norma",
-      "title": "Constantin Toma: Angajament respectat: pe strada Frăsinet se circulă din nou normal!",
-      "summary": "Dragi buzoieni, Am redeschis circulația pe strada Frăsinet înainte de 1 Decembrie, așa cum ne-am angajat. Am fost pe teren împreună cu Dan Cuza, directorul general al Urbis, să vedem la fața locului rezultatele muncii…",
-      "link": "https://buzaumedia.ro/stiri-buzau/constantin-toma-angajament-respectat-pe-strada-frasinet-se-circula-din-nou-normal/",
-      "source": "Buzău Media",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "local",
-      "image": "",
-      "publishedAt": "2026-11-28T19:24:50.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
@@ -922,66 +986,6 @@
       "section": "diverse",
       "image": "https://www.campusbuzau.ro/wp-content/uploads/2026/11/8c88fe5c-a398-4201-a128-338384dd6715-1024x461.jpg",
       "publishedAt": "2026-11-28T12:09:51.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "atentionari-meteorologice-cod-galben-de-ninsori-viscol-si-intensificari-ale-vant",
-      "title": "ATENȚIONĂRI METEOROLOGICE – COD GALBEN DE NINSORI, VISCOL ȘI INTENSIFICĂRI ALE VÂNTULUI",
-      "summary": "Administrația Națională de Meteorologie a emis noi informări și atenționări meteorologice, valabile în perioada 28–29 noiembrie 2026. INFORMARE METEOROLOGICĂ : 28 noiembrie, ora 10:00 – 29 noiembrie, ora 20:00 Ninsori…",
-      "link": "https://buzaumedia.ro/stiri-buzau/atentionari-meteorologice-cod-galben-de-ninsori-viscol-si-intensificari-ale-vantului/",
-      "source": "Buzău Media",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/25aa.png",
-      "publishedAt": "2026-11-28T09:00:41.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "primaria-gura-teghii-invitatie-buzau-media",
-      "title": "Primăria Gura Teghii: INVITAȚIE!",
-      "summary": "Primăria Gura teghii: Vă invităm cu drag să sărbătorim împreună Ziua Națională a României, pe 1 Decembrie, în piața din Gura Teghii, începând cu ora 11:00. Elevii Școlii „Pamfil Georgian” au pregătit un program…",
-      "link": "https://buzaumedia.ro/stiri-buzau/primaria-gura-teghii-invitatie/",
-      "source": "Buzău Media",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "local",
-      "image": "https://buzaumedia.ro/wp-content/uploads/2026/11/912218633_4787767731454262_3960307247351858870_n.jpg",
-      "publishedAt": "2026-11-28T08:52:12.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "centura-vernesti-pusa-in-asteptare-pana-gaseste-finantare-cj-buzau-anunta-alta-i",
-      "title": "Centura Vernești, pusă în așteptare. Până găsește finanțare, CJ Buzău anunță altă investiție în zonă",
-      "summary": "Centura comunei Vernești, un proiect menit să decongestioneze traficul pe DN10, rămâne, deocamdată, la stadiul de plan. Deși autoritățile au ajuns la un acord în privința traseului viitoarei șosele ocolitoare…",
-      "link": "https://sansanews.ro/centura-vernesti-pusa-in-asteptare-pana-gaseste-finantare-cj-buzau-anunta-alta-investitie-in-zona/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "economie",
-      "image": "https://sansanews.ro/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-19.58.05-1024x576.jpeg",
-      "publishedAt": "2026-11-28T08:35:00.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "vant-puternic-si-frig-in-judetul-buzau-meteorologii-au-emis-cod-galben-sansa-new",
-      "title": "Vânt puternic și frig în județul Buzău! Meteorologii au emis cod galben",
-      "summary": "Vremea s-a răcit accentuat și în județul Buzău, iar meteorologii au emis mai multe avertizări de cod galben ce vizează toate județele din sud-estul țării, inclusiv județul nostru. O avertizare meteorologică a intrat în…",
-      "link": "https://sansanews.ro/vant-puternic-si-frig-in-judetul-buzau-meteorologii-au-emis-cod-galben/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://sansanews.ro/wp-content/uploads/2020/01/cod-galben-de-vant-puternic.jpg",
-      "publishedAt": "2026-11-28T06:24:52.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
@@ -1109,36 +1113,6 @@
       ]
     },
     {
-      "id": "proiecte-respinse-unele-dintre-ele-vor-fi-rediscutate-intr-o-sedinta-viitoare-ca",
-      "title": "Proiecte respinse. Unele dintre ele vor fi rediscutate într-o ședință viitoare.",
-      "summary": "Unul dintre cele trei proiecte ale opoziției a fost retras de inițiatori încă de la început iar celelalte două au fost respinse prin vot. Unsprezece consilieri au considerat că nu este necesară montarea unor sisteme de…",
-      "link": "https://www.campusbuzau.ro/proiecte-respinse-unele-dintre-ele-vor-fi-rediscutate-intr-o-sedinta-viitoare/",
-      "source": "Campus TV Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "administratie",
-      "image": "",
-      "publishedAt": "2026-11-27T17:41:00.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "meci-de-care-pe-care-cu-minaur-maine-dupa-amiaza-la-sala-sporturilor-campus-tv-b",
-      "title": "Meci de “care pe care”, cu Minaur. Mâine după-amiază, la Sala Sporturilor",
-      "summary": "Dacă aventura europeană e aproape încheiată pentru HC, cursa din campionat continuă. Mâine, “lupii” primesc vizita celor de la Minaur, pentru un meci care pe care, al cărui rezultat va influența sigur parcursul către…",
-      "link": "https://www.campusbuzau.ro/meci-de-care-pe-care-cu-minaur-maine-dupa-amiaza-la-sala-sporturilor/",
-      "source": "Campus TV Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "",
-      "publishedAt": "2026-11-27T17:40:00.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
       "id": "la-70-de-ani-s-a-apucat-de-furat-biciclete-a-dat-lovitura-in-curti-si-scari-de-b",
       "title": "La 70 de ani, s-a apucat de furat biciclete! A dat lovitura în curți și scări de bloc",
       "summary": "Articolul La 70 de ani, s-a apucat de furat biciclete! A dat lovitura în curți și scări de bloc se poate citi integral pe Stiri de Buzau . Un buzoian de 70 de ani a ajuns în arestul poliției, după ce ar fi furat cinci…",
@@ -1185,21 +1159,6 @@
       ]
     },
     {
-      "id": "video-parcul-industrial-din-rm-sarat-oportunitatea-din-zona-a7-buzau-media",
-      "title": "VIDEO Parcul Industrial din Rm. Sărat, oportunitatea din zona A7",
-      "summary": "",
-      "link": "https://buzaumedia.ro/stiri-buzau/video-parcul-industrial-din-rm-sarat-oportunitatea-din-zona-a7/",
-      "source": "Buzău Media",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "",
-      "publishedAt": "2026-11-27T15:50:51.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
       "id": "florica-refuza-comasarea-cu-mihailesti-localnicii-au-o-contraoferta-ca-primaria-",
       "title": "Florica refuză comasarea cu Mihăilești. Localnicii au o contraofertă, ca primăria să rămână la ei",
       "summary": "Articolul Florica refuză comasarea cu Mihăilești. Localnicii au o contraofertă, ca primăria să rămână la ei se poate citi integral pe Stiri de Buzau . Locuitorii comunei Florica din județul Buzău se opun unei eventuale…",
@@ -1225,67 +1184,6 @@
       "section": "diverse",
       "image": "https://stiridebuzau.ro/wp-content/uploads/2026/11/vlcsnap-2026-11-27-08h28m44s668-300x169.png",
       "publishedAt": "2026-11-27T06:29:29.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "comasarea-comunelor-greu-de-acceptat-cei-mai-multi-primari-buzoieni-contesta-ref",
-      "title": "Comasarea comunelor, greu de acceptat. Cei mai mulți primari buzoieni contestă reforma propusă de Guvern",
-      "summary": "Consiliul Județean Buzău a organizat astăzi o întâlnire cu primarii din județ pentru a discuta aplicarea reformei administrative și comasarea voluntară a comunelor. La eveniment au participat ministrul Dezvoltării…",
-      "link": "https://www.campusbuzau.ro/comasarea-comunelor-greu-de-acceptat-cei-mai-multi-primari-buzoieni-contesta-reforma-propusa-de-guvern/",
-      "source": "Campus TV Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "politica",
-      "image": "https://www.campusbuzau.ro/wp-content/uploads/2026/11/primar-florica-zaharia-ion.jpg",
-      "publishedAt": "2026-11-26T17:47:00.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "taxe-locale-mai-mici-din-2027-psd-buzau-pregateste-reducerea-impozitelor-locale-",
-      "title": "Taxe locale mai mici, din 2027? PSD Buzău pregătește reducerea impozitelor locale",
-      "summary": "Locuitorii municipiului Buzău ar putea plăti, anul viitor, impozite locale mai mici decât în 2026. Grupul consilierilor locali ai PSD anunță că va propune un amendament la proiectul inițiat de primarul Constantin Toma…",
-      "link": "https://www.campusbuzau.ro/taxe-locale-mai-mici-din-2027-psd-buzau-pregateste-reducerea-impozitelor-locale/",
-      "source": "Campus TV Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "economie",
-      "image": "https://www.campusbuzau.ro/wp-content/uploads/2026/10/CLM-30-septembrie-2026-1024x594.jpg",
-      "publishedAt": "2026-11-26T17:45:00.000Z",
-      "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "Știri de Buzău"
-      ],
-      "variants": [
-        {
-          "source": "Campus TV Buzău",
-          "title": "Taxe locale mai mici, din 2027? PSD Buzău pregătește reducerea impozitelor locale",
-          "link": "https://www.campusbuzau.ro/taxe-locale-mai-mici-din-2027-psd-buzau-pregateste-reducerea-impozitelor-locale/",
-          "publishedAt": "2026-11-26T17:45:00.000Z"
-        },
-        {
-          "source": "Știri de Buzău",
-          "title": "PSD, inițiativă pentru reducerea impozitelor locale în municipiul Buzău",
-          "link": "https://stiridebuzau.ro/psd-initiativa-pentru-reducerea-impozitelor-locale-in-municipiul-buzau/",
-          "publishedAt": "2026-11-26T16:44:35.000Z"
-        }
-      ]
-    },
-    {
-      "id": "anul-11-un-brad-de-la-posta-calnau-a-fost-montat-in-piata-daciei-campus-tv-buzau",
-      "title": "Anul 11. Un brad de la Poșta Câlnău a fost montat în Piața Daciei",
-      "summary": "Doi brazi frumoşi au ajuns anul acesta în Municipiul Buzău, dăruiți de doi buzoieni cu suflet mare. Unul a fost instalat în faţa Primăriei iar celălalt la Obelisc şi vor fi împodobiţi mai devreme, pentru Ziua Naţională…",
-      "link": "https://www.campusbuzau.ro/anul-11-un-brad-de-la-posta-calnau-a-fost-montat-in-piata-daciei/",
-      "source": "Campus TV Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "local",
-      "image": "",
-      "publishedAt": "2026-11-26T17:44:00.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
@@ -1321,6 +1219,21 @@
       "alsoIn": []
     },
     {
+      "id": "psd-initiativa-pentru-reducerea-impozitelor-locale-in-municipiul-buzau-stiri-de-",
+      "title": "PSD, inițiativă pentru reducerea impozitelor locale în municipiul Buzău",
+      "summary": "Articolul PSD, inițiativă pentru reducerea impozitelor locale în municipiul Buzău se poate citi integral pe Stiri de Buzau . Locuitorii municipiului Buzău ar putea plăti, anul viitor, impozite locale mai mici decât în…",
+      "link": "https://stiridebuzau.ro/psd-initiativa-pentru-reducerea-impozitelor-locale-in-municipiul-buzau/",
+      "source": "Știri de Buzău",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "local",
+      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/11/Screenshot_20261127-033051_Gallery-300x169.jpg",
+      "publishedAt": "2026-11-26T16:44:35.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
       "id": "an-agricol-bun-recolte-peste-asteptari-in-buzau-dupa-doi-ani-de-seceta-pedologic",
       "title": "An agricol bun. Recolte peste aşteptări în Buzău, după doi ani de secetă pedologică",
       "summary": "Articolul An agricol bun. Recolte peste aşteptări în Buzău, după doi ani de secetă pedologică se poate citi integral pe Stiri de Buzau . În acest an, majoritatea culturilor agricole, cu excepția celei de porumb, au…",
@@ -1334,35 +1247,6 @@
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
-    },
-    {
-      "id": "transbus-program-special-de-transport-de-sfantul-andrei-si-ziua-nationala-a-roma",
-      "title": "Transbus, program special de transport de Sfântul Andrei și Ziua Națională a României",
-      "summary": "Articolul Transbus, program special de transport de Sfântul Andrei și Ziua Națională a României se poate citi integral pe Stiri de Buzau . Compania de transport în comun Trans Bus S.A. din Buzău informează călătorii că…",
-      "link": "https://stiridebuzau.ro/transbus-program-special-de-transport-de-sfantul-andrei-si-ziua-nationala-a-romaniei/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2024/05/Trans-Bus-b-300x171.jpg",
-      "publishedAt": "2026-11-26T15:29:13.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": [],
-      "variants": [
-        {
-          "source": "Știri de Buzău",
-          "title": "Transbus, program special de transport de Sfântul Andrei și Ziua Națională a României",
-          "link": "https://stiridebuzau.ro/transbus-program-special-de-transport-de-sfantul-andrei-si-ziua-nationala-a-romaniei/",
-          "publishedAt": "2026-11-26T15:29:13.000Z"
-        },
-        {
-          "source": "Știri de Buzău",
-          "title": "Trans Bus, anunț privind modificarea traseelor 9 și 9B, de la 28 noiembrie",
-          "link": "https://stiridebuzau.ro/trans-bus-anunt-privind-modificarea-traseelor-9-si-9b-de-la-28-noiembrie/",
-          "publishedAt": "2026-11-26T12:20:47.000Z"
-        }
-      ]
     },
     {
       "id": "black-friday-la-happy-cinema-buzau-bilete-de-9-lei-vineri-27-noiembrie-observato",
@@ -1390,51 +1274,6 @@
       "section": "diverse",
       "image": "https://www.observatorulbuzoian.ro/wp-content/uploads/2026/11/Alexandru-Stoica-1-629x420.jpg",
       "publishedAt": "2026-11-26T14:22:15.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "buzaul-intra-in-atmosfera-sarbatorilor-concerte-spectacole-pentru-copii-si-revel",
-      "title": "Buzăul intră în atmosfera sărbătorilor. Concerte, spectacole pentru copii și Revelion în aer liber",
-      "summary": "Articolul Buzăul intră în atmosfera sărbătorilor. Concerte, spectacole pentru copii și Revelion în aer liber se poate citi integral pe Stiri de Buzau . Municipiul Buzău se pregătește pentru sărbătorile de iarnă cu mai…",
-      "link": "https://stiridebuzau.ro/buzaul-intra-in-atmosfera-sarbatorilor-concerte-spectacole-pentru-copii-si-revelion-in-aer-liber/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2025/12/revelion2026_n-300x200.jpg",
-      "publishedAt": "2026-11-26T09:26:42.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "autoritatile-obligate-sa-investeasca-in-adaposturi-de-protectie-civila-deputatul",
-      "title": "Autoritățile, obligate să investească în adăposturi de protecție civilă. Deputatul USR Marius Alecsandru, inițiatorul proiectului",
-      "summary": "Articolul Autoritățile, obligate să investească în adăposturi de protecție civilă. Deputatul USR Marius Alecsandru, inițiatorul proiectului se poate citi integral pe Stiri de Buzau . Autoritățile publice ar putea fi…",
-      "link": "https://stiridebuzau.ro/autoritatile-obligate-sa-investeasca-in-adaposturi-de-protectie-civila-un-buzoian-printre-initiatorii-proiectului/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "politica",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/11/Screenshot_20261126-205314_ChatGPT-300x169.jpg",
-      "publishedAt": "2026-11-26T08:55:15.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "primaria-buzau-anunta-introducerea-unui-nou-proiect-de-hotarare-pe-ordinea-de-zi",
-      "title": "Primăria Buzău anunță introducerea unui nou proiect de hotărâre pe ordinea de zi a ședinței CLM din 27.11.2026",
-      "summary": "Articolul Primăria Buzău anunță introducerea unui nou proiect de hotărâre pe ordinea de zi a ședinței CLM din 27.11.2026 se poate citi integral pe Stiri de Buzau . Primăria Municipiului Buzău anunță introducerea unui…",
-      "link": "https://stiridebuzau.ro/primaria-buzau-anunta-introducerea-unui-nou-proiect-de-hotarare-pe-ordinea-de-zi-a-sedintei-clm-din-27-11-2026/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "administratie",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2023/09/Primaria-Buzau-e1757173521456-300x169.jpg",
-      "publishedAt": "2026-11-25T21:27:14.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
@@ -1485,106 +1324,16 @@
       "alsoIn": []
     },
     {
-      "id": "hc-buzau-a-pierdut-acasa-cu-granollers-34-36-in-european-league-observatorul-buz",
-      "title": "HC Buzău a pierdut acasă cu Granollers, 34-36, în European League",
-      "summary": "https://www.observatorulbuzoian.ro/feed/ HC Buzău a fost învinsă marți seară, de spaniolii de la Fraikin BM. Granollers, cu 34-36 (15-22), la Sala Sporturilor „Romeo Iamandi”. Meciul a contat pentru etapa a V-a…",
-      "link": "https://www.observatorulbuzoian.ro/hc-buzau-a-pierdut-acasa-cu-granollers-34-36-in-european-league/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=hc-buzau-a-pierdut-acasa-cu-granollers-34-36-in-european-league",
-      "source": "Observatorul Buzoian",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://www.observatorulbuzoian.ro/wp-content/uploads/2026/11/HC-Buzau-Fraikin-BM-Granollers-11-630x420.jpg",
-      "publishedAt": "2026-11-24T22:29:01.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "bugetul-judetului-buzau-ajunge-la-peste-714-milioane-de-lei-la-capitolul-cheltui",
-      "title": "Bugetul județului Buzău ajunge la peste 714 milioane de lei la capitolul cheltuieli. Un milion de lei pentru stimulentele personalului Spitalului Județean",
-      "summary": "Consiliul Județean Buzău pregătește cea de-a zecea rectificare bugetară din anul 2026. Administrația condusă de Marcel Ciolacu propune suplimentarea fondurilor destinate educației, sănătății și asistenței sociale…",
-      "link": "https://stiridinsursebuzau.ro/bugetul-judetului-buzau-ajunge-la-peste-714-milioane-de-lei-la-capitolul-cheltuieli-un-milion-de-lei-pentru-stimulentele-personalului-spitalului-judetean/",
-      "source": "Știri din Surse",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "administratie",
-      "image": "https://stiridinsursebuzau.ro/wp-content/uploads/2026/02/ChatGPT-Image-10-feb.-2026-22_24_01.png",
-      "publishedAt": "2026-11-24T20:45:27.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "premii-de-aproape-135-000-de-lei-pentru-elevii-si-profesorii-buzoieni-consiliul-",
-      "title": "Premii de aproape 135.000 de lei pentru elevii și profesorii buzoieni. Consiliul Județean Buzău pregătește Gala Performanței Școlare",
-      "summary": "Elevii buzoieni care au obținut rezultate deosebite la olimpiadele naționale și internaționale, examenele naționale și competițiile de robotică, precum și profesorii care i-au pregătit, vor fi recompensați de Consiliul…",
-      "link": "https://stiridinsursebuzau.ro/premii-de-aproape-135-000-de-lei-pentru-elevii-si-profesorii-buzoieni-consiliul-judetean-buzau-pregateste-gala-performantei-scolare/",
-      "source": "Știri din Surse",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "administratie",
-      "image": "https://stiridinsursebuzau.ro/wp-content/uploads/2026/02/ChatGPT-Image-10-feb.-2026-22_24_01.png",
-      "publishedAt": "2026-11-24T20:32:09.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "computer-tomograf-de-aproape-5-9-milioane-de-lei-pentru-spitalul-din-smeeni-cj-b",
-      "title": "Computer tomograf de aproape 5,9 milioane de lei pentru Spitalul din Smeeni. CJ Buzău va contribui cu 500.000 de lei",
-      "summary": "Spitalul de Boli Cronice Smeeni va beneficia de un computer tomograf în valoare de aproximativ 5,87 milioane de lei. Consiliul Județean Buzău intenționează să acorde un ajutor financiar de 500.000 de lei administrației…",
-      "link": "https://stiridinsursebuzau.ro/computer-tomograf-de-aproape-59-milioane-de-lei-pentru-spitalul-din-smeeni-cj-buzau-va-contribui-cu-500-000-de-lei/",
-      "source": "Știri din Surse",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "administratie",
-      "image": "https://stiridinsursebuzau.ro/wp-content/uploads/2026/02/ChatGPT-Image-10-feb.-2026-22_24_01.png",
-      "publishedAt": "2026-11-24T20:12:04.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "buzaul-de-poveste-revine-tunel-de-lumini-targ-de-craciun-colinde-si-intalniri-cu",
-      "title": "„Buzăul de Poveste” revine: tunel de lumini, Târg de Crăciun, colinde și întâlniri cu Moș Crăciun, organizate de Consiliul Județean",
-      "summary": "https://www.observatorulbuzoian.ro/feed/ Consiliul Județean Buzău a anunțat programul sărbătorilor de iarnă, organizate și în acest an sub genericul „Buzăul de Poveste”. Evenimentele sunt pregătite împreună cu Centrul…",
-      "link": "https://www.observatorulbuzoian.ro/buzaul-de-poveste-revine-tunel-de-lumini-targ-de-craciun-colinde-si-intalniri-cu-mos-craciun-organizate-de-consiliul-judetean/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=buzaul-de-poveste-revine-tunel-de-lumini-targ-de-craciun-colinde-si-intalniri-cu-mos-craciun-organizate-de-consiliul-judetean",
-      "source": "Observatorul Buzoian",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "administratie",
-      "image": "",
-      "publishedAt": "2026-11-24T12:05:19.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "badanta-proiectie-unica-la-happy-cinema-buzau-observatorul-buzoian",
-      "title": "„Badanta”, proiecție unică la Happy Cinema Buzău",
-      "summary": "https://www.observatorulbuzoian.ro/feed/ Iubitorii de comedie din Buzău sunt așteptați marți, 24 noiembrie, de la ora 19:30, la Happy Cinema Buzău, la o proiecție unică a filmului „Badanta”. Valera pleacă în Italia ca…",
-      "link": "https://www.observatorulbuzoian.ro/badanta-proiectie-unica-la-happy-cinema-buzau/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=badanta-proiectie-unica-la-happy-cinema-buzau",
-      "source": "Observatorul Buzoian",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "",
-      "publishedAt": "2026-11-24T11:10:43.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "mesaje-de-1-decembrie-de-la-sportivii-cs-dinamo-ce-au-transmis-david-popovici-si",
-      "title": "Mesaje de 1 Decembrie, de la sportivii CS Dinamo: ce au transmis David Popovici și Ionuț Lupescu",
-      "summary": "David Popovici, Ionuţ Lupescu, Marius Urzică, Mihaela Cambei sau Alin Alexuc se află printre sportivii dinamovişti care au transmis mesaje de Ziua Naţională a României, într-un mesaj postat în social media de CS Dinamo.",
-      "link": "https://www.digi24.ro/stiri/sport/mesaje-de-1-decembrie-de-la-sportivii-cs-dinamo-ce-au-transmis-david-popovici-si-ionut-lupescu-4059749",
+      "id": "iliana-iotova-presedinta-bulgariei-primita-de-nicusor-dan-la-cotroceni-programul",
+      "title": "Iliana Iotova, președinta Bulgariei, primită de Nicușor Dan la Cotroceni. Programul vizitei oficiale include o deplasare la Constanța",
+      "summary": "Preşedintele Bulgariei, Iliana Iotova, face, miercuri, o vizită oficială în România, urmând să fie primită la Palatul Cotroceni de către preşedintele Nicuşor Dan. Cei doi şefi de stat vor analiza modul în care România…",
+      "link": "https://www.digi24.ro/stiri/actualitate/politica/iliana-iotova-presedinta-bulgariei-primita-de-nicusor-dan-la-cotroceni-programul-vizitei-oficiale-include-o-deplasare-la-constanta-4061413",
       "source": "Digi24",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwNyUyRjMxJTJGMjMxODQ3Ml8yMzE4/NDcyX2RhdmlkLXBvcG92aWNpLXByb2Zp/bWVkaWEtMTAyNjk1NDM4OC5wbmcmaGFz/aD1lY2FlNmUyMDFiOTMxM2Y5ZjU0ZDYzM2QwYjhmMWVjZA==.png",
-      "publishedAt": "2026-12-01T06:37:46.000Z",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMiUyRjE4JTJGMjU5NzU2Ml8yNTk3/NTYyX3Byb2ZpbWVkaWEtMDc1NDAxMDE0/Mi5qcGcmaGFzaD01NzVlMjYyMjY1M2Q1NzlmZGZmNTlhMDU0MWIzODM5Mw==.jpg",
+      "publishedAt": "2026-12-02T05:34:14.000Z",
       "promoted": false,
       "coverage": 2,
       "alsoIn": [
@@ -1593,74 +1342,29 @@
       "variants": [
         {
           "source": "Digi24",
-          "title": "Mesaje de 1 Decembrie, de la sportivii CS Dinamo: ce au transmis David Popovici și Ionuț Lupescu",
-          "link": "https://www.digi24.ro/stiri/sport/mesaje-de-1-decembrie-de-la-sportivii-cs-dinamo-ce-au-transmis-david-popovici-si-ionut-lupescu-4059749",
-          "publishedAt": "2026-12-01T06:37:46.000Z"
+          "title": "Iliana Iotova, președinta Bulgariei, primită de Nicușor Dan la Cotroceni. Programul vizitei oficiale include o deplasare la Constanța",
+          "link": "https://www.digi24.ro/stiri/actualitate/politica/iliana-iotova-presedinta-bulgariei-primita-de-nicusor-dan-la-cotroceni-programul-vizitei-oficiale-include-o-deplasare-la-constanta-4061413",
+          "publishedAt": "2026-12-02T05:34:14.000Z"
         },
         {
           "source": "Stiripesurse.ro",
-          "title": "Ștefan Radu Oprea, mesaj de Ziua Națională a României",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcDNWRWtpQTBoRjJ3cGNVNTJUNi1wMm1iZmVqV0xfX0x0UWRFRk1GRklBcjM2bG1KRU9HWVlwVXF2SGt5QkFfWEtKRlNUZFk5Z3NDUlBmc1g1dE5HVDlXSENWMFJYbzJvZ3FHclhKVndQX3Q3WmFBZ1RLcDlsLVFRWUZiTEczdHlGSTBLNlJVN0hBdDdRZVdFSWkzWXpCeExJOTNtQXRhN0F6ODQ2RE14UnR2RmRBT1ZZZFVCX3oyNjI3ZkdLMDRuYjNxT3d1cmRzQS1Tai1lM3hORGVCRHVNeXNoTm1HT0RaMXphNHZhWF9vOHJoaTk2SA?oc=5",
-          "publishedAt": "2026-11-30T15:54:29.000Z"
+          "title": "Președinta Bulgariei, Iliana Iotova, vine miercuri în România",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZTNmeEtXUXRySVl5WXNISzQ0ZXdPU3dqUlVWOGQzUjZrQ09ZSURFMWVhWlY1ZmNVcjJuZ3Y4cDhTLWd3c3FrdVVFclVzR3lPUmNNLUVWSkRVdmJBMDJFdjY0QUdOWi05WWJUX1VaaFVxLXpnSWh2SDd4ak5XeTVISVU3U1lyMlFMWE5YcWF6Y2RCeHVVZ01BaFA3OA?oc=5",
+          "publishedAt": "2026-12-01T18:34:52.000Z"
         }
       ]
     },
     {
-      "id": "ziua-nationala-a-romaniei-peste-2-000-de-militari-defileaza-la-bucuresti-aur-a-c",
-      "title": "Ziua Națională a României. Peste 2.000 de militari defilează la București. AUR a chemat mii de oameni la Alba Iulia",
-      "summary": "Programul manifestărilor de 1 Decembrie",
-      "link": "https://www.antena3.ro/actualitate/ziua-nationala-a-romaniei-peste-2-000-de-militari-defileaza-la-bucuresti-aur-a-chemat-mii-de-oameni-la-alba-iulia-813210.html",
-      "source": "Antena 3",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/01/ziua-nationala-a-romaniei-peste-2-000-de-militari-defileaza-la-bucuresti-aur-a-chemat-mii-de-oameni-la-alba-iulia-1123550.jpg",
-      "publishedAt": "2026-12-01T06:34:00.000Z",
-      "promoted": false,
-      "coverage": 4,
-      "alsoIn": [
-        "Stiripesurse.ro",
-        "HotNews",
-        "DC News"
-      ],
-      "variants": [
-        {
-          "source": "Antena 3",
-          "title": "Ziua Națională a României. Peste 2.000 de militari defilează la București. AUR a chemat mii de oameni la Alba Iulia",
-          "link": "https://www.antena3.ro/actualitate/ziua-nationala-a-romaniei-peste-2-000-de-militari-defileaza-la-bucuresti-aur-a-chemat-mii-de-oameni-la-alba-iulia-813210.html",
-          "publishedAt": "2026-12-01T06:34:00.000Z"
-        },
-        {
-          "source": "Stiripesurse.ro",
-          "title": "Ce muzee sunt deschise în Bucureşti de Ziua Naţională a României",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVDIyOGo2azhNNndKazI3VlBFb3hYOXFRUWxOWEdlNkNLNEprMGttMWpuaWNuVlVRaDhzVTNKRktwM2dKQm1lX2NMNEVtVWVBNENyTXZBamJsYTdjRWNhWFJUNmRZYzBpd3lrT09ab0dSbEd6LV91Ym9KUmR1X2M1d1NPV00yQzZjSTRJdFhTd3ZFamxuZ3loRm5TdlFsUjd1dWc?oc=5",
-          "publishedAt": "2026-12-01T06:20:16.000Z"
-        },
-        {
-          "source": "HotNews",
-          "title": "La ce oră începe parada de 1 Decembrie în București și Alba Iulia. Programul manifestărilor de Ziua Națională. Câți militari vor defila pe sub Arcul de Triumf",
-          "link": "https://hotnews.ro/la-ce-ora-incepe-parada-de-1-decembrie-in-bucuresti-si-alba-iulia-programul-manifestarilor-de-ziua-nationala-cati-militari-vor-defila-pe-sub-arcul-de-triumf-2418220",
-          "publishedAt": "2026-12-01T05:09:11.000Z"
-        },
-        {
-          "source": "DC News",
-          "title": "Programul manifestărilor de 1 Decembrie 2026: Unde merg liderii politici de Ziua Națională a României",
-          "link": "https://www.dcnews.ro/programul-manifestarilor-1-decembrie-2026-merg-liderii_1099710.html",
-          "publishedAt": "2026-11-30T16:55:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "atacatorul-de-la-fort-hood-scapa-temporar-de-plutonul-de-executie-ce-acuzatii-gr",
-      "title": "Atacatorul de la Fort Hood scapă temporar de plutonul de execuție. Ce acuzații grave aduce Nidal Hasan administrației Trump",
-      "summary": "Un judecător federal american a ordonat suspendarea execuției atacatorului de la Fort Hood, Nidal Hasan, cu doar câteva zile înainte de data programată pentru a fi ucis de un pluton militar, potrivit BBC.",
-      "link": "https://www.digi24.ro/stiri/externe/sua/atacatorul-de-la-fort-hood-scapa-temporar-de-plutonul-de-executie-ce-acuzatii-grave-aduce-nidal-hasan-administratiei-trump-4059743",
+      "id": "miliardarul-american-warren-buffett-a-murit-oracolul-din-omaha-avea-96-de-ani-di",
+      "title": "Miliardarul american Warren Buffett a murit. „Oracolul din Omaha” avea 96 de ani",
+      "summary": "Legendarul investitor Warren Buffett, fostul director general al conglomeratului american Berkshire Hathaway, a murit marţi, la vârsta de 96 de ani, anunţă într-un comunicat conglomeratul, relatează AFP.",
+      "link": "https://www.digi24.ro/stiri/externe/sua/miliardarul-american-warren-buffett-a-murit-oracolul-din-omaha-avea-96-de-ani-4061375",
       "source": "Digi24",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjA5JTJGMzAwNDY3MV8zMDA0/NjcxX3Byb2ZpbWVkaWEtMTE0MDkzOTk4/Mi5qcGcmaGFzaD1mZGEwNDQxMWE1MGE5MDE4OGY5YzRkZDQwZjMzYmE2MA==.jpg",
-      "publishedAt": "2026-12-01T06:30:01.000Z",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYxMSUyRjI2JTJGMjEzNjgxNV8yMTM2/ODE1X3dhcnJlbi1idWZmZXQuanBnJmhh/c2g9MjAwOTJhNDI2NDE0M2IwMDEyNzUyMzY1NjgwNmJkZWQ=.jpg",
+      "publishedAt": "2026-12-02T05:03:33.000Z",
       "promoted": false,
       "coverage": 2,
       "alsoIn": [
@@ -1669,91 +1373,29 @@
       "variants": [
         {
           "source": "Digi24",
-          "title": "Atacatorul de la Fort Hood scapă temporar de plutonul de execuție. Ce acuzații grave aduce Nidal Hasan administrației Trump",
-          "link": "https://www.digi24.ro/stiri/externe/sua/atacatorul-de-la-fort-hood-scapa-temporar-de-plutonul-de-executie-ce-acuzatii-grave-aduce-nidal-hasan-administratiei-trump-4059743",
-          "publishedAt": "2026-12-01T06:30:01.000Z"
+          "title": "Miliardarul american Warren Buffett a murit. „Oracolul din Omaha” avea 96 de ani",
+          "link": "https://www.digi24.ro/stiri/externe/sua/miliardarul-american-warren-buffett-a-murit-oracolul-din-omaha-avea-96-de-ani-4061375",
+          "publishedAt": "2026-12-02T05:03:33.000Z"
         },
         {
           "source": "HotNews",
-          "title": "Răsturnare de situație în cazul lui Nidal Hasan, fost maior al armatei SUA. Execuția lui, amânată de o instanță",
-          "link": "https://hotnews.ro/nidal-hasanexecutia-amanata-de-o-instanta-2418625",
-          "publishedAt": "2026-12-01T05:49:30.000Z"
+          "title": "Warren Buffett a murit la 96 de ani. Investitorul legendar lasă în urmă o întreagă viață în care a explicat și trăit economia în mod realist",
+          "link": "https://hotnews.ro/warren-buffett-a-murit-2419778",
+          "publishedAt": "2026-12-01T23:39:21.000Z"
         }
       ]
     },
     {
-      "id": "mesaj-din-sua-de-ziua-nationala-ce-spune-marco-rubio-despre-rolul-de-lider-regio",
-      "title": "Mesaj din SUA de Ziua Națională. Ce spune Marco Rubio despre rolul de lider regional al României",
-      "summary": "Secretarul de stat american Marco Rubio a transmis marți, din partea Statelor Unite, „călduroase felicitări poporului român cu ocazia sărbătoririi Zilei Naționale”. În mesajul său, în care sunt menționate, ca de obicei…",
-      "link": "https://hotnews.ro/mesaj-din-sua-de-ziua-nationala-ce-spune-marco-rubio-despre-rolul-de-lider-regional-al-romaniei-2418665",
+      "id": "luca-niculescu-despre-gaura-bugetara-de-50-de-miliarde-de-lei-nu-sunt-sume-care-",
+      "title": "Luca Niculescu, despre „gaura” bugetară de 50 de miliarde de lei: Nu sunt sume care trebuie plătite imediat",
+      "summary": "Premierul Luca Niculescu spune, referindu-se la obligaţiile financiare neacoperite de aproximativ 50 de miliarde de lei, că nu este vorba despre sume „care trebuie plătite imediat”. El a făcut aceste precizări marți…",
+      "link": "https://hotnews.ro/luca-niculescu-despre-gaura-de-50-de-miliarde-de-lei-nu-sunt-sume-care-trebuie-platite-imediat-2419731",
       "source": "HotNews",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
       "image": "",
-      "publishedAt": "2026-12-01T06:23:21.000Z",
-      "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "Digi24"
-      ],
-      "variants": [
-        {
-          "source": "HotNews",
-          "title": "Mesaj din SUA de Ziua Națională. Ce spune Marco Rubio despre rolul de lider regional al României",
-          "link": "https://hotnews.ro/mesaj-din-sua-de-ziua-nationala-ce-spune-marco-rubio-despre-rolul-de-lider-regional-al-romaniei-2418665",
-          "publishedAt": "2026-12-01T06:23:21.000Z"
-        },
-        {
-          "source": "Digi24",
-          "title": "Marco Rubio, de Ziua Națională: „România este un aliat de neclintit”. Ce spune despre relația cu Statele Unite",
-          "link": "https://www.digi24.ro/stiri/externe/sua/marco-rubio-de-ziua-nationala-romania-este-un-aliat-de-neclintit-ce-spune-despre-relatia-cu-statele-unite-4059701",
-          "publishedAt": "2026-12-01T06:05:54.000Z"
-        }
-      ]
-    },
-    {
-      "id": "dan-neculaescu-transmite-un-mesaj-de-1-decembrie-pentru-romani-dc-news",
-      "title": "Dan Neculăescu transmite un mesaj de 1 Decembrie pentru români",
-      "summary": "Ministrul de Externe, Dan Neculăescu, transmite de Ziua Națională a României că interesul României va fi mereu pe primul loc.",
-      "link": "https://www.dcnews.ro/dan-neculaescu-transmite-mesaj-1-decembrie-romani_1099761.html",
-      "source": "DC News",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "https://www.dcnews.ro/thumbs/landscape/2026/12/01/dan-neculaescu-transmite-mesaj-1-decembrie-romani-5472489.jpg",
-      "publishedAt": "2026-12-01T05:52:00.000Z",
-      "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "Digi24"
-      ],
-      "variants": [
-        {
-          "source": "DC News",
-          "title": "Dan Neculăescu transmite un mesaj de 1 Decembrie pentru români",
-          "link": "https://www.dcnews.ro/dan-neculaescu-transmite-mesaj-1-decembrie-romani_1099761.html",
-          "publishedAt": "2026-12-01T05:52:00.000Z"
-        },
-        {
-          "source": "Digi24",
-          "title": "Mesajul ministrului Dan Neculăescu de 1 Decembrie: „Interesul României va fi mereu pe primul loc. Suntem mai puternici în NATO”",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/mesajul-ministrului-dan-neculaescu-de-1-decembrie-interesul-romaniei-va-fi-mereu-pe-primul-loc-suntem-mai-puternici-in-nato-4059685",
-          "publishedAt": "2026-12-01T05:51:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "cati-bani-va-pierde-romania-din-ultimele-doua-cereri-de-plata-din-pnrr-precizari",
-      "title": "Câți bani va pierde România din ultimele două cereri de plată din PNRR. Precizările ministrului Mihai Ghigiu",
-      "summary": "Ministrul Investițiilor și Proiectelor Europene Mihai Ghigiu a estimat, la Antena 3, că România va pierde peste 3 miliarde de euro din cererile de plată 5 și 6 din PNRR, cea mai mare parte fiind pe ultima dintre cereri…",
-      "link": "https://hotnews.ro/cati-bani-va-pierde-romania-din-ultimele-doua-cereri-de-plata-din-pnrr-precizarile-ministrului-mihai-ghigiu-2418542",
-      "source": "HotNews",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "",
-      "publishedAt": "2026-11-30T21:07:24.000Z",
+      "publishedAt": "2026-12-01T21:26:12.000Z",
       "promoted": false,
       "coverage": 2,
       "alsoIn": [
@@ -1762,389 +1404,589 @@
       "variants": [
         {
           "source": "HotNews",
-          "title": "Câți bani va pierde România din ultimele două cereri de plată din PNRR. Precizările ministrului Mihai Ghigiu",
-          "link": "https://hotnews.ro/cati-bani-va-pierde-romania-din-ultimele-doua-cereri-de-plata-din-pnrr-precizarile-ministrului-mihai-ghigiu-2418542",
-          "publishedAt": "2026-11-30T21:07:24.000Z"
+          "title": "Luca Niculescu, despre „gaura” bugetară de 50 de miliarde de lei: Nu sunt sume care trebuie plătite imediat",
+          "link": "https://hotnews.ro/luca-niculescu-despre-gaura-de-50-de-miliarde-de-lei-nu-sunt-sume-care-trebuie-platite-imediat-2419731",
+          "publishedAt": "2026-12-01T21:26:12.000Z"
         },
         {
           "source": "Antena 3",
-          "title": "Câți bani pierde România din PNRR. Ministrul Fondurilor Europene: „Sigur peste 3 miliarde de euro va fi suma suspendată”",
-          "link": "https://www.antena3.ro/politica/cati-bani-pierde-romania-din-pnrr-ministrul-fondurilor-europene-sigur-peste-3-miliarde-de-euro-va-fi-suma-suspendata-813191.html",
-          "publishedAt": "2026-11-30T21:04:00.000Z"
+          "title": "Niculescu, despre obligațiile financiare de 50 de miliarde de lei: „Nu sunt sume care trebuie plătite imediat“",
+          "link": "https://www.antena3.ro/politica/niculescu-despre-obligatiile-financiare-de-50-de-miliarde-de-lei-nu-sunt-sume-care-trebuie-platite-imediat-813341.html",
+          "publishedAt": "2026-12-01T21:08:00.000Z"
         }
       ]
     },
     {
-      "id": "incendiu-in-braila-mai-multe-cladiri-au-fost-cuprinse-de-flacari-digi24",
-      "title": "Incendiu în Brăila: mai multe clădiri au fost cuprinse de flăcări",
-      "summary": "Un incendiu a izbucnit marţi dimineaţă pe o stradă din municipiul Brăila, focul extinzându-se la mai multe clădiri aflate în apropiere.",
-      "link": "https://www.digi24.ro/stiri/incendiu-in-braila-mai-multe-cladiri-au-fost-cuprinse-de-flacari-4059755",
-      "source": "Digi24",
+      "id": "targurile-de-craciun-din-europa-posibile-tinte-ale-unor-atacuri-teroriste-averti",
+      "title": "Târgurile de Crăciun din Europa, posibile ținte ale unor atacuri teroriste. Avertismentul venit din Marea Britanie",
+      "summary": "Guvernul de la Londra le recomandă turiștilor să fie vigilenți în zeci de țări europene în perioada sărbătorilor, la scurt timp după ce o alertă de securitate a închis un târg de Crăciun din Germania. „În perioada…",
+      "link": "https://hotnews.ro/targurile-de-craciun-din-europa-posibile-tinte-ale-unor-atacuri-teroriste-avertismentul-venit-din-marea-britanie-2419830",
+      "source": "HotNews",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAxJTJGMzA5NDE5M18zMDk0/MTkzX3doYXRzYXBwLWltYWdlLTIwMjYt/MTItMDEtYXQtMDgtMjYtNDUuanBnJmhh/c2g9YWZlZDFjZDgwOWIyMGQ3YmViZGZiYThkNWY2NTI0Zjc=.jpg",
-      "publishedAt": "2026-12-01T06:43:07.000Z",
+      "image": "",
+      "publishedAt": "2026-12-02T05:41:06.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "mesajul-lui-nicusor-dan-de-1-decembrie-sa-nu-lasam-diferentele-dintre-noi-sa-dev",
-      "title": "Mesajul lui Nicușor Dan de 1 decembrie: Să nu lăsăm diferențele dintre noi să devină mai puternice decât ceea ce ne unește",
-      "summary": "De 1 decembrie, președintele Nicușor Dan a făcut apel la unitate și la responsabilitate pentru a face România mai bună. „Avem în continuare responsabilitatea de a duce mai departe acest proiect, fără să...",
-      "link": "https://www.antena3.ro/politica/mesajul-lui-nicusor-dan-de-1-decembrie-sa-nu-lasam-diferentele-dintre-noi-sa-devina-mai-puternice-decat-ceea-ce-ne-uneste-813214.html",
-      "source": "Antena 3",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/01/mesajul-lui-nicusor-dan-de-1-decembrie-sa-nu-lasam-diferentele-dintre-noi-sa-devina-mai-puternice-decat-ceea-ce-ne-uneste-1123554.jpg",
-      "publishedAt": "2026-12-01T06:41:00.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "diana-sosoaca-merge-la-alba-iulia-de-ziua-nationala-mesajul-transmis-romanilor-d",
-      "title": "Diana Șoșoacă merge la Alba Iulia de Ziua Națională: Mesajul transmis românilor din țară și din diaspora",
-      "summary": "Diana Șoșoacă merge la Alba Iulia de Ziua Națională: Mesajul transmis românilor din țară și din diaspora Stiripesurse",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT1c3ZkVUWVV1UnlUOEJEa2hnUzE2LXpPZy1jMGJRbFcyQWZaM0R4ckNhbzlCX0Y3VXdSWW41cktTYmdLLW1PZFJ5bU1KMUpaM3Z2NUpQMzlhZHhmU0RoS0dDdm1rV2Etemw4T3g5Q1IzaHVxMHJEaGIydjQ0clB0aHRpTzVLNFlsUl9OaXVXa1BDaTdWQUxLYnNzYUNmTmJHc2czSkh3eDczWFZ4MXNMR2ZaUE9kZGc5MHRHU3E3Zzk4U2l5dTdYLWt4NUlGOFJlQ1FuWi1n?oc=5",
+      "id": "christine-lagarde-ar-putea-prelua-conducerea-forumului-economic-mondial-stiripes",
+      "title": "Christine Lagarde ar putea prelua conducerea Forumului Economic Mondial",
+      "summary": "Christine Lagarde ar putea prelua conducerea Forumului Economic Mondial Stiripesurse",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPeUpndnBYcmFUQ2FlSkdvZ0dYWHJleXVvRVV4enpacE1RamtXeXdSWG5xX2RWdmpKVjNzR2FKclV1SnpTa3lWVXFtYmt5dFpKaUpuTjNZenQwalMxU2F5WjU5eXBFeXF5MnJqb3I5QWZQd2RLdzRVZDRWSDU0a3E2ZG1FVy1vZTVmdHhablZIQWFtaTlLeWZWUmtPNDZHSWJlVEZPczMzVHFNYkhRTXNTZWl4Q0dSQ1FjTU9oNE96U1paTW1IQWpnc05TWHEwMGstVjJTajNBcWFNTHIzcG5OblpoVzF5WVg5RjN2VU9XTUFVQlk2b0VDSXUxeWp1T2lEdDlDYm5xZEFubEFEUlE?oc=5",
       "source": "Stiripesurse.ro",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
       "image": "",
-      "publishedAt": "2026-12-01T06:29:20.000Z",
+      "publishedAt": "2026-12-02T05:29:59.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "nicusor-dan-mesaj-de-1-decembrie-sa-avem-incredere-in-romania-si-in-puterea-noas",
-      "title": "Nicușor Dan, mesaj de 1 Decembrie: „Să avem încredere în România și în puterea noastră de a o face mai bună”",
-      "summary": "Președintele Nicușor Dan a transmis marți dimineață un mesaj cu ocazia Zilei Naționale a României: „De 1 Decembrie ne întoarcem la momentul în care românii au ales să se unească pentru a construi un viitor comun”.",
-      "link": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-mesaj-de-1-decembrie-sa-avem-incredere-in-romania-si-in-puterea-noastra-de-a-o-face-mai-buna-4059721",
-      "source": "Digi24",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNCUyRjA4JTJGMjY3ODIzMl8yNjc4/MjMyX25pY3Vzb3ItZGFuLTEuanBnJmhh/c2g9YWFlNWU5ODNiZDBjNzg5MWQyNTg2YTBjYzMxMDUzMjY=.jpg",
-      "publishedAt": "2026-12-01T06:28:33.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "doua-decenii-de-cooperare-intre-gdels-si-romania-de-la-piranha-iii-la-dezvoltare",
-      "title": "Două decenii de cooperare între GDELS și România: de la PIRANHA III la dezvoltarea industriei naționale de apărare",
-      "summary": "Cu ocazia Zilei Naționale a României, General Dynamics European Land Systems (GDELS) și România marchează un moment de referință: două decenii de la intrarea în dotarea Armatei României a primelor vehicule PIRANHA, în…",
-      "link": "https://hotnews.ro/doua-decenii-de-cooperare-intre-gdels-si-romania-de-la-piranha-iii-la-dezvoltarea-industriei-nationale-de-aparare-2415645",
+      "id": "warren-buffett-pariurile-predictiile-care-s-au-adeverit-si-marile-gafe-hotnews",
+      "title": "Warren Buffett: Pariurile, predicțiile care s-au adeverit și marile gafe",
+      "summary": "O idee pe care a avut-o în timp ce se afla în cadă i-a adus companiei Berkshire Hathaway profituri de miliarde de dolari. O rundă de golf l-a convins să-și consolideze una dintre cele mai profitabile investiții din…",
+      "link": "https://hotnews.ro/warren-buffett-pariurile-predictiile-care-s-au-adeverit-si-marile-gafe-2419841",
       "source": "HotNews",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
       "image": "",
-      "publishedAt": "2026-12-01T06:28:31.000Z",
+      "publishedAt": "2026-12-02T05:28:19.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "compania-aeriana-norvegiana-low-cost-norse-atlantic-si-a-anuntat-falimentul-stir",
-      "title": "Compania aeriană norvegiană low-cost Norse Atlantic și-a anunțat falimentul",
-      "summary": "Compania aeriană norvegiană low-cost Norse Atlantic și-a anunțat falimentul Stiripesurse",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZnEwdlNMbl9IZ1lCcW03UzNvNkVpbmxmaHFUVnh6Q3Fwall0a1A2ZVBWeEZPTGlWaURxRTlaSlkyNFFEZFJ4RW9OZHlzQ19mMUFwTU40T1J5ckZwRU9ESWhYT0N3elN0NmhDN0o2WmRuZnlhTnhEVDFaSXZrenE0MF9kS3plSVctdmR1bk5RSHpqZkNlc2hrU19OMktvbzJ6d2M0NGthbEF2cWVNanZ0aQ?oc=5",
+      "id": "probleme-majore-pe-calea-ferata-din-cauza-temperaturilor-scazute-trenuri-intarzi",
+      "title": "Probleme majore pe calea ferată din cauza temperaturilor scăzute. Trenuri întârziate în Gara de Nord",
+      "summary": "Mai multe deranjamente punctuale la nivelul infrastructurii feroviare, care au necesitat verificări și intervenții ale personalului de specialitate, au fost semnalate în contextul temperaturilor scăzute înregistrate în…",
+      "link": "https://hotnews.ro/probleme-majore-pe-calea-ferata-din-cauza-temperaturilor-scazute-trenuri-intarziate-in-gara-de-nord-2419849",
+      "source": "HotNews",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "",
+      "publishedAt": "2026-12-02T05:26:33.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "horoscopul-zilei-din-2-decembrie-2026-luna-intra-in-balanta-si-schimba-tonul-zil",
+      "title": "Horoscopul zilei din 2 decembrie 2026: Luna intră în Balanță și schimbă tonul zilei pentru toate zodiile",
+      "summary": "Horoscopul zilei din 2 decembrie 2026: Luna intră în Balanță și schimbă tonul zilei pentru toate zodiile Stiripesurse",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU202a1ZGWk03R0VuemJVamFNeWNwYV8zM1V5MFlCWURfb1ZUU2UyWDRpXzhEUzUzOVZnenlxcHN4SVJaTmc3Tk5qVG5wUnJLQmo4WEFQaWdPNEhhYl9rb0k5ZmxLaU9LbGpWQjRaQXpabU9QQk5icUx4eFRfTVhhLTEzUmdBZDJmMDVsbFBTWlQxUWN5aGM3SjJORUNMQ3lNZDB5anpHWnJxMHh5SG9MdEZqOXZPMGtWVm9oVjJzazlzSS1GT25GZm9FbW91RmFUeHBfcVRR?oc=5",
       "source": "Stiripesurse.ro",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
       "image": "",
-      "publishedAt": "2026-12-01T06:28:18.000Z",
+      "publishedAt": "2026-12-02T05:23:11.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "adrian-zuckerman-mesaj-de-1-decembrie-marea-unire-si-ziua-nationala-a-romaniei-d",
-      "title": "Adrian Zuckerman, mesaj de 1 Decembrie- Marea Unire și Ziua Națională a României",
-      "summary": "Adrian Zuckerman, ambasador al Statelor Unite ale Americii la București, în perioada 2019 - 2021, transmite, prin intermediul DCNews, un mesaj românilor, cu ocazia zilei de 1 Decembrie.",
-      "link": "https://www.dcnews.ro/adrian-zuckerman-mesaj-1-decembrie-marea-ziua-nationala_1099773.html",
-      "source": "DC News",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "https://www.dcnews.ro/thumbs/landscape/2026/12/01/adrian-zuckerman-mesaj-1-decembrie-marea-ziua-nationala-5472492.jpg",
-      "publishedAt": "2026-12-01T06:25:00.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "proclamatia-de-la-1-decembrie-1918-exprima-o-natiune-care-crede-in-libertate-in-",
-      "title": "Proclamaţia de la 1 decembrie 1918 exprimă o națiune care crede în libertate, în demnitate şi în domnia legii",
-      "summary": "România a întâmpinat perioade grele, în care uneori propriile instincte ale societății au permis ca cei chemați să apere democrația au mutilat-o. Dar în ziua de 1 Decembrie stă o promisiune a libertății, pentru care…",
-      "link": "https://hotnews.ro/proclamatia-de-la-1-decembrie-1918-exprima-o-natiune-care-crede-in-libertate-in-demnitate-si-in-domnia-legii-2418675",
-      "source": "HotNews",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "",
-      "publishedAt": "2026-12-01T06:24:32.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "romania-pregateste-un-nou-mecanism-de-finantari-pentru-companii-prin-proiectul-r",
-      "title": "România pregătește un nou mecanism de finanțări pentru companii prin proiectul RoBoost. Nazare a explicat cum funcţionează",
-      "summary": "România pregătește, în parteneriat cu Banca Europeană de Investiții (BEI) și Fondul European de Investiții (FEI), lansarea RoBoost, un mecanism financiar menit să atragă capital privat și instituțional în ec...",
-      "link": "https://www.antena3.ro/economic/romania-pregateste-un-nou-mecanism-de-de-finantari-pentru-companii-prin-proiectul-roboost-nazare-a-explicat-cum-functioneaza-813213.html",
+      "id": "a-murit-warren-buffett-unul-dintre-cei-mai-cunoscuti-miliardari-ai-lumii-avea-96",
+      "title": "A murit Warren Buffett, unul dintre cei mai cunoscuți miliardari ai lumii. Avea 96 de ani și o avere uriașă",
+      "summary": "Warren Buffett, celebrul investitor american și unul dintre cei mai bogați oameni din lume, a murit marți, 1 decembrie, la vârsta de 96 de ani. Anunțul a fost făcut de compania Berkshire Hathaway, pe care Buffett...",
+      "link": "https://www.antena3.ro/externe/mapamond/a-murit-warren-buffett-unul-dintre-cei-mai-cunoscuti-miliardari-ai-lumii-avea-96-de-ani-si-o-avere-uriasa-813351.html",
       "source": "Antena 3",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/01/romania-pregateste-un-nou-mecanism-de-de-finantari-pentru-companii-prin-proiectul-roboost-nazare-a-explicat-cum-functioneaza-1123553.jpeg",
-      "publishedAt": "2026-12-01T06:24:00.000Z",
+      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/02/a-murit-warren-buffett-unul-dintre-cei-mai-cunoscuti-miliardari-ai-lumii-avea-96-de-ani-si-o-avere-uriasa-1123964.jpg",
+      "publishedAt": "2026-12-02T05:23:00.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "premiera-de-ziua-nationala-imnul-transmis-de-un-satelit-aflat-la-sute-de-kilomet",
-      "title": "Premieră de Ziua Națională: Imnul, transmis de un satelit aflat la sute de kilometri deasupra Terrei, anunță Ambasada României în SUA",
-      "summary": "Imnul național al României va fi transmis din spațiu de Ziua Națională, prin intermediul satelitului EMISAR, construit în România. Inițiativa aparține companiei românești inSpace Engineering (RISE) și a fost anunțată de…",
-      "link": "https://www.digi24.ro/stiri/actualitate/politica/premiera-de-ziua-nationala-imnul-transmis-de-un-satelit-aflat-la-sute-de-kilometri-deasupra-terrei-anunta-ambasada-romaniei-in-sua-4059719",
+      "id": "italia-s-a-suparat-si-a-amendat-netflix-pentru-o-gluma-despre-organele-genitale-",
+      "title": "Italia s-a supărat și a amendat Netflix pentru o glumă despre organele genitale ale sculpturii David a lui Michelangelo",
+      "summary": "O glumă referitoare la dimensiunea organelor genitale ale statuii David, sculptată de Michelangelo, făcută în filmul „6 Underground”, constituie o insultă la adresa Italiei, a hotărât un tribunal din Florența, relatează…",
+      "link": "https://www.digi24.ro/stiri/externe/mapamond/italia-s-a-suparat-si-a-amendat-netflix-pentru-o-gluma-despre-organele-genitale-ale-sculpturii-david-a-lui-michelangelo-4059997",
       "source": "Digi24",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjI5JTJGMzA5MDk2Ml8zMDkw/OTYyX0ltbnVsLVJvbWFuaWVpLXNlLWF1/ZGUtZGluLXNwYXRpdV8tRm90by1Sb21h/bmlhbi1pblNwYWNlLUVuZ2luZWVyaW5n/LmpwZyZoYXNoPTRhZGI5MjJkNzVhMjNjMTBiMWI3MDk0NDM5N2ZkMmJj.jpg",
-      "publishedAt": "2026-12-01T06:20:02.000Z",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAxJTJGMzA5NDM4Ml8zMDk0/MzgyX3Byb2ZpbWVkaWEtMTE1NjU4NzYy/NS5qcGcmaGFzaD02ODVjMTVjYTJmMjYxODE4ZTEyYmRhZDczZDY3OWJhOQ==.jpg",
+      "publishedAt": "2026-12-02T05:13:33.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "cum-ar-arata-romania-daca-fiecare-dintre-noi-ar-face-lucrurile-putin-mai-bine-me",
-      "title": "Cum ar arăta România dacă fiecare dintre noi ar face lucrurile puțin mai bine? Mesajul Băncii Transilvania de 1 Decembrie",
-      "summary": "Există o zi în an, mai exact 1 Decembrie, în care vorbim adesea despre România pe care ne-o dorim. Dar cât de mult depinde această Românie de fiecare dintre noi? De felul în care ne facem meseria, de ambiția cu care ne…",
-      "link": "https://hotnews.ro/cum-ar-arata-romania-daca-fiecare-dintre-noi-ar-face-lucrurile-putin-mai-bine-mesajul-bancii-transilvania-de-1-decembrie-2418676",
+      "id": "regula-numarul-1-nu-pierde-niciodata-bani-15-citate-memorabile-ale-lui-warren-bu",
+      "title": "„Regula numărul 1: Nu pierde niciodată bani”. 15 citate memorabile ale lui Warren Buffett despre afaceri, investiții și viață",
+      "summary": "Warren Buffett, fostul președinte și director general al conglomeratului Berkshire Hathaway, care s-a stins din viață la vârsta de 96 de ani, era renumit pentru capacitatea de a-și sintetiza filosofia în câteva cuvinte…",
+      "link": "https://hotnews.ro/warren-buffett-a-murit-citate-memorabile-investitori-berkshire-hathaway-2419828",
       "source": "HotNews",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
       "image": "",
-      "publishedAt": "2026-12-01T06:19:25.000Z",
+      "publishedAt": "2026-12-02T05:11:13.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "desteapta-te-romane-va-fi-transmis-din-spatiu-de-ziua-nationala-cum-poti-asculta",
-      "title": "„Deșteaptă-te, române!” va fi transmis din spațiu de Ziua Națională. Cum poți asculta imnul difuzat de un satelit românesc",
-      "summary": "Imnul României va fi transmis din spațiu marți, 1 Decembrie, cu ocazia Zilei Naționale. Satelitul românesc EMISAR, lansat pe orbită în primăvara acestui an, va difuza „Deșteaptă-te, române!” de la sute de...",
-      "link": "https://www.antena3.ro/actualitate/desteapta-te-romane-va-fi-transmis-din-spatiu-de-ziua-nationala-cum-poti-asculta-imnul-difuzat-de-un-satelit-romanesc-813211.html",
-      "source": "Antena 3",
+      "id": "europa-isi-inchide-treptat-granitele-cu-rusia-si-belarus-ce-a-declansat-valul-de",
+      "title": "Europa își închide treptat granițele cu Rusia și Belarus. Ce a declanșat valul de restricții fără precedent și ce urmează",
+      "summary": "De la începutul invaziei la scară largă a Ucrainei de către Rusia, țările europene au închis peste 60% din punctele de trecere a frontierei cu Rusia și Belarus. Aceste restricții sunt introduse în urma unor acte de…",
+      "link": "https://www.digi24.ro/stiri/externe/ue/europa-isi-inchide-treptat-granitele-cu-rusia-si-belarus-ce-a-declansat-valul-de-restrictii-fara-precedent-si-ce-urmeaza-4060087",
+      "source": "Digi24",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/01/desteapta-te-romane-va-fi-transmis-din-spatiu-de-ziua-nationala-cum-poti-asculta-imnul-difuzat-de-un-satelit-romanesc-1123552.jpg",
-      "publishedAt": "2026-12-01T06:03:00.000Z",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAxJTJGMzA5NDQ1OF8zMDk0/NDU4X3Byb2ZpbWVkaWEtMTE1NjcwMjE2/MS5qcGcmaGFzaD1kZTMyZjAyNDk1MWM3ZjQxZmZkY2NjZTk3NDgzNTUyZA==.jpg",
+      "publishedAt": "2026-12-02T05:00:57.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "un-roman-trimite-un-mesaj-de-ziua-nationala-din-patagonia-chile-la-14-000-km-dis",
-      "title": "Un român trimite un mesaj de Ziua Națională, din Patagonia, Chile: „La 14.000 km distanță, am aflat numele unei profesoare din România care a schimbat viața oamenilor”",
-      "summary": "„România înseamnă și altceva decât suntem noi obișnuiți să vedem”, scrie jurnalistul HotNews Gabriel Bejan, aflat în Chile. Nu cred în comparații făcute între țări de pe continente diferite, la mii de kilometri distanță…",
-      "link": "https://hotnews.ro/un-jurnalist-roman-mesaj-de-ziua-nationala-din-patagonia-la-14-000-km-distanta-am-aflat-numele-unei-profesoare-din-romania-care-a-schimbat-viata-unei-americance-2418636",
+      "id": "poate-proprietarul-sa-te-dea-afara-din-apartament-daca-stai-in-chirie-fara-contr",
+      "title": "Poate proprietarul să te dea afară din apartament dacă stai în chirie fără contract? În ce situații te protejează legea",
+      "summary": "Lipsa unui contract scris de închiriere nu îi privează pe locatari de protecția legii. Proprietarul nu îi poate obliga să părăsească locuința în mod arbitrar, nu are dreptul să schimbe încuietorile și nici să rețină…",
+      "link": "https://www.digi24.ro/magazin/stil-de-viata/casa-si-gradina/poate-proprietarul-sa-te-dea-afara-din-apartament-daca-stai-in-chirie-fara-contract-in-ce-situatii-te-protejeaza-legea-4060433",
+      "source": "Digi24",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAxJTJGMzA5NDc3N18zMDk0/Nzc3X0luY2hpcmllcmVhLXVuZWktbG9j/dWludGUtZmFyYS1jb250cmFjdF8tR2V0/dHktSW1hZ2VzLmpwZyZoYXNoPTYxMDJm/NGYxMjU0ZWUxOTRiZTk1ZmU5NmU5MWE4OTY4.jpg",
+      "publishedAt": "2026-12-02T05:00:47.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "comandantul-paradei-militare-de-1-decembrie-stiu-deja-ce-e-de-facut-pentru-anul-",
+      "title": "Comandantul paradei militare de 1 Decembrie: Știu deja ce e de făcut pentru anul viitor",
+      "summary": "Mobilizare uriașă pentru parada de Ziua Națională în Capitală. Peste 2.000 de militari, alături de trupe din statele aliate NATO, zeci de vehicule și avioane de luptă au urmat un program gândit la secundă. În spatele…",
+      "link": "https://www.digi24.ro/stiri/actualitate/comandantul-paradei-militare-de-1-decembrie-stiu-deja-ce-e-de-facut-pentru-anul-viitor-4061259",
+      "source": "Digi24",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAxJTJGMzA5NTQ1OV8zMDk1/NDU5X2dlbmVyYWwtbG9jb3RlbmVudC1k/cmFnb3MtaWFjb2ItY2FwdHVyYS1kaWdp/MjQucG5nJmhhc2g9NGVlZWNiYTAwN2ZkZjk0NTc0NDZhOTllYzg0MWQ0MDE=.png",
+      "publishedAt": "2026-12-02T05:00:46.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "baiatul-rau-care-unea-dreapta-spaniola-a-disparut-din-prim-plan-ce-urmeaza-dupa-",
+      "title": "„Băiatul rău” care unea dreapta spaniolă a dispărut din prim-plan. Ce urmează după înfrângerea lui Pedro Sanchez",
+      "summary": "Victoria dreptei în alegerile legislative din Spania a fost posibilă datorită unui obiectiv comun: înlăturarea de la putere a premierului socialist Pedro Sanchez. Însă, după înfrângerea acestuia și retragerea sa din…",
+      "link": "https://www.digi24.ro/stiri/externe/ue/baiatul-rau-care-unea-dreapta-spaniola-a-disparut-din-prim-plan-ce-urmeaza-dupa-infrangerea-lui-pedro-sanchez-4059993",
+      "source": "Digi24",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjI5JTJGMzA5MTIxNl8zMDkx/MjE2X3Byb2ZpbWVkaWEtMTE1NjM0Njg5/My5qcGcmaGFzaD1iZjE1ZjY2NzZkYzdkOWY3OTUwZWYwZDNlZTkwMTNhNQ==.jpg",
+      "publishedAt": "2026-12-02T05:00:40.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "israel-intre-formarea-unui-nou-guvern-si-riscul-unui-nou-razboi-cu-iran-netanyah",
+      "title": "Israel, între formarea unui nou guvern și riscul unui nou război cu Iran. Netanyahu pregătește armata, Eisenkot vrea să preia puterea",
+      "summary": "Israelul se confruntă cu o cursă contracronometru pe două fronturi: formarea unui nou guvern și riscul reluării războiului cu Iranul. Benjamin Netanyahu încearcă să mențină pregătite forțele armate pentru un eventual…",
+      "link": "https://www.digi24.ro/stiri/externe/mapamond/israel-intre-formarea-unui-nou-guvern-si-riscul-unui-nou-razboi-cu-iran-netanyahu-pregateste-armata-eisenkot-vrea-sa-preia-puterea-4060661",
+      "source": "Digi24",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjA2JTJGMzA1NTc3Ml8zMDU1/NzcyX2RvbmFsZC10cnVtcC1iZW5qYW1p/bi1uZXRhbnlhaHUuanBnJmhhc2g9MDYx/MzAwNzVkOTMxZTViM2JkMDgyNGVmOTk1NzdhNmQ=.jpg",
+      "publishedAt": "2026-12-02T05:00:22.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "europa-se-pregateste-pentru-un-dezastru-de-neimaginat-care-e-cel-mai-mare-risc-c",
+      "title": "Europa se pregătește pentru un dezastru „de neimaginat”. Care e cel mai mare risc climatic pentru bătrânul continent",
+      "summary": "„Exercițiile de simulare” privind dezastrele climatice, la care au participat reprezentanți ai guvernului britanic și ai altor guverne europene, au identificat riscuri „copleșitoare, dacă nu chiar existențiale”, în…",
+      "link": "https://www.digi24.ro/stiri/externe/mapamond/europa-se-pregateste-pentru-un-dezastru-de-neimaginat-care-e-cel-mai-mare-risc-climatic-pentru-batranul-continent-4060827",
+      "source": "Digi24",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAxJTJGMzA5NTEzM18zMDk1/MTMzX3Byb2ZpbWVkaWEtMDM1NDMxNjEy/OS5qcGcmaGFzaD03NzI3YjdkYjIwY2ZhYzE3MmQxYWQzMmFlYWZjZGIzZA==.jpg",
+      "publishedAt": "2026-12-02T05:00:19.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "cum-functioneaza-sistemul-big-brother-al-primariilor-din-bucuresti-primar-lucram",
+      "title": "Cum funcționează sistemul Big Brother al primăriilor din București. Primar: „Lucrăm să integrăm AI pentru a identifica automat comportamentele anormale”",
+      "summary": "Peste 8.700 de camere de supraveghere sunt instalate în București, de primăriile de sector și cea generală, cele mai multe dintre ele fiind în Sectorul 6. Sistemul va fi extins în următorii ani, a anunțat primarul…",
+      "link": "https://hotnews.ro/cum-functioneaza-sistemul-big-brother-al-primariilor-din-bucuresti-primar-lucram-sa-integram-ai-pentru-a-identifica-automat-comportamentele-anormale-2409417",
       "source": "HotNews",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
       "image": "",
-      "publishedAt": "2026-12-01T06:02:32.000Z",
+      "publishedAt": "2026-12-02T05:00:17.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "cate-calorii-are-o-portie-de-fasole-cu-ciolan-cum-recomanda-nutritionistii-sa-o-",
-      "title": "Câte calorii are o porție de fasole cu ciolan. Cum recomandă nutriționiștii să o consumăm de 1 Decembrie",
-      "summary": "De 1 Decembrie, fasolea cu ciolan se numără printre preparatele tradiționale de pe mesele românilor. Apreciată pentru gustul său bogat, această combinație reunește două ingrediente cu profiluri nutriționale diferite…",
-      "link": "https://www.digi24.ro/magazin/stil-de-viata/culinar/cate-calorii-are-o-portie-de-fasole-cu-ciolan-cum-recomanda-nutritionistii-sa-o-consumam-de-1-decembrie-4056245",
+      "id": "centre-de-date-pentru-ai-in-spatiu-catastrofa-iminenta-care-planeaza-asupra-visu",
+      "title": "Centre de date pentru AI în spațiu. Catastrofa iminentă care planează asupra visului SpaceX de dominație galactică",
+      "summary": "Ambițiile spațiale ale lui Elon Musk implică un milion de centre de date orbitale. Dar visul de dominație galactică al SpaceX s-ar putea lovi de amenințările care există deja în spațiul din apropierea Pământului…",
+      "link": "https://www.digi24.ro/stiri/externe/centre-de-date-pentru-ai-in-spatiu-catastrofa-iminenta-care-planeaza-asupra-visului-spacex-de-dominatie-galactica-4061057",
       "source": "Digi24",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjI3JTJGMzA4OTY1OV8zMDg5/NjU5X0NhdGUtY2Fsb3JpaS1hcmUtZmFz/b2xlYS1jdS1jaW9sYW5fLVN1cnNhLUZv/dG8tR2V0dHktSW1hZ2VzLmpwZyZoYXNo/PTliNWM4ZThjNWQwYjIzNjhhYTBkNmRlNGViY2VjODIy.jpg",
-      "publishedAt": "2026-12-01T06:00:43.000Z",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA0dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjEl/MkYxMSUyRjE4JTJGMTQxNjM5M18xNDE2/MzkzX01DWjZZejB4Sm1oaGMyZzlNRGxr/WXpabE5EVm1NR0ZqWVdRek5HVmpOalEy/WTJSaU5qSTBabU5qWlRRX3RodW1iXy5q/cGcmaGFzaD02ZDBiZGM5MWUyZjU1ZmUxZDU1NGI3ZmJiNjgzNTViZg==.jpg",
+      "publishedAt": "2026-12-02T05:00:14.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "de-ce-a-suspendat-sua-zborurile-pentru-cateva-ore-pe-13-noiembrie-explicatia-teh",
-      "title": "De ce a suspendat SUA zborurile pentru câteva ore pe 13 noiembrie: explicația tehnică a principalului contractor de telecomunicații",
-      "summary": "Principalul contractor în domeniul telecomunicaţiilor al Administraţiei Federale a Aviaţiei (FAA) afirmă că a identificat cauza defecţiunii pe scară largă a sistemelor agenţiei din 13 noiembrie, care a dus la…",
-      "link": "https://www.digi24.ro/stiri/externe/sua/de-ce-a-suspendat-sua-zborurile-pentru-cateva-ore-pe-13-noiembrie-explicatia-tehnica-a-principalului-contractor-de-telecomunicatii-4059695",
-      "source": "Digi24",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjEzJTJGMzA2ODQyNV8zMDY4/NDI1X3Byb2ZpbWVkaWEtMDA5ODY4NTkz/NS5qcGcmaGFzaD1iM2UwODRiZjU1NGYxMTZlMzc2NjEwNmI5OTZhYzAzYg==.jpg",
-      "publishedAt": "2026-12-01T05:53:27.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "seful-fortelor-americane-din-europa-s-a-dus-la-kiev-si-a-discutat-cu-zelenski-ga",
-      "title": "Șeful forțelor americane din Europa s-a dus la Kiev și a discutat cu Zelenski garanții de securitate „concrete”. Ce se pregătește acum",
-      "summary": "Președintele ucrainean Volodimir Zelenski a declarat că a discutat luni cu comandantul forțelor armate americane din Europa despre „opțiuni concrete” privind garanțiile de securitate, în vederea unei posibile soluții…",
-      "link": "https://hotnews.ro/seful-fortelor-americane-din-europa-s-a-dus-la-kiev-si-a-discutat-cu-zelenski-garantii-de-securitate-concrete-ce-se-pregateste-acum-2418641",
+      "id": "investigatie-documente-ascunse-pana-azi-blocuri-la-robert-negoita-in-sector-pe-l",
+      "title": "INVESTIGAȚIE Documente ascunse până azi: blocuri la Robert Negoiță în sector, pe locul unui parc",
+      "summary": "Site-ul de investigații Snoop a publicat miercuri o probă care dezvăluie rețeaua de afaceri și din administrația locală care a făcut posibilă apariția unui șantier ca substitut al unui parc, în zona Pallady din Sectorul…",
+      "link": "https://hotnews.ro/investigatie-documente-ascunse-pana-azi-blocuri-la-robert-negoita-in-sector-pe-locul-unul-parc-2419818",
       "source": "HotNews",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
       "image": "",
-      "publishedAt": "2026-12-01T05:47:11.000Z",
+      "publishedAt": "2026-12-02T05:00:13.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "zeci-de-mii-de-romani-sunt-asteptati-astazi-la-parada-militara-din-bucuresti-det",
-      "title": "Zeci de mii de români sunt așteptați astăzi la parada militară din București. Detaliile principalului eveniment de Ziua Națională",
-      "summary": "Două mii de militari, peste o sută de tancuri, blindate sau alte vehicule, zeci de avioane și elicoptere, cele mai multe drone din istorie, dar și premiere în ceea ce privește detașamentul Ministerului de Interne vor…",
-      "link": "https://www.digi24.ro/stiri/actualitate/zeci-de-mii-de-romani-sunt-asteptati-astazi-la-parada-militara-din-bucuresti-detaliile-principalului-eveniment-de-ziua-nationala-4058471",
+      "id": "ce-vor-extremistii-spanioli-din-vox-de-la-o-coalitie-de-dreapta-in-guvernul-de-l",
+      "title": "Ce vor extremiștii spanioli din Vox de la o coaliție de dreapta în guvernul de la Madrid",
+      "summary": "Pentru Alberto Feijóo, câștigătorul conservator al alegerilor din Spania, cea mai mare provocare cu care se confruntă nu vine din partea vechilor săi rivali politici de stânga, ci din partea dreptei, sub forma…",
+      "link": "https://www.digi24.ro/stiri/externe/ce-vor-extremistii-spanioli-din-vox-de-la-o-coalitie-de-dreapta-in-guvernul-de-la-madrid-4060053",
       "source": "Digi24",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMiUyRjAxJTJGMjQ2Mzg3N18yNDYz/ODc3XzIwMjUtMTItMDEtR2VvcmdlLUNh/bGluLTguanBnJmhhc2g9MDU5NmUwZmIzNzcyYzNjNzcwNzIxYzQ3NTVkMmE4ODc=.jpg",
-      "publishedAt": "2026-12-01T05:39:03.000Z",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAxJTJGMzA5NDQ1NF8zMDk0/NDU0X3Byb2ZpbWVkaWEtMTE1NjUyNTE4/OC5qcGcmaGFzaD0wNTE2N2U2OWMwZGRhMzlmMDNhODM1MDljNTRkYmM2Nw==.jpg",
+      "publishedAt": "2026-12-02T05:00:12.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "800-de-ani-s-a-numit-tinutul-secuiesc-declaratie-incendiara-din-parlamentul-roma",
-      "title": "„800 de ani s-a numit ținutul Secuiesc”. Declarație incendiară din Parlamentul României înainte de Ziua României",
-      "summary": "„Noi nu am ascuns niciodată că vrem autonomie”",
-      "link": "https://www.antena3.ro/politica/800-de-ani-s-a-numit-tinutul-secuiesc-declaratie-incendiara-din-parlamentul-romaniei-inainte-de-ziua-romaniei-813153.html",
-      "source": "Antena 3",
+      "id": "schimbul-pe-care-vrea-sa-l-faca-turcia-pentru-a-reintra-in-gratiile-sua-suntem-g",
+      "title": "Schimbul pe care vrea să-l facă Turcia pentru a reintra în grațiile SUA. „Suntem gata să renunțăm”",
+      "summary": "Turcia anunță că este gata să renunțe la sistemele de apărare aeriană S-400 de fabricație rusă pentru a rezolva disputa cu Washingtonul și a se reintegra în programul F-35. Se pare că Ankara a propus transferul…",
+      "link": "https://www.digi24.ro/stiri/externe/schimbul-pe-care-vrea-sa-l-faca-turcia-pentru-a-reintra-in-gratiile-sua-suntem-gata-sa-renuntam-4060837",
+      "source": "Digi24",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/01/800-de-ani-s-a-numit-tinutul-secuiesc-declaratie-incendiara-din-parlamentul-romaniei-inainte-de-ziua-romaniei-1123457.jpeg",
-      "publishedAt": "2026-12-01T05:39:00.000Z",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwOCUyRjE1JTJGMjMyOTI5NF8yMzI5/Mjk0X2YtMzUtcHJvZmltZWRpYS0xMDI5/NTgwMDMyLmpwZyZoYXNoPWY2NDA4NTNjMTU5NzJkZDRkNDhjNjJiODcwMDFmZDE1.jpg",
+      "publishedAt": "2026-12-02T05:00:08.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "30-reducere-la-hotnews-premium-in-decembrie-ce-pot-alege-cititorii-care-au-deja-",
-      "title": "30% reducere la HotNews Premium, în decembrie. Ce pot alege cititorii care au deja abonament pe o lună",
-      "summary": "Abonamentul anual la HotNews Premium care include acces gratuit la The New York Times este redus cu 30% pe toată perioada lunii decembrie. Prețul inițial de 336 de lei/an, devine acum 235 lei/an. Puteți deveni membru…",
-      "link": "https://hotnews.ro/30-reducere-la-hotnews-premium-in-decembrie-ce-pot-alege-cititorii-care-au-deja-abonament-pe-o-luna-2418637",
-      "source": "HotNews",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "",
-      "publishedAt": "2026-12-01T05:33:46.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "tot-mai-multe-afaceri-din-romania-ajung-in-insolventa-domeniile-in-care-numarul-",
-      "title": "Tot mai multe afaceri din România ajung în insolvență. Domeniile în care numărul cazurilor a explodat",
-      "summary": "Tot mai multe afaceri din România ajung în insolvență. Domeniile în care numărul cazurilor a explodat Stiripesurse",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcXQxNVZ0RF9EMllySzdjc0tpU1pYOTZBWWo5MlR2b2UzN0dhYzVDYlJPdEJyY2dqc0FvR3g2TVZYX3dQTGR4MU1TTkU5ZWFvZ2VJSEVXLV93b3ltQUVfSHZrTWxuSEVsUEJVQ2NtS2UxUGVueTZId19UWHp5T1dtUDVTaUtqVWxEbkZwM0ZSTQ?oc=5",
+      "id": "romania-si-bulgaria-pregatesc-hubul-de-securitate-constanta-varna-stiripesurse-r",
+      "title": "România și Bulgaria pregătesc hubul de securitate Constanța–Varna",
+      "summary": "România și Bulgaria pregătesc hubul de securitate Constanța–Varna Stiripesurse",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVFk0c2hrVHpuM0J6XzlBT2FhN0hmRmZ1X21xZFV5UlhySGdkRWdZZlYwb3ZaUVVnNWJzT3luY2MtLW1xTW84TTZiSzZpSFZVOXRmRWlsWG5DaC1jR0dwWnNodmROQllxUzFCQ0dGWjE3RmNQcVJYcXduT1JWYWlKczRqS0ZheHVwbjZkSnRpT1IwZHZTRWNyeWNHVjloZ251T2FEM29LSFRUY0YtOUdiX0VpV2gzbU9BSF9TbnNUdlhLNmhkTlpjSVZZTGlPVzlRdldfMU9LajBoeTZKU0pLaEpoeUpfazhIYWRSQm9obGRNS2ZUNWlndzF3?oc=5",
       "source": "Stiripesurse.ro",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
       "image": "",
-      "publishedAt": "2026-12-01T05:22:00.000Z",
+      "publishedAt": "2026-12-02T05:00:06.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "ziua-nationala-de-ce-avem-doar-5-fotografii-de-la-unirea-de-la-alba-iulia-soarta",
-      "title": "Ziua Națională: De ce avem doar 5 fotografii de la Unirea de la Alba Iulia. Soarta tristă a lui Samoilă Mîrza, cel care le-a făcut",
-      "summary": "Astăzi marcăm 108 ani de la Unirea de la Alba Iulia, ultimul act prin care s-a înfăptuit dezideratul generațiilor care au luptat pentru identitate și întregire națională. Evenimentul de acum 108 ani a fost unul la care…",
-      "link": "https://www.digi24.ro/stiri/actualitate/ziua-nationala-de-ce-avem-doar-5-fotografii-de-la-unirea-de-la-alba-iulia-soarta-trista-a-lui-samoila-marza-cel-care-le-a-facut-4059173",
+      "id": "cand-vine-mos-nicolae-in-2026-ce-semnificatie-au-darurile-si-nuielusa-din-ghetel",
+      "title": "Când vine Moș Nicolae în 2026: Ce semnificație au darurile și nuielușa din ghetele copiilor",
+      "summary": "La începutul lunii decembrie, românii păstrează una dintre cele mai îndrăgite tradiții ale sărbătorilor de iarnă. În seara de 5 decembrie, copiii își lustruiesc ghetuțele și le așază la ușă, în așteptarea darurilor de…",
+      "link": "https://www.digi24.ro/magazin/cand-vine-mos-nicolae-in-2026-ce-semnificatie-au-darurile-si-nuielusa-din-ghetele-copiilor-4060235",
       "source": "Digi24",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjMwJTJGMzA5MzM3NV8zMDkz/Mzc1X3NhbW9pbGEtbWlyemEtdW5pcmUt/NS5qcGcmaGFzaD00MjY5ZTM4NWU4Mjg4ZjIwZTI1NmZkMTQ1MzViY2MwZg==.jpg",
-      "publishedAt": "2026-12-01T05:17:49.000Z",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAxJTJGMzA5NDU2Nl8zMDk0/NTY2X01vcy1OaWNvbGFlLTIwMjZfLUdl/dHR5LUltYWdlcy5qcGcmaGFzaD0wNzY1/MDY5ZjdlMGUwZDI5OTczZmFmMjI2ZTJhMDY0MA==.jpg",
+      "publishedAt": "2026-12-02T05:00:05.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "calendar-ortodox-decembrie-2026-cinci-sarbatori-cu-cruce-rosie-in-ultima-luna-a-",
-      "title": "Calendar ortodox decembrie 2026: Cinci sărbători cu cruce roșie în ultima lună a anului. În ce zile sunt prăznuite",
-      "summary": "Ultima lună a anului reunește mai multe momente de referință pentru creștinătate, de la cinstirea unor sfinți cu o deosebită însemnătate în tradiția bisericească până la încheierea perioadei de post care precedă…",
-      "link": "https://www.digi24.ro/magazin/calendar-ortodox-decembrie-2026-cinci-sarbatori-cu-cruce-rosie-in-ultima-luna-a-anului-in-ce-zile-sunt-praznuite-4058765",
+      "id": "scumpiri-la-energia-electrica-de-la-1-ianuarie-pentru-clientii-din-serviciul-uni",
+      "title": "Scumpiri la energia electrică de la 1 ianuarie pentru clienții din Serviciul Universal: cât cresc facturile și cum poți plăti mai puțin",
+      "summary": "Facturile la energie electrică vor crește de la 1 ianuarie 2027 pentru o parte dintre clienții casnici rămași în regim de Serviciu Universal. Noile prețuri comunicate de Electrica Furnizare, E.ON și PPC Energie ajung…",
+      "link": "https://www.digi24.ro/stiri/economie/consumatori/scumpiri-la-energia-electrica-de-la-1-ianuarie-pentru-clientii-din-serviciul-universal-cat-cresc-facturile-si-cum-poti-plati-mai-putin-4060069",
       "source": "Digi24",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjMwJTJGMzA5MjM0NF8zMDky/MzQ0X0NhbGVuZGFyLW9ydG9kb3gtZGVj/ZW1icmllLTIwMjZfLUdldHR5LUltYWdl/cy5qcGcmaGFzaD1lZmEyM2Q3NzYwYzkzOTFkNWYzMjZiYjJkOGE4MDNjMA==.jpg",
-      "publishedAt": "2026-12-01T05:10:27.000Z",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjIl/MkYwOSUyRjA5JTJGMTU3OTg0OV8xNTc5/ODQ5X2ZhY3R1cmEtZW5lcmdpZS1iYXJi/YXQtZmVtZWllLWxhcHRvcC1nZXR0eS5q/cGcmaGFzaD1iZjgyZDkwMzdjNjUyZTNmOTVmZDBhZDBjZGZkMTg1YQ==.jpg",
+      "publishedAt": "2026-12-02T05:00:04.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "wizz-air-lanseaza-in-romania-noi-rute-hotnews",
-      "title": "Wizz Air lansează în România noi rute",
-      "summary": "Din 17 decembrie vor începe zborurile spre Chișinău (Republica Moldova), din 18 decembrie către Barcelona (Spania) și Karlsruhe (Germania), iar din 20 decembrie vor fi lansate cursele directe spre Madrid (Spania)…",
-      "link": "https://hotnews.ro/wizz-air-lanseaza-in-romania-noi-rute-2418620",
+      "id": "poti-construi-un-garaj-in-curte-fara-autorizatie-detaliul-care-poate-schimba-dis",
+      "title": "Poți construi un garaj în curte fără autorizație? Detaliul care poate schimba distanța minimă față de gardul vecinului",
+      "summary": "Proprietarii care intenționează să își amenajeze un garaj în curte pot beneficia, în anumite condiții, de o procedură simplificată de construire, fără obținerea unei autorizații. Legislația stabilește criterii privind…",
+      "link": "https://www.digi24.ro/magazin/stil-de-viata/casa-si-gradina/poti-construi-un-garaj-in-curte-fara-autorizatie-detaliul-care-poate-schimba-distanta-minima-fata-de-gardul-vecinului-4060251",
+      "source": "Digi24",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAxJTJGMzA5NDU3NV8zMDk0/NTc1X0NvbnN0cnVjdGllLWdhcmFqLWlu/LWN1cnRlXy1HZXR0eS1JbWFnZXMuanBn/Jmhhc2g9NGNiOWI5YTFlMWU1MDk2MWY5N2UxM2JhYmNkYjdiMDE=.jpg",
+      "publishedAt": "2026-12-02T05:00:03.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "medicamentele-pe-care-multi-romani-le-iau-pentru-durere-medicii-explica-ce-organ",
+      "title": "Medicamentele pe care mulți români le iau pentru durere. Medicii explică ce organe pot afecta dacă sunt administrate în exces",
+      "summary": "Antiinflamatoarele se numără printre cele mai utilizate medicamente pentru ameliorarea durerilor de cap, musculare sau articulare. Administrarea frecventă, în special fără recomandarea unui specialist, poate afecta…",
+      "link": "https://www.digi24.ro/stiri/actualitate/sanatate/medicamentele-pe-care-multi-romani-le-iau-pentru-durere-medicii-explica-ce-organe-pot-afecta-daca-sunt-administrate-in-exces-4060385",
+      "source": "Digi24",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAxJTJGMzA5NDY4OF8zMDk0/Njg4X1Jpc2N1cmktbWVkaWNhbWVudGVf/LUdldHR5LUltYWdlcy5qcGcmaGFzaD03/NDdlMTI5Y2RlNzFmMzY2NDA3OWYyNDc4OGUxZjdjNw==.jpg",
+      "publishedAt": "2026-12-02T05:00:00.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "desi-luna-se-roteste-omenirea-i-a-vazut-mereu-o-singura-fata-care-e-motivul-ante",
+      "title": "Deși Luna se rotește, omenirea i-a văzut mereu o singura față. Care e motivul",
+      "summary": "De pe Pământ, observăm întotdeauna aceeași parte a Lunii. Chiar dacă aspectul acesteia se schimbă de la o noapte la alta, în funcție de fazele lunare, craterele și celelalte formațiuni de la suprafață...",
+      "link": "https://www.antena3.ro/life/stiinta/desi-luna-se-roteste-omenirea-i-a-vazut-mereu-o-singura-fata-care-e-motivul-813250.html",
+      "source": "Antena 3",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/02/desi-luna-se-roteste-omenirea-i-a-vazut-mereu-o-singura-fata-care-e-motivul-1123666.jpg",
+      "publishedAt": "2026-12-02T05:00:00.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "exclusiv-ungurii-discuta-in-romania-cumpararea-de-mall-uri-hotnews",
+      "title": "EXCLUSIV Ungurii discută în România cumpărarea de mall-uri",
+      "summary": "Fondurile ungare Adventum și Habaita, care tocmai au format o nouă platformă regională de investiții în retail, discută cu investitorul sud-african MAS achiziția unui pachet format din centrele comerciale Dâmbovița Mall…",
+      "link": "https://hotnews.ro/exclusiv-ungurii-discuta-in-romania-cumpararea-de-mall-uri-2419814",
       "source": "HotNews",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
       "image": "",
-      "publishedAt": "2026-12-01T05:08:24.000Z",
+      "publishedAt": "2026-12-02T04:46:33.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "11-oameni-din-economia-romaneasca-despre-ce-inseamna-patriotismul-energetic-de-z",
-      "title": "11 oameni din economia românească despre ce înseamnă „patriotismul energetic”, de Ziua Națională a României: de la „Factura să poată fi înțeleasă și plătită” până la „Să nu mai depindem niciodată de ruși”",
-      "summary": "Dumitru Chisăliță, Otilia Nuțu, George Niculescu, Ion Sterian, Ștefăniță Munteanu, Răzvan Popescu, Răzvan Nicolescu, Dana Dărăban, Martin Moise, Dan Pîrșan, și Aura Săbăduș spun, de 1 Decembrie, ce înseamnă pentru ei…",
-      "link": "https://hotnews.ro/11-oameni-din-economia-romaneasca-despre-ce-inseamna-patriotismul-energetic-de-ziua-nationala-a-romaniei-factura-sa-poata-fi-inteleasa-si-platita-pana-la-2418260",
-      "source": "HotNews",
+      "id": "povestea-romancei-care-a-dus-tricolorul-pe-podium-in-antarctica-maria-danila-a-d",
+      "title": "Povestea româncei care a dus tricolorul pe podium în Antarctica. Maria Dănilă a doborât recordul la ultramaratonul de 100 km",
+      "summary": "De la cele mai înalte vârfuri ale lumii până la întinderile înghețate ale Antarcticii, Maria Dănilă continuă să își depășească limitele prin performanțe care cer multă muncă, disciplină și voință....",
+      "link": "https://www.antena3.ro/actualitate/povestea-romancei-care-a-dus-tricolorul-pe-podium-in-antarctica-maria-danila-a-doborat-recordul-la-ultramaratonul-de-100-km-813346.html",
+      "source": "Antena 3",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "",
-      "publishedAt": "2026-12-01T05:05:52.000Z",
+      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/02/povestea-romancei-care-a-dus-tricolorul-pe-podium-in-antarctica-maria-danila-a-doborat-recordul-la-ultramaratonul-de-100-km-1123958.jpg",
+      "publishedAt": "2026-12-02T01:08:00.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "fanii-lui-dinamo-au-avut-un-mesaj-clar-pentru-jucatori-imediat-dupa-infrangerea-",
-      "title": "Fanii lui Dinamo au avut un mesaj clar pentru jucători, imediat după înfrângerea cu Universitatea Craiova",
-      "summary": "Fanii lui Dinamo au avut un mesaj clar pentru jucători, imediat după înfrângerea cu Universitatea Craiova",
-      "link": "https://www.digisport.ro/fotbal/liga-1/fanii-lui-dinamo-au-avut-un-mesaj-clar-pentru-jucatori-imediat-dupa-infrangerea-cu-universitatea-craiova-4634983",
+      "id": "chivu-l-a-eliminat-pe-dan-sucu-din-cupa-italiei-nota-antrenorului-dupa-inter-gen",
+      "title": "Chivu l-a eliminat pe Dan Șucu din Cupa Italiei. Nota antrenorului după Inter – Genoa: „A fost răsplătit”",
+      "summary": "Cristi Chivu (46 de ani) a obținut o nouă victorie în fața echipei patronate de Dan Șucu. Inter Milano a învins Genoa cu 1-0, marți seară, pe San Siro, și s-a calificat în sferturile de finală ale Cupei Italiei…",
+      "link": "https://www.prosport.ro/fotbal-extern/cristi-chivu-nota-inter-cupa-italiei-genoa-20580408",
+      "source": "Prosport",
+      "scope": "sport",
+      "bucket": "sport",
+      "section": "sport",
+      "image": "https://www.prosport.ro/wp-content/uploads/2026/12/cristi-chivu-nota-inter.webp",
+      "publishedAt": "2026-12-01T22:21:55.000Z",
+      "promoted": false,
+      "coverage": 2,
+      "alsoIn": [
+        "Digi Sport"
+      ],
+      "variants": [
+        {
+          "source": "Prosport",
+          "title": "Chivu l-a eliminat pe Dan Șucu din Cupa Italiei. Nota antrenorului după Inter – Genoa: „A fost răsplătit”",
+          "link": "https://www.prosport.ro/fotbal-extern/cristi-chivu-nota-inter-cupa-italiei-genoa-20580408",
+          "publishedAt": "2026-12-01T22:21:55.000Z"
+        },
+        {
+          "source": "Digi Sport",
+          "title": "Italienii nu s-au ferit! Nota primită de Cristi Chivu, după ce a fost la un pas de o surpriză uriașă în Inter - Genoa",
+          "link": "https://www.digisport.ro/fotbal/fotbal-international/italienii-nu-s-au-ferit-nota-primita-de-cristi-chivu-dupa-ce-a-fost-la-un-pas-de-o-surpriza-uriasa-in-inter-genoa-4636721",
+          "publishedAt": "2026-12-01T22:13:06.000Z"
+        },
+        {
+          "source": "Digi Sport",
+          "title": "Inter - Genoa 1-0. Calificare cu emoții pentru Chivu în sferturile Cupei Italiei! Penalty ratat la ultima fază",
+          "link": "https://www.digisport.ro/fotbal/fotbal-international/inter-genoa-1-0-calificare-cu-emotii-pentru-chivu-in-sferturile-cupei-italiei-penalty-ratat-la-ultima-faza-4636661",
+          "publishedAt": "2026-12-01T22:00:51.000Z"
+        }
+      ]
+    },
+    {
+      "id": "ce-s-a-intamplat-cu-ofri-arad-la-fcsb-csikszereda-4-0-la-3-zile-de-la-scandalul-",
+      "title": "Ce s-a întâmplat cu Ofri Arad la FCSB - Csikszereda 4-0, la 3 zile de la scandalul cu Laurențiu Reghecampf",
+      "summary": "Ce s-a întâmplat cu Ofri Arad la FCSB - Csikszereda 4-0, la 3 zile de la scandalul cu Laurențiu Reghecampf",
+      "link": "https://www.digisport.ro/fotbal/cupa-romaniei/ce-s-a-intamplat-cu-ofri-arad-la-fcsb-csikszereda-4-0-la-3-zile-de-la-scandalul-cu-laurentiu-reghecampf-4636609",
       "source": "Digi Sport",
       "scope": "sport",
       "bucket": "sport",
       "section": "sport",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwMSUyRjMwOTQxMzRfMzA5NDEzNF9D/YXB0dXJhLWRlLWVjcmFuLTIwMjYtMTIt/MDEtMDc1MjA5LnBuZyZoYXNoPTJlOWYz/MzEwYTQyNjEzMmZlNGNjYmU2YzkxNTBjNzdh.png",
-      "publishedAt": "2026-12-01T06:11:31.000Z",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwMSUyRjMwOTU0NjBfMzA5NTQ2MF9D/YXB0dXJhLWRlLWVjcmFuLTIwMjYtMTIt/MDEtMjMwOTMzLnBuZyZoYXNoPTJmMmU0/N2Q1YmU3Zjg5NWNmNjU1MmVlYWJjYWU3MDRi.png",
+      "publishedAt": "2026-12-01T22:21:46.000Z",
+      "promoted": false,
+      "coverage": 3,
+      "alsoIn": [
+        "GSP",
+        "Prosport"
+      ],
+      "variants": [
+        {
+          "source": "Digi Sport",
+          "title": "Ce s-a întâmplat cu Ofri Arad la FCSB - Csikszereda 4-0, la 3 zile de la scandalul cu Laurențiu Reghecampf",
+          "link": "https://www.digisport.ro/fotbal/cupa-romaniei/ce-s-a-intamplat-cu-ofri-arad-la-fcsb-csikszereda-4-0-la-3-zile-de-la-scandalul-cu-laurentiu-reghecampf-4636609",
+          "publishedAt": "2026-12-01T22:21:46.000Z"
+        },
+        {
+          "source": "Digi Sport",
+          "title": "Laurențiu Reghecampf s-a convins de Aymen Boutoutaou, după ce l-a văzut în FCSB - Csikszereda",
+          "link": "https://www.digisport.ro/fotbal/cupa-romaniei/laurentiu-reghecampf-s-a-convins-de-aymen-boutoutaou-dupa-ce-l-a-vazut-in-fcsb-csikszereda-4636709",
+          "publishedAt": "2026-12-01T21:44:17.000Z"
+        },
+        {
+          "source": "GSP",
+          "title": "Cum l-a pedepsit Reghecampf pe Ofri Arad, după scandalul din campionat",
+          "link": "https://www.gsp.ro/fotbal/cupa-romaniei/fcsb-laurentiu-reghecampf-ofri-arad-1005122.html",
+          "publishedAt": "2026-12-01T19:41:28.000Z"
+        },
+        {
+          "source": "Prosport",
+          "title": "Israelienii s-au dezlănțuit împotriva lui Gigi Becali, după scandalul cu Ofri Arad: „Nu îl apreciază”",
+          "link": "https://www.prosport.ro/fotbal-intern/superliga/reactie-israelieni-gigi-becali-scandal-ofri-arad-20580266",
+          "publishedAt": "2026-12-01T18:21:12.000Z"
+        }
+      ]
+    },
+    {
+      "id": "dragus-a-raspuns-barbateste-cand-a-fost-intrebat-de-criticile-patronului-gigi-be",
+      "title": "Drăguș a răspuns bărbătește când a fost întrebat de criticile patronului Gigi Becali! Cum a numit atacul miliardarului",
+      "summary": "Denis Drăguș (27 de ani) a avut o reacție calmă după ce a fost întrebat despre criticile primite de la Gigi Becali. Atacantul FCSB a evitat să îl contrazică direct pe patronul echipei, dar a recunoscut că unele…",
+      "link": "https://www.prosport.ro/fotbal-intern/superliga/denis-dragus-critici-gigi-becali-20580400",
+      "source": "Prosport",
+      "scope": "sport",
+      "bucket": "sport",
+      "section": "sport",
+      "image": "https://www.prosport.ro/wp-content/uploads/2026/12/denis-dragus-fcsb.webp",
+      "publishedAt": "2026-12-01T22:19:24.000Z",
+      "promoted": false,
+      "coverage": 2,
+      "alsoIn": [
+        "Digi Sport"
+      ],
+      "variants": [
+        {
+          "source": "Prosport",
+          "title": "Drăguș a răspuns bărbătește când a fost întrebat de criticile patronului Gigi Becali! Cum a numit atacul miliardarului",
+          "link": "https://www.prosport.ro/fotbal-intern/superliga/denis-dragus-critici-gigi-becali-20580400",
+          "publishedAt": "2026-12-01T22:19:24.000Z"
+        },
+        {
+          "source": "Digi Sport",
+          "title": "Ce a spus Denis Drăguș când a fost întrebat despre Gigi Becali + Colegul care l-a impresionat cu Csikszereda",
+          "link": "https://www.digisport.ro/fotbal/cupa-romaniei/ce-a-spus-denis-dragus-cand-a-fost-intrebat-despre-gigi-becali-colegul-care-l-a-impresionat-cu-csikszereda-4636545",
+          "publishedAt": "2026-12-01T20:49:53.000Z"
+        }
+      ]
+    },
+    {
+      "id": "video-muhar-reactie-fara-ocolisuri-e-bine-ca-nu-joaca-impotriva-noastra-prosport",
+      "title": "VIDEO Muhar, reacție fără ocolișuri: „E bine că nu joacă împotriva noastră”",
+      "summary": "Karlo Muhar (30 de ani), mijlocașul de la FCSB, a reacționat după calificarea roș-albaștrilor în sferturile de finală ale Cupei României. Marți, ex-campioana Superligii a bifat un succes categoric în fața echipei…",
+      "link": "https://www.prosport.ro/cupa-romaniei/muhar-reactie-fara-ocolisuri-e-bine-ca-nu-joaca-impotriva-noastra-20580407",
+      "source": "Prosport",
+      "scope": "sport",
+      "bucket": "sport",
+      "section": "sport",
+      "image": "https://www.prosport.ro/wp-content/uploads/2026/12/muhar-reactie-fara-ocolisuri-e-bine-ca-nu-joaca-impotriva-noastra.jpg",
+      "publishedAt": "2026-12-01T22:17:29.000Z",
+      "promoted": false,
+      "coverage": 2,
+      "alsoIn": [
+        "Digi Sport"
+      ],
+      "variants": [
+        {
+          "source": "Prosport",
+          "title": "VIDEO Muhar, reacție fără ocolișuri: „E bine că nu joacă împotriva noastră”",
+          "link": "https://www.prosport.ro/cupa-romaniei/muhar-reactie-fara-ocolisuri-e-bine-ca-nu-joaca-impotriva-noastra-20580407",
+          "publishedAt": "2026-12-01T22:17:29.000Z"
+        },
+        {
+          "source": "Digi Sport",
+          "title": "FCSB - Csikszereda 4-0! ”Roș-Albaștrii” s-au calificat spectaculos în sferturile Cupei României",
+          "link": "https://www.digisport.ro/fotbal/cupa-romaniei/fcsb-csikszereda-4-0-ros-albastrii-s-au-calificat-spectaculos-in-sferturile-cupei-romaniei-4636393",
+          "publishedAt": "2026-12-01T21:54:58.000Z"
+        },
+        {
+          "source": "Digi Sport",
+          "title": "Câți bani a câștigat FCSB pentru calificarea în sferturile Cupei României",
+          "link": "https://www.digisport.ro/fotbal/cupa-romaniei/cati-bani-a-castigat-fcsb-pentru-calificarea-in-sferturile-cupei-romaniei-4636607",
+          "publishedAt": "2026-12-01T21:54:16.000Z"
+        },
+        {
+          "source": "Digi Sport",
+          "title": "Cu cine poate juca FCSB în sferturile Cupei României",
+          "link": "https://www.digisport.ro/fotbal/cupa-romaniei/cu-cine-poate-juca-fcsb-in-sferturile-cupei-romaniei-4636471",
+          "publishedAt": "2026-12-01T20:09:07.000Z"
+        }
+      ]
+    },
+    {
+      "id": "neplatiti-din-iulie-suciu-a-avut-un-mesaj-pentru-jucatori-dupa-0-4-cu-fcsb-sa-sp",
+      "title": "Neplătiți din iulie, Suciu a avut un mesaj pentru jucători, după 0-4 cu FCSB: ”Să spună că nu mai vor sau nu mai pot”",
+      "summary": "Neplătiți din iulie, Suciu a avut un mesaj pentru jucători, după 0-4 cu FCSB: ”Să spună că nu mai vor sau nu mai pot”",
+      "link": "https://www.digisport.ro/fotbal/cupa-romaniei/neplatiti-din-iulie-suciu-a-avut-un-mesaj-pentru-jucatori-dupa-0-4-cu-fcsb-sa-spuna-ca-nu-mai-vor-sau-nu-mai-pot-4636529",
+      "source": "Digi Sport",
+      "scope": "sport",
+      "bucket": "sport",
+      "section": "sport",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTEl/MkYyOCUyRjMwOTA2MTVfMzA5MDYxNV9T/Y3JlZW5zaG90LTIwMjYtMTEtMjgtMjIx/MDM2LnBuZyZoYXNoPTQwZTUwNjk2YzBiNTBiZDllZmZjMmNmMjAzYzc0YzJm.png",
+      "publishedAt": "2026-12-01T21:55:33.000Z",
       "promoted": false,
       "coverage": 2,
       "alsoIn": [
@@ -2153,153 +1995,29 @@
       "variants": [
         {
           "source": "Digi Sport",
-          "title": "Fanii lui Dinamo au avut un mesaj clar pentru jucători, imediat după înfrângerea cu Universitatea Craiova",
-          "link": "https://www.digisport.ro/fotbal/liga-1/fanii-lui-dinamo-au-avut-un-mesaj-clar-pentru-jucatori-imediat-dupa-infrangerea-cu-universitatea-craiova-4634983",
-          "publishedAt": "2026-12-01T06:11:31.000Z"
+          "title": "Neplătiți din iulie, Suciu a avut un mesaj pentru jucători, după 0-4 cu FCSB: ”Să spună că nu mai vor sau nu mai pot”",
+          "link": "https://www.digisport.ro/fotbal/cupa-romaniei/neplatiti-din-iulie-suciu-a-avut-un-mesaj-pentru-jucatori-dupa-0-4-cu-fcsb-sa-spuna-ca-nu-mai-vor-sau-nu-mai-pot-4636529",
+          "publishedAt": "2026-12-01T21:55:33.000Z"
         },
         {
           "source": "Prosport",
-          "title": "Musi a comparat-o pe Dinamo cu Manchester United după eșecul de la Craiova: „Trebuie să recunoaștem că facem ceva greșit!”",
-          "link": "https://www.prosport.ro/fotbal-intern/superliga/musi-comparatie-dinamo-manchester-united-20579828",
-          "publishedAt": "2026-11-30T21:58:29.000Z"
+          "title": "DECLARAȚII Antrenorul fotbaliștilor din Superliga neplătiți de luni bune, mesaj dur: „Să spună că nu mai vor sau nu mai pot, mergem cu juniorii”",
+          "link": "https://www.prosport.ro/cupa-romaniei/antrenorul-fotbalistilor-din-superliga-neplatiti-de-luni-bune-mesaj-dur-sa-spuna-ca-nu-mai-vor-sau-nu-mai-pot-mergem-cu-juniorii-20580373",
+          "publishedAt": "2026-12-01T21:11:06.000Z"
         }
       ]
     },
     {
-      "id": "alexandru-isfan-a-facut-show-in-spania-a-marcat-de-doua-ori-dar-a-urmat-un-final",
-      "title": "Alexandru Ișfan a făcut show în Spania! A marcat de două ori, dar a urmat un final dramatic",
-      "summary": "Alexandru Ișfan (26 de ani) a „explodat” în eșalonul secund al Spaniei. Stă mărturie dubla reușită pentru Real Oviedo în meciul din etapa a 16-a, cu Celta Vigo B. Totuși, golurile nu au fost suficiente pentru a aduce…",
-      "link": "https://www.prosport.ro/fotbal-extern/campionate-externe/alexandru-isfan-doua-goluri-oviedo-20579898",
-      "source": "Prosport",
-      "scope": "sport",
-      "bucket": "sport",
-      "section": "sport",
-      "image": "https://www.prosport.ro/wp-content/uploads/2026/12/alexandru-isfan-a-facut-show-in-spania-a-marcat-de-doua-ori-dar-a-urmat-un-final-dramatic-1400x840.jpg",
-      "publishedAt": "2026-12-01T05:56:19.000Z",
-      "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "Digi Sport"
-      ],
-      "variants": [
-        {
-          "source": "Prosport",
-          "title": "Alexandru Ișfan a făcut show în Spania! A marcat de două ori, dar a urmat un final dramatic",
-          "link": "https://www.prosport.ro/fotbal-extern/campionate-externe/alexandru-isfan-doua-goluri-oviedo-20579898",
-          "publishedAt": "2026-12-01T05:56:19.000Z"
-        },
-        {
-          "source": "Digi Sport",
-          "title": "Alexandru Ișfan, spectacol în Spania: a marcat de două ori",
-          "link": "https://www.digisport.ro/fotbal/alexandru-isfan-spectacol-in-spania-a-marcat-de-doua-ori-4634817",
-          "publishedAt": "2026-11-30T21:43:25.000Z"
-        }
-      ]
-    },
-    {
-      "id": "ireal-dinamo-l-a-pierdut-pe-david-matei-eroul-craiovei-pentru-2450-de-lei-m-au-a",
-      "title": "Ireal! Dinamo l-a pierdut pe David Matei, eroul Craiovei, pentru 2450 de lei: „M-au amenințat că mă spun lui Borcea!”",
-      "summary": "David Matei (20 de ani) a marcat două goluri în meciul pe care Universitatea Craiova l-a câștigat în fața celor de la Dinamo București, scor 3-1, în etapa a 17-a din Superliga României, dar puțini știu că gruparea din…",
-      "link": "https://www.prosport.ro/fotbal-intern/superliga/david-matei-dinamo-bucuresti-craiova-20579852",
-      "source": "Prosport",
-      "scope": "sport",
-      "bucket": "sport",
-      "section": "sport",
-      "image": "https://www.prosport.ro/wp-content/uploads/2026/11/universitatea-craiova-dinamo-bucuresti-superliga-superbet-30112026-9-1400x1050.jpg",
-      "publishedAt": "2026-11-30T21:46:40.000Z",
-      "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "Digi Sport"
-      ],
-      "variants": [
-        {
-          "source": "Prosport",
-          "title": "Ireal! Dinamo l-a pierdut pe David Matei, eroul Craiovei, pentru 2450 de lei: „M-au amenințat că mă spun lui Borcea!”",
-          "link": "https://www.prosport.ro/fotbal-intern/superliga/david-matei-dinamo-bucuresti-craiova-20579852",
-          "publishedAt": "2026-11-30T21:46:40.000Z"
-        },
-        {
-          "source": "Digi Sport",
-          "title": "David Matei, categoric după ce a marcat o \"dublă\" în Universitatea Craiova - Dinamo 3-1: \"Am fost mai buni la tot\"",
-          "link": "https://www.digisport.ro/fotbal/liga-1/david-matei-categoric-dupa-ce-a-marcat-o-dubla-in-universitatea-craiova-dinamo-3-1-am-fost-mai-buni-la-tot-4634659",
-          "publishedAt": "2026-11-30T20:46:25.000Z"
-        }
-      ]
-    },
-    {
-      "id": "declaratii-coelho-a-folosit-un-singur-cuvant-pentru-a-descrie-ce-a-reusit-craiov",
-      "title": "DECLARAȚII Coelho a folosit un singur cuvânt pentru a descrie ce a reușit Craiova cu Dinamo în prima repriză",
-      "summary": "Filipe Coelho s-a arătat extrem de încântat de jocul pe care elevii lui l-au prestat în prima repriză a meciului cu Dinamo București, pe care Universitatea Craiova l-a câștigat cu scorul de 3-1. Tehnicianul portughez…",
-      "link": "https://www.prosport.ro/fotbal-intern/superliga/filipe-coelho-declaratii-craiova-dinamo-20579844",
-      "source": "Prosport",
-      "scope": "sport",
-      "bucket": "sport",
-      "section": "sport",
-      "image": "https://www.prosport.ro/wp-content/uploads/2026/11/coelho-a-folosit-un-singur-cuvant-pentru-a-descrie-ce-a-reusit-craiova-cu-dinamo-in-prima-repriza-1400x1050.jpg",
-      "publishedAt": "2026-11-30T21:17:31.000Z",
-      "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "Digi Sport"
-      ],
-      "variants": [
-        {
-          "source": "Prosport",
-          "title": "DECLARAȚII Coelho a folosit un singur cuvânt pentru a descrie ce a reușit Craiova cu Dinamo în prima repriză",
-          "link": "https://www.prosport.ro/fotbal-intern/superliga/filipe-coelho-declaratii-craiova-dinamo-20579844",
-          "publishedAt": "2026-11-30T21:17:31.000Z"
-        },
-        {
-          "source": "Digi Sport",
-          "title": "Filipe Coelho a avut o singură nemulțumire, după Universitatea Craiova – Dinamo 3-1",
-          "link": "https://www.digisport.ro/fotbal/liga-1/filipe-coelho-a-avut-o-singura-nemultumire-dupa-universitatea-craiova-dinamo-3-1-4634683",
-          "publishedAt": "2026-11-30T20:44:45.000Z"
-        }
-      ]
-    },
-    {
-      "id": "bancu-a-scris-istorie-in-tricoul-craiovei-si-a-venit-cu-fiul-lui-la-interviu-cin",
-      "title": "Bancu a scris istorie în tricoul Craiovei și a venit cu fiul lui la interviu: „Cine e cel mai bun jucător?”",
-      "summary": "Nicușor Bancu (34 de ani) a sărbătorit meciul cu numărul 466 în tricoul Universității Craiova cu o victorie clară în fața rivalei Dinamo, scor 3-1 pe „Ion Oblemenco”, în epilogul etapei cu numărul 17 din Superliga…",
-      "link": "https://www.gsp.ro/fotbal/liga-1/nicusor-bancu-reactie-meci-466-victorie-craiova-dinamo-1004789.html",
-      "source": "GSP",
-      "scope": "sport",
-      "bucket": "sport",
-      "section": "sport",
-      "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/30112026/8ad57c4f-5a50-4639-a26e-210de8f6bd08.jpg?width=290&height=208",
-      "publishedAt": "2026-11-30T21:10:05.000Z",
-      "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "Digi Sport"
-      ],
-      "variants": [
-        {
-          "source": "GSP",
-          "title": "Bancu a scris istorie în tricoul Craiovei și a venit cu fiul lui la interviu: „Cine e cel mai bun jucător?”",
-          "link": "https://www.gsp.ro/fotbal/liga-1/nicusor-bancu-reactie-meci-466-victorie-craiova-dinamo-1004789.html",
-          "publishedAt": "2026-11-30T21:10:05.000Z"
-        },
-        {
-          "source": "Digi Sport",
-          "title": "Nicușor Bancu a scris istorie la Universitatea Craiova și a făcut anunțul despre viitorul său la echipă",
-          "link": "https://www.digisport.ro/fotbal/liga-1/nicusor-bancu-a-scris-istorie-la-universitatea-craiova-si-a-facut-anuntul-despre-viitorul-sau-la-echipa-4634763",
-          "publishedAt": "2026-11-30T21:02:18.000Z"
-        }
-      ]
-    },
-    {
-      "id": "ionel-danciulescu-a-vazut-o-pe-dinamo-cu-universitatea-craiova-si-nu-s-a-ferit-e",
-      "title": "Ionel Dănciulescu a văzut-o pe Dinamo cu Universitatea Craiova și nu s-a ferit: ”E inadmisibil”",
-      "summary": "Ionel Dănciulescu a văzut-o pe Dinamo cu Universitatea Craiova și nu s-a ferit: ”E inadmisibil”",
-      "link": "https://www.digisport.ro/fotbal/liga-1/ionel-danciulescu-a-vazut-o-pe-dinamo-cu-universitatea-craiova-si-nu-s-a-ferit-e-inadmisibil-4634771",
+      "id": "ce-a-urmat-pentru-ianis-hagi-in-cupa-turciei-dupa-ce-a-marcat-golul-etapei-in-ca",
+      "title": "Ce a urmat pentru Ianis Hagi în Cupa Turciei, după ce a marcat golul etapei în campionat pentru Alanyaspor",
+      "summary": "Ce a urmat pentru Ianis Hagi în Cupa Turciei, după ce a marcat golul etapei în campionat pentru Alanyaspor",
+      "link": "https://www.digisport.ro/fotbal/ce-a-urmat-pentru-ianis-hagi-in-cupa-turciei-dupa-ce-a-marcat-golul-etapei-in-campionat-pentru-alanyaspor-4636685",
       "source": "Digi Sport",
       "scope": "sport",
       "bucket": "sport",
       "section": "sport",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDQl/MkYwMiUyRjI2NjU4NDRfMjY2NTg0NF9T/Y3JlZW5zaG90LTIwMjYtMDQtMDItMTUx/NzQxLnBuZyZoYXNoPTM5MGZjNTcwOWFiN2JkNTdkYWFiMGQ1ZGNmYjUxOTU5.png",
-      "publishedAt": "2026-11-30T21:08:34.000Z",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwMSUyRjMwOTU0NjdfMzA5NTQ2N19p/YW5pcy1oYWdpLmpwZyZoYXNoPTc4MzIz/ODA1OTEyN2ZkYmZjZjdiYmUwOTFiNWM1Nzg4.jpg",
+      "publishedAt": "2026-12-01T21:50:39.000Z",
       "promoted": false,
       "coverage": 2,
       "alsoIn": [
@@ -2308,150 +2026,183 @@
       "variants": [
         {
           "source": "Digi Sport",
-          "title": "Ionel Dănciulescu a văzut-o pe Dinamo cu Universitatea Craiova și nu s-a ferit: ”E inadmisibil”",
-          "link": "https://www.digisport.ro/fotbal/liga-1/ionel-danciulescu-a-vazut-o-pe-dinamo-cu-universitatea-craiova-si-nu-s-a-ferit-e-inadmisibil-4634771",
-          "publishedAt": "2026-11-30T21:08:34.000Z"
+          "title": "Ce a urmat pentru Ianis Hagi în Cupa Turciei, după ce a marcat golul etapei în campionat pentru Alanyaspor",
+          "link": "https://www.digisport.ro/fotbal/ce-a-urmat-pentru-ianis-hagi-in-cupa-turciei-dupa-ce-a-marcat-golul-etapei-in-campionat-pentru-alanyaspor-4636685",
+          "publishedAt": "2026-12-01T21:50:39.000Z"
         },
         {
           "source": "GSP",
-          "title": "Legenda lui Dinamo trage semnalul de alarmă: „Campos trebuie să intervină”",
-          "link": "https://www.gsp.ro/fotbal/liga-1/craiova-dinamo-ionel-danciulescu-declaratii-1004785.html",
-          "publishedAt": "2026-11-30T20:15:27.000Z"
+          "title": "După ce a marcat în campionat, Ianis Hagi a fost lăsat pe bancă în Cupă",
+          "link": "https://www.gsp.ro/international/stranieri/ianis-hagi-lasat-pe-banca-in-cupa-turciei-1005120.html",
+          "publishedAt": "2026-12-01T19:22:59.000Z"
         }
       ]
     },
     {
-      "id": "nuno-campos-dupa-craiova-dinamo-3-1-imi-asum-ce-a-spus-despre-olteni-la-finalul-",
-      "title": "Nuno Campos, după Craiova - Dinamo 3-1: ”Îmi asum”. Ce a spus despre olteni la finalul jocului din Bănie",
-      "summary": "Nuno Campos, după Craiova - Dinamo 3-1: ”Îmi asum”. Ce a spus despre olteni la finalul jocului din Bănie",
-      "link": "https://www.digisport.ro/fotbal/liga-1/nuno-campos-dupa-craiova-dinamo-3-1-imi-asum-ce-a-spus-despre-olteni-la-finalul-jocului-din-banie-4634657",
+      "id": "declaratii-ce-a-zis-domnul-becali-arnold-garita-s-a-dezlantuit-la-microfon-mesaj",
+      "title": "DECLARAȚII „Ce a zis domnul Becali?”. Arnold Garita s-a dezlănțuit la microfon: mesaj pentru patron și pentru Reghecampf!",
+      "summary": "Arnold Garita (31 de ani) a făcut spectacol la microfon după golul înscris în meciul FCSB – Csikszereda, scor final 4-0. Camerunezul a ieșit la rampă în cel de-al doilea minut al confruntării din ultima etapă a fazei…",
+      "link": "https://www.prosport.ro/cupa-romaniei/arnold-garita-s-a-dezlantuit-la-microfon-mesaj-pentru-patron-si-pentru-reghecampf-20580393",
+      "source": "Prosport",
+      "scope": "sport",
+      "bucket": "sport",
+      "section": "sport",
+      "image": "https://www.prosport.ro/wp-content/uploads/2026/12/arnold-garita-s-a-dezlantuit-la-microfon-mesaj-pentru-patron-si-pentru-reghecampf.jpg",
+      "publishedAt": "2026-12-01T21:45:17.000Z",
+      "promoted": false,
+      "coverage": 2,
+      "alsoIn": [
+        "Digi Sport"
+      ],
+      "variants": [
+        {
+          "source": "Prosport",
+          "title": "DECLARAȚII „Ce a zis domnul Becali?”. Arnold Garita s-a dezlănțuit la microfon: mesaj pentru patron și pentru Reghecampf!",
+          "link": "https://www.prosport.ro/cupa-romaniei/arnold-garita-s-a-dezlantuit-la-microfon-mesaj-pentru-patron-si-pentru-reghecampf-20580393",
+          "publishedAt": "2026-12-01T21:45:17.000Z"
+        },
+        {
+          "source": "Digi Sport",
+          "title": "Arnold Garita, de neoprit la interviu după FCSB - Csikszereda 4-0! Pentru cine a fost gestul de la gol",
+          "link": "https://www.digisport.ro/fotbal/cupa-romaniei/arnold-garita-de-neoprit-la-interviu-dupa-fcsb-csikszereda-4-0-pentru-cine-a-fost-gestul-de-la-gol-4636527",
+          "publishedAt": "2026-12-01T20:43:12.000Z"
+        }
+      ]
+    },
+    {
+      "id": "dinamo-sau-craiova-pe-cine-vrea-patronul-fcsb-in-sferturile-cupei-romaniei-betan",
+      "title": "„Dinamo sau Craiova?” » Pe cine vrea patronul FCSB în sferturile Cupei României Betano",
+      "summary": "După FCSB - Csikszereda, scor 4-0, Gigi Becali a spus pe cine își dorește să întâlnească echipa lui în sferturile Cupei României Betano. FCSB s-a calificat în sferturi de pe primul loc al grupei C și va da în faza…",
+      "link": "https://www.gsp.ro/fotbal/cupa-romaniei/fcsb-gigi-becali-dinamo-craiova-sferturi-1005153.html",
+      "source": "GSP",
+      "scope": "sport",
+      "bucket": "sport",
+      "section": "sport",
+      "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/29092026/b2ac2966-5cd3-4d9f-833a-646d7d3049ee.jpg?width=290&height=208",
+      "publishedAt": "2026-12-01T21:32:39.000Z",
+      "promoted": false,
+      "coverage": 2,
+      "alsoIn": [
+        "Digi Sport"
+      ],
+      "variants": [
+        {
+          "source": "GSP",
+          "title": "„Dinamo sau Craiova?” » Pe cine vrea patronul FCSB în sferturile Cupei României Betano",
+          "link": "https://www.gsp.ro/fotbal/cupa-romaniei/fcsb-gigi-becali-dinamo-craiova-sferturi-1005153.html",
+          "publishedAt": "2026-12-01T21:32:39.000Z"
+        },
+        {
+          "source": "Digi Sport",
+          "title": "FCSB, FC Bihor, ”U” Cluj și Petrolul s-au calificat în sferturile Cupei României! CFR, FC Argeș și Csikszereda, eliminate",
+          "link": "https://www.digisport.ro/fotbal/cupa-romaniei/fcsb-fc-bihor-u-cluj-si-petrolul-s-au-calificat-in-sferturile-cupei-romaniei-cfr-fc-arges-si-csikszereda-eliminate-4633743",
+          "publishedAt": "2026-12-01T20:10:52.000Z"
+        },
+        {
+          "source": "Digi Sport",
+          "title": "FC Bihor - FC Argeș 1-1. Orădenii au terminat sub FCSB, dar s-au calificat în sferturile Cupei României",
+          "link": "https://www.digisport.ro/fotbal/cupa-romaniei/fc-bihor-fc-arges-1-1-oradenii-au-terminat-sub-fcsb-dar-s-au-calificat-in-sferturile-cupei-romaniei-4636411",
+          "publishedAt": "2026-12-01T20:10:03.000Z"
+        }
+      ]
+    },
+    {
+      "id": "karlo-muhar-nu-va-juca-denis-alibec-cu-noi-asta-este-bine-gsp",
+      "title": "Karlo Muhar: „Nu va juca Denis Alibec cu noi? Asta este bine”",
+      "summary": "Karlo Muhar, fotbalistul celor de la FCSB, a reacționat după ce echipa sa s-a calificat în sferturile Cupei României în urma unei victorii cu 4-0 în fața celor de la Csikszereda. Fotbalistul a vorbit despre meci, dar și…",
+      "link": "https://www.gsp.ro/fotbal/cupa-romaniei/karlo-muhar-fcsb-csikszereda-cupa-romaniei-1005146.html",
+      "source": "GSP",
+      "scope": "sport",
+      "bucket": "sport",
+      "section": "sport",
+      "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/01122026/be9f43fb-3768-4606-a2eb-114a50731a9e.jpeg?width=290&height=208",
+      "publishedAt": "2026-12-01T21:19:47.000Z",
+      "promoted": false,
+      "coverage": 2,
+      "alsoIn": [
+        "Digi Sport"
+      ],
+      "variants": [
+        {
+          "source": "GSP",
+          "title": "Karlo Muhar: „Nu va juca Denis Alibec cu noi? Asta este bine”",
+          "link": "https://www.gsp.ro/fotbal/cupa-romaniei/karlo-muhar-fcsb-csikszereda-cupa-romaniei-1005146.html",
+          "publishedAt": "2026-12-01T21:19:47.000Z"
+        },
+        {
+          "source": "Digi Sport",
+          "title": "Laurențiu Reghecampf a surprins pe toată lumea, după FCSB - Csikszereda 4-0 + Ce a spus despre Denis Alibec",
+          "link": "https://www.digisport.ro/fotbal/cupa-romaniei/laurentiu-reghecampf-a-surprins-pe-toata-lumea-dupa-fcsb-csikszereda-4-0-ce-a-spus-despre-denis-alibec-4636559",
+          "publishedAt": "2026-12-01T20:34:07.000Z"
+        },
+        {
+          "source": "GSP",
+          "title": "Arnold Garita, mesaj despre viitorul său: „Domnul Becali ce a spus?”",
+          "link": "https://www.gsp.ro/fotbal/cupa-romaniei/arnold-garita-reactie-viitor-fcsb-csikszereda-cupa-romaniei-1005142.html",
+          "publishedAt": "2026-12-01T20:32:27.000Z"
+        }
+      ]
+    },
+    {
+      "id": "u-cluj-n-a-avut-mila-9-0-in-cupa-romaniei-si-calificare-de-pe-primul-loc-un-pust",
+      "title": "”U” Cluj n-a avut milă: 9-0 în Cupa României și calificare de pe primul loc. Un puști a reușit hat-trick-ul",
+      "summary": "”U” Cluj n-a avut milă: 9-0 în Cupa României și calificare de pe primul loc. Un puști a reușit hat-trick-ul",
+      "link": "https://www.digisport.ro/fotbal/cupa-romaniei/u-cluj-n-a-avut-mila-9-0-in-cupa-romaniei-si-calificare-de-pe-primul-loc-un-pusti-a-reusit-hat-trick-ul-4636319",
       "source": "Digi Sport",
       "scope": "sport",
       "bucket": "sport",
       "section": "sport",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTEl/MkYzMCUyRjMwOTM5MzJfMzA5MzkzMl9u/dW5vLWNhbXBvcy5qcGcmaGFzaD1kMDcx/YjljM2QyZWRiMTI3MTM4MmQwYmY4YTNiZGIwNQ==.jpg",
-      "publishedAt": "2026-11-30T20:37:51.000Z",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwMSUyRjMwOTUzNTlfMzA5NTM1OV9w/cm9ncmVzdWwtc3BhcnRhYy11LWNsdWou/anBnJmhhc2g9Njc2YmE0NzVjNmRmODIyM2EyZjNjYTQ4MDkxNDVlYjA=.jpg",
+      "publishedAt": "2026-12-01T19:17:38.000Z",
       "promoted": false,
-      "coverage": 3,
+      "coverage": 2,
       "alsoIn": [
-        "Prosport",
         "GSP"
       ],
       "variants": [
         {
           "source": "Digi Sport",
-          "title": "Nuno Campos, după Craiova - Dinamo 3-1: ”Îmi asum”. Ce a spus despre olteni la finalul jocului din Bănie",
-          "link": "https://www.digisport.ro/fotbal/liga-1/nuno-campos-dupa-craiova-dinamo-3-1-imi-asum-ce-a-spus-despre-olteni-la-finalul-jocului-din-banie-4634657",
-          "publishedAt": "2026-11-30T20:37:51.000Z"
-        },
-        {
-          "source": "Prosport",
-          "title": "DECLARAȚII Nuno Campos a numit VINOVATUL, în direct la TV, pentru dezastrul lui Dinamo de la Craiova: „Am făcut multe greșeli!”",
-          "link": "https://www.prosport.ro/fotbal-intern/superliga/nuno-campos-vinovat-dinamo-craiova-20579826",
-          "publishedAt": "2026-11-30T20:34:32.000Z"
+          "title": "”U” Cluj n-a avut milă: 9-0 în Cupa României și calificare de pe primul loc. Un puști a reușit hat-trick-ul",
+          "link": "https://www.digisport.ro/fotbal/cupa-romaniei/u-cluj-n-a-avut-mila-9-0-in-cupa-romaniei-si-calificare-de-pe-primul-loc-un-pusti-a-reusit-hat-trick-ul-4636319",
+          "publishedAt": "2026-12-01T19:17:38.000Z"
         },
         {
           "source": "GSP",
-          "title": "Nuno Campos: „Eu sunt responsabil pentru tot!”",
-          "link": "https://www.gsp.ro/fotbal/liga-1/nuno-campos-declaratii-craiova-dinamo-1004788.html",
-          "publishedAt": "2026-11-30T20:34:09.000Z"
+          "title": "U Cluj a făcut scor ASTRONOMIC cu formația din Liga 3 în Cupa României » MVP a fost un puști de 16 ani",
+          "link": "https://www.gsp.ro/fotbal/cupa-romaniei/progresul-spartac-u-cluj-cupa-romaniei-1005114.html",
+          "publishedAt": "2026-12-01T19:11:41.000Z"
         }
       ]
     },
     {
-      "id": "florin-tanase-le-a-inchis-gura-cipriotilor-ce-a-facut-dupa-ce-gigi-becali-a-vorb",
-      "title": "Florin Tănase le-a închis gura ciprioților! Ce a făcut după ce Gigi Becali a vorbit despre revenirea la FCSB",
-      "summary": "Dorit înapoi la FCSB de Gigi Becali (68 de ani), Florin Tănase (31 de ani) a marcat pentru Omonia Nicosia, punând astfel umărul la o victorie importantă. S-a întâmplat în meciul din etapa cu numărul 11. Datorită…",
-      "link": "https://www.prosport.ro/fotbal-extern/florin-tanase-gol-omonia-nicosia-2-20579917",
-      "source": "Prosport",
-      "scope": "sport",
-      "bucket": "sport",
-      "section": "sport",
-      "image": "https://www.prosport.ro/wp-content/uploads/2026/12/florin-tanase-le-a-inchis-gura-cipriotilor-ce-a-facut-dupa-ce-gigi-becali-a-vorbit-despre-revenirea-la-fcsb-1400x840.jpg",
-      "publishedAt": "2026-12-01T06:42:08.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "abia-astepta-paula-badosa-a-spus-totul-in-trei-cuvinte-despre-simona-halep-dupa-",
-      "title": "Abia aștepta! Paula Badosa a spus totul în trei cuvinte despre Simona Halep, după marea revedere",
-      "summary": "Abia aștepta! Paula Badosa a spus totul în trei cuvinte despre Simona Halep, după marea revedere",
-      "link": "https://www.digisport.ro/tenis/abia-astepta-paula-badosa-a-spus-totul-in-trei-cuvinte-despre-simona-halep-dupa-marea-revedere-4635043",
+      "id": "ce-dezastru-radu-dragusin-parte-din-teapa-de-130-de-milioane-de-euro-digi-sport",
+      "title": "Ce dezastru! Radu Drăgușin, parte din \"țeapa de 130 de milioane de euro\"",
+      "summary": "Ce dezastru! Radu Drăgușin, parte din \"țeapa de 130 de milioane de euro\"",
+      "link": "https://www.digisport.ro/fotbal/serie-a/ce-dezastru-radu-dragusin-parte-din-teapa-de-130-de-milioane-de-euro-4635749",
       "source": "Digi Sport",
       "scope": "sport",
       "bucket": "sport",
       "section": "sport",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwMSUyRjMwOTQxNDZfMzA5NDE0Nl9p/bWFnZS00NC5wbmcmaGFzaD0wYmIwYjBl/ZDBlNTkyMWFhMjE3Y2M4ODViZjgxYzhkMw==.png",
-      "publishedAt": "2026-12-01T06:42:03.000Z",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwMSUyRjMwOTUwODBfMzA5NTA4MF9k/cmFndXNpbi5wbmcmaGFzaD1mMGUwMjJl/MmMxMGYzMDUxNDc4YmIwNWEzYzVhNjY3Yw==.png",
+      "publishedAt": "2026-12-02T05:28:05.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "s-au-confirmat-temerile-lui-hansi-flick-an-incheiat-pentru-frenkie-de-jong-gsp",
-      "title": "S-au confirmat temerile lui Hansi Flick » An încheiat pentru Frenkie de Jong",
-      "summary": "Mijlocașul olandez al Barcelonei, Frenkie de Jong, a ieșit accidentat la gambă din meciul cu Deportivo La Coruna (5-1). Hansi Flick își exprimase îngrijorarea imediat după fluierul final al meciului cu Deportivo: „Cred…",
-      "link": "https://www.gsp.ro/international/campionate/frenkie-de-jong-accidentare-barcelona-an-incheiat-1004873.html",
+      "id": "cristi-chivu-i-a-decis-viitorul-jucatorului-sau-dupa-succesul-dramatic-cu-genoa-",
+      "title": "Cristi Chivu i-a decis viitorul jucătorului său după succesul dramatic cu Genoa, apoi i-a blocat pe jurnaliști: „Nu vin aici să fac declarații pompoase”",
+      "summary": "Cristi Chivu (46 de ani), tehnicianul român al celor de la Inter, a tras concluziile după ce echipa lui a învins-o cu 1-0 pe Genoa, echipa patronată de Dan Șucu, în faza optimilor de finală din Cupa Italiei. Acesta și-a…",
+      "link": "https://www.gsp.ro/international/campionate/cristi-chivu-reactie-dupa-inter-genoa-cupa-italiei-optimi-1005192.html",
       "source": "GSP",
       "scope": "sport",
       "bucket": "sport",
       "section": "sport",
-      "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/01122026/0de4e806-6f8c-4a7e-90c1-43fa6ee75b1a.jpg?width=290&height=208",
-      "publishedAt": "2026-12-01T06:31:48.000Z",
+      "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/02122026/5b949014-b97a-4cb0-ad9a-d05b33dbd2ff.jpg?width=290&height=208",
+      "publishedAt": "2026-12-02T05:15:04.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
-    },
-    {
-      "id": "abia-pot-merge-stau-mai-mult-in-pat-rica-raducanu-refuza-operatia-mi-e-frica-dig",
-      "title": "\"Abia pot merge! Stau mai mult în pat!\" Rică Răducanu refuză operația: \"Mi-e frică!\"",
-      "summary": "La 80 de ani, Rică Răducanu traversează o nouă perioadă dificilă din punct de vedere medical.",
-      "link": "https://www.digisport.ro/special/abia-pot-merge-stau-mai-mult-in-pat-rica-raducanu-refuza-operatia-mi-e-frica-4635019",
-      "source": "Digi Sport",
-      "scope": "sport",
-      "bucket": "sport",
-      "section": "sport",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDIyJTJGMDYl/MkYyNSUyRjE1MzQwNTdfMTUzNDA1N19y/aWNhLmpwZyZoYXNoPTMyOTU5NjMyMGRlMjBjNTM2M2IxMjJmZGUxZmJiOGIy.jpg",
-      "publishedAt": "2026-12-01T06:30:00.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "pe-langa-danny-armstrong-si-alaa-bellaarouch-dinamo-a-mai-primit-o-mare-lovitura",
-      "title": "Pe lângă Danny Armstrong și Alaa Bellaarouch, Dinamo a mai primit o mare lovitură la 1-3 cu Universitatea Craiova",
-      "summary": "Pe lângă Danny Armstrong și Alaa Bellaarouch, Dinamo a mai primit o mare lovitură la 1-3 cu Universitatea Craiova",
-      "link": "https://www.digisport.ro/fotbal/liga-1/pe-langa-danny-armstrong-si-alaa-bellaarouch-dinamo-a-mai-primit-o-mare-lovitura-la-1-3-cu-universitatea-craiova-4635003",
-      "source": "Digi Sport",
-      "scope": "sport",
-      "bucket": "sport",
-      "section": "sport",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTEl/MkYwMSUyRjMwMzk0ODZfMzAzOTQ4Nl9w/cm9maW1lZGlhLTExNDY5MTE3MjQuanBn/Jmhhc2g9ZDFhY2ZmYjQzZGUxMjg4YzBjOGVhMjYzM2IwYjk5ZmY=.jpg",
-      "publishedAt": "2026-12-01T06:11:50.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": [],
-      "variants": [
-        {
-          "source": "Digi Sport",
-          "title": "Pe lângă Danny Armstrong și Alaa Bellaarouch, Dinamo a mai primit o mare lovitură la 1-3 cu Universitatea Craiova",
-          "link": "https://www.digisport.ro/fotbal/liga-1/pe-langa-danny-armstrong-si-alaa-bellaarouch-dinamo-a-mai-primit-o-mare-lovitura-la-1-3-cu-universitatea-craiova-4635003",
-          "publishedAt": "2026-12-01T06:11:50.000Z"
-        },
-        {
-          "source": "Digi Sport",
-          "title": "Andrei Nicolescu a spus-o direct, după Universitatea Craiova - Dinamo 3-1: ”Armstrong este unul dintre ei”",
-          "link": "https://www.digisport.ro/fotbal/liga-1/andrei-nicolescu-a-spus-o-direct-dupa-universitatea-craiova-dinamo-3-1-armstrong-este-unul-dintre-ei-4634775",
-          "publishedAt": "2026-11-30T20:56:10.000Z"
-        },
-        {
-          "source": "Digi Sport",
-          "title": "OUT! Alaa Bellaarouch a apărut la interviu după Craiova - Dinamo 3-1 și a făcut anunțul",
-          "link": "https://www.digisport.ro/fotbal/liga-1/out-alaa-bellaarouch-a-aparut-la-interviu-dupa-craiova-dinamo-3-1-si-a-facut-anuntul-4634675",
-          "publishedAt": "2026-11-30T20:37:59.000Z"
-        }
-      ]
     }
   ]
 }
