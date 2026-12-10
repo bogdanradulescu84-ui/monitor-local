@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:40:04.689Z",
+  "generatedAt": "2026-12-10T10:19:45.370Z",
   "site": {
     "name": "Buzău365",
     "nameEmphasis": "365",
@@ -14,7 +14,7 @@
     "disclosure": ""
   },
   "editorialFiltered": 1,
-  "editorialPromoted": 2,
+  "editorialPromoted": 0,
   "sections": [
     {
       "id": "local",
@@ -159,14 +159,14 @@
     }
   ],
   "counts": {
-    "local": 13,
-    "politica": 7,
-    "administratie": 3,
-    "economie": 3,
-    "comunitate": 8,
+    "local": 4,
+    "politica": 1,
+    "administratie": 0,
+    "economie": 0,
+    "comunitate": 1,
     "national": 30,
     "sport": 12,
-    "diverse": 45
+    "diverse": 13
   },
   "sources": [
     {
@@ -183,21 +183,21 @@
     },
     {
       "feed": "Știri de Buzău",
-      "ok": true,
-      "kept": 25,
-      "error": null
+      "ok": false,
+      "kept": 0,
+      "error": "HTTP 415"
     },
     {
       "feed": "Știri din Surse",
-      "ok": true,
-      "kept": 9,
-      "error": null
+      "ok": false,
+      "kept": 0,
+      "error": "HTTP 415"
     },
     {
       "feed": "Campus TV Buzău",
-      "ok": true,
-      "kept": 10,
-      "error": null
+      "ok": false,
+      "kept": 0,
+      "error": "HTTP 415"
     },
     {
       "feed": "Buzoienii",
@@ -207,15 +207,15 @@
     },
     {
       "feed": "Șansa News",
-      "ok": true,
-      "kept": 15,
-      "error": null
+      "ok": false,
+      "kept": 0,
+      "error": "HTTP 415"
     },
     {
       "feed": "Observatorul Buzoian",
-      "ok": true,
-      "kept": 8,
-      "error": null
+      "ok": false,
+      "kept": 0,
+      "error": "HTTP 415"
     },
     {
       "feed": "Digi24",
@@ -232,13 +232,13 @@
     {
       "feed": "DC News",
       "ok": true,
-      "kept": 25,
+      "kept": 24,
       "error": null
     },
     {
       "feed": "Antena 3",
       "ok": true,
-      "kept": 25,
+      "kept": 24,
       "error": null
     },
     {
@@ -249,9 +249,9 @@
     },
     {
       "feed": "Recorder",
-      "ok": true,
-      "kept": 1,
-      "error": null
+      "ok": false,
+      "kept": 0,
+      "error": "HTTP 415"
     },
     {
       "feed": "GSP",
@@ -268,135 +268,82 @@
     {
       "feed": "Prosport",
       "ok": true,
-      "kept": 20,
+      "kept": 19,
       "error": null
     }
   ],
   "articles": [
     {
-      "id": "epurarile-din-pnl-ionut-stroe-acuza-presiunii-din-partea-conducerii-liberale-nu-",
-      "title": "Epurările din PNL.. Ionuț Stroe acuză presiunii din partea conducerii liberale: \"Nu am cedat!\"",
-      "summary": "Ionuț Stroe, deputat liberal, a criticat conducerea PNL, pornind de la proiectul de eliminare asupra impozitării contractelor part-time și a mărturisit că aproximativ 20 de parlamentari liberali sunt supuși presiunilor…",
-      "link": "https://www.dcnews.ro/epurarile-pnl-ionut-stroe-acuza-presiunii-partea-conducerii_1101714.html",
-      "source": "DC News",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "https://www.dcnews.ro/thumbs/landscape/2026/12/09/epurarile-pnl-ionut-stroe-acuza-presiunii-partea-conducerii-5475480.jpeg",
-      "publishedAt": "2026-12-09T20:28:00.000Z",
-      "promoted": true,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "primarul-usr-din-bacau-suspect-in-dosarul-dna-al-spitalului-stiripesurse-ro",
-      "title": "Primarul USR din Bacău, suspect în dosarul DNA al spitalului",
-      "summary": "Primarul USR din Bacău, suspect în dosarul DNA al spitalului Stiripesurse",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPcVNZZE5kRzJPak9ydXV2c3ktMklINExEa2lQSlBsODJ0S0dtRUFpTGdkbDVmeHpidVN6cG9KamdVbFpMSlplZXBkdTVhUUpGWmYzbjlQMVFZNWlCSFhRWDk4QmlCSWJvZWpyRXBQSWhMV0lYYWFYWkdseEN4UklmVmdUNVJtUG1SS3E1T1VEc2JVQUpRdlJpcjJvTk9RbjBKR2ExZkhSTTVvWXNEODdKNlhVVFdPWnJ5NzEwY2RZTnBSVUNQWWNrMlJ5OEhaTDFIT054b1dwZE5RTlkyWmVyRDlOa2c4QjIyQ1Y5QWE3MU5PaVNNbUpkZnZsNVN3emdYTWJxYnlaRzZsckphSDFLOFFadEFzbmFwbGd3?oc=5",
-      "source": "Stiripesurse.ro",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "",
-      "publishedAt": "2026-12-09T16:10:56.000Z",
-      "promoted": true,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "play-strindberg-o-noua-premiera-la-teatrul-george-ciprian-stiri-de-buzau",
-      "title": "„Play Strindberg”, o nouă premieră la Teatrul „George Ciprian”",
-      "summary": "Articolul „Play Strindberg”, o nouă premieră la Teatrul „George Ciprian” se poate citi integral pe Stiri de Buzau . „Play Strindberg”, de Friedrich Dürrenmatt, este cea mai nouă premieră a Teatrului „George Ciprian” din…",
-      "link": "https://stiridebuzau.ro/play-strindberg-o-noua-premiera-la-teatrul-george-ciprian/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/IMG-20261209-WA0003-300x169.jpg",
-      "publishedAt": "2026-12-09T18:33:17.000Z",
-      "promoted": false,
-      "coverage": 3,
-      "alsoIn": [
-        "Campus TV Buzău",
-        "Observatorul Buzoian"
-      ],
-      "variants": [
-        {
-          "source": "Știri de Buzău",
-          "title": "„Play Strindberg”, o nouă premieră la Teatrul „George Ciprian”",
-          "link": "https://stiridebuzau.ro/play-strindberg-o-noua-premiera-la-teatrul-george-ciprian/",
-          "publishedAt": "2026-12-09T18:33:17.000Z"
-        },
-        {
-          "source": "Campus TV Buzău",
-          "title": "O căsnicie transformată într-un „meci de box”. „Play Strindberg”, o nouă premieră la Teatrul „George Ciprian”",
-          "link": "https://www.campusbuzau.ro/o-casnicie-transformata-intr-un-meci-de-box-play-strindberg-o-noua-premiera-la-teatrul-george-ciprian/",
-          "publishedAt": "2026-12-09T17:42:00.000Z"
-        },
-        {
-          "source": "Observatorul Buzoian",
-          "title": "Casă închisă la premiera „Play Strindberg” de la Teatrul „George Ciprian”: Claudiu Bleonț, Adriana Irimescu și Bogdan Farcaș joacă vineri la Buzău",
-          "link": "https://www.observatorulbuzoian.ro/casa-inchisa-la-premiera-play-strindberg-de-la-teatrul-george-ciprian-claudiu-bleont-adriana-irimescu-si-bogdan-farcas-joaca-vineri-la-buzau/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=casa-inchisa-la-premiera-play-strindberg-de-la-teatrul-george-ciprian-claudiu-bleont-adriana-irimescu-si-bogdan-farcas-joaca-vineri-la-buzau",
-          "publishedAt": "2026-12-09T12:04:01.000Z"
-        }
-      ]
-    },
-    {
-      "id": "se-vor-mari-taxele-sau-nu-clm-buzau-va-da-verdictul-campus-tv-buzau",
-      "title": "Se vor mări taxele sau nu? CLM Buzău va da verdictul",
-      "summary": "Anul viitor aplicarea mecanismului de indexare cu rata inflației va fi opțională. În concluzie, impozitele și taxele care au crescut destul de mult anul acesta să fie exceptate în 2027 de la mecanismul general de…",
-      "link": "https://www.campusbuzau.ro/se-vor-mari-taxele-sau-nu-clm-buzau-va-da-verdictul/",
-      "source": "Campus TV Buzău",
+      "id": "misiune-incheiata-in-scutelnici-pierderile-de-gaze-au-fost-eliminate-opinia-buza",
+      "title": "Misiune încheiată în Scutelnici. Pierderile de gaze au fost eliminate",
+      "summary": "Joi dimineață, în jurul orei 5.30, un apel la 112 semnala prezența unui miros puternic de gaz și producerea unor bubuituri în zona instalației de gaze din apropierea satului Lipănescu, comuna Scutelnici. La fața locului…",
+      "link": "https://opiniabuzau.ro/misiune-incheiata-in-scutelnici-pierderile-de-gaze-au-fost-eliminate/",
+      "source": "Opinia Buzău",
       "scope": "local",
       "bucket": "buzau",
       "section": "diverse",
       "image": "",
-      "publishedAt": "2026-12-09T17:45:00.000Z",
+      "publishedAt": "2026-12-10T09:45:33.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "istoria-unui-festival-un-spatiu-dedicat-top-t-in-noul-centru-expozitional-al-buz",
-      "title": "Istoria unui festival. Un spațiu dedicat Top-T, în noul centru expozițional al Buzăului",
-      "summary": "Festivalul TOP T are un spațiu dedicat în noul centru expozițional amenajat în sediul reabilitat al Bibliotecii Județene „V. Voiculescu” din Buzău. Aici, vizitatorii pot descoperi o parte din istoria festivalului, de la…",
-      "link": "https://www.campusbuzau.ro/istoria-unui-festival-un-spatiu-dedicat-top-t-in-noul-centru-expozitional-al-buzaului/",
-      "source": "Campus TV Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "comunitate",
-      "image": "https://www.campusbuzau.ro/wp-content/uploads/2026/12/vlcsnap-2026-12-09-15h25m17s376-1024x576.png",
-      "publishedAt": "2026-12-09T17:43:00.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "o-iarna-cu-focul-pe-portii-caldura-cu-economie-in-majoritatea-gospodariilor-de-l",
-      "title": "O iarnă cu focul pe porții. Căldură cu economie, în majoritatea gospodăriilor de la țară",
-      "summary": "Când lemnele sunt scumpe, căldura nu mai ajunge în toate camerele. La țară, oamenii își drămuiesc proviziile, încălzesc doar încăperile în care își petrec timpul și caută soluții pentru a face față gerului. În comuna…",
-      "link": "https://www.campusbuzau.ro/o-iarna-cu-focul-pe-portii-caldura-cu-economie-in-majoritatea-gospodariilor-de-la-tarabeta/",
-      "source": "Campus TV Buzău",
+      "id": "foto-incendiu-pe-a7-o-masina-a-luat-foc-opinia-buzau",
+      "title": "FOTO / Incendiu pe A7. O mașină a luat foc",
+      "summary": "Pompierii buzoieni au fost solicitați să intervină, joi dimineață, pentru stingerea unui incendiu izbucnit la un autoturism pe Autostrada Moldovei, în zona localității Valea Râmnicului. Misiunea a fost anunțată la ora…",
+      "link": "https://opiniabuzau.ro/foto-incendiu-pe-a7-o-masina-a-luat-foc/",
+      "source": "Opinia Buzău",
       "scope": "local",
       "bucket": "buzau",
       "section": "diverse",
-      "image": "https://www.campusbuzau.ro/wp-content/uploads/2026/12/soba-lemne.jpg",
-      "publishedAt": "2026-12-09T17:43:00.000Z",
+      "image": "",
+      "publishedAt": "2026-12-10T09:39:26.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "treceri-de-pietoni-suprainaltate-masuri-de-siguranta-pe-strada-frasinet-campus-t",
-      "title": "Treceri de pietoni supraînălțate. Măsuri de siguranță pe strada Frăsinet",
-      "summary": "Strada Frăsinet se apropie de finalizare și traficul auto este fluid. Mai sunt câteva mici zone unde va trebui asfaltat și, de asemenea, vor trebui trasate marcajele de pe carosabil. Una dintre trecerile de pietoni va…",
-      "link": "https://www.campusbuzau.ro/treceri-de-pietoni-suprainaltate-masuri-de-siguranta-pe-strada-frasinet/",
-      "source": "Campus TV Buzău",
+      "id": "foto-bleont-in-premiera-pe-scena-buzoiana-la-30-de-ani-ai-teatrului-george-cipri",
+      "title": "FOTO / Bleonț, în premieră pe scena buzoiană, la 30 de ani ai Teatrului „George Ciprian”",
+      "summary": "„Nelimita este iubirea”, spune Claudiu Bleonț. Afirmația actorului deschide o discuție mai amplă despre om, libertate și felul în care ne construim propriul destin. Cât din viața noastră este determinat de datele…",
+      "link": "https://opiniabuzau.ro/actorul-claudiu-bleont-in-premiera-pe-scena-buzoiana-intre-limitele-destinului-si-infinitul-iubirii-la-30-de-ani-ai-teatrului-george-ciprian/",
+      "source": "Opinia Buzău",
       "scope": "local",
       "bucket": "buzau",
-      "section": "local",
+      "section": "diverse",
       "image": "",
-      "publishedAt": "2026-12-09T17:42:00.000Z",
+      "publishedAt": "2026-12-10T07:30:51.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "video-scurgere-de-gaze-la-o-sonda-din-scutelnici-cea-mai-apropiata-locuinta-se-a",
+      "title": "VIDEO/ Scurgere de gaze la o sondă din Scutelnici. Cea mai apropiată locuință se află la 500 metri",
+      "summary": "La o sondă de extracție a petrolului și gazelor naturale din comuna Scutelnici, se înregistrează o scurgere de gaze naturale, fără flacără. Pompierii buzoieni sunt la fața locului și asigură preventiv măsuri PSI de la o…",
+      "link": "https://opiniabuzau.ro/video-scurgere-de-gaze-la-o-sonda-din-scutelnici-cea-mai-apropiata-locuinta-se-afla-la-500-metri/",
+      "source": "Opinia Buzău",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "diverse",
+      "image": "",
+      "publishedAt": "2026-12-10T06:56:18.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "profitul-companiilor-din-buzau-a-scazut-aproape-la-jumatate-in-2025-opinia-buzau",
+      "title": "Profitul companiilor din Buzău a scăzut aproape la jumătate în 2025",
+      "summary": "Cele 8.227 de companii cu domiciliul fiscal în județul Buzău, care au avut vânzări atât în 2022, cât și în 2025, au raportat anul trecut vânzări de 30,6 miliarde de lei, cu 13,3% mai mari decât în 2022, însă profitul…",
+      "link": "https://opiniabuzau.ro/profitul-companiilor-din-buzau-a-scazut-aproape-la-jumatate/",
+      "source": "Opinia Buzău",
+      "scope": "local",
+      "bucket": "buzau",
+      "section": "diverse",
+      "image": "",
+      "publishedAt": "2026-12-09T22:11:50.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
@@ -507,380 +454,6 @@
       "alsoIn": []
     },
     {
-      "id": "hot-de-meserie-prins-dupa-ce-a-furat-o-masina-din-curtea-unui-service-auto-din-b",
-      "title": "Hoț de meserie, prins după ce a furat o mașină din curtea unui service auto din Buzău. Unde au găsit-o polițiștii, ce au descoperit la locuința bărbatului (video)",
-      "summary": "Un hoț de meserie a ajuns după gratii după ce a furat o mașină din curtea unui service auto din Buzău. Mașina, în valoare de circa 15.000 de euro, a fost găsită în Târgoviște. În plus, la domiciliul bărbatului au fost…",
-      "link": "https://sansanews.ro/hot-de-meserie-prins-dupa-ce-a-furat-o-masina-din-curtea-unui-service-auto-din-buzau-unde-au-gasit-o-politistii-ce-au-descoperit-la-locuinta-barbatului-video/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://sansanews.ro/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-13.45.59.jpeg",
-      "publishedAt": "2026-12-09T14:41:36.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "p-anunt-public-privind-depunerea-solicitarii-de-emitere-a-acordului-de-mediu-san",
-      "title": "(P)Anunț public privind depunerea solicitării de emitere a acordului de mediu",
-      "summary": "SC Bunge Romania SRL, anunța publicul interesat asupra depunerii solicitării de emitere a acordului de mediu pentru proiectul ,, Montare sita suplimentara nr. 3″, propus a fi amplasat in municipiul Buzau, B-dul…",
-      "link": "https://sansanews.ro/panunt-public-privind-depunerea-solicitarii-de-emitere-a-acordului-de-mediu/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://sansanews.ro/wp-content/uploads/2025/07/Anuntul-Buzoian-mic-1024x523.jpg",
-      "publishedAt": "2026-12-09T14:25:03.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "care-este-cel-mai-vechi-vin-de-la-pietroasa-in-vinoteca-unitatii-de-cercetare-po",
-      "title": "Care este cel mai vechi vin de la Pietroasa? În vinoteca unității de cercetare poți găsi și vinul din anul nașterii tale",
-      "summary": "În spatele celor mai vechi sticle din vinoteca Stațiunii de Cercetare Pietroasa, din județul Buzău, se ascund povești care depășesc cu mult istoria vinului. Dar din ce an crezi că este cel mai vechi vin din vinoteca…",
-      "link": "https://sansanews.ro/care-este-cel-mai-vechi-vin-de-la-pietroasa-in-vinoteca-unitatii-de-cercetare-poti-gasi-si-vinul-din-anul-nasterii-tale/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://sansanews.ro/wp-content/uploads/2026/12/vin.jpg",
-      "publishedAt": "2026-12-09T13:18:51.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "esti-parinte-ai-cel-putin-doi-copii-si-muncesti-part-time-atunci-te-intereseaza-",
-      "title": "Ești părinte, ai cel puțin doi copii și muncești part-time? Atunci te interesează ce a făcut Parlamentul!",
-      "summary": "Camera Deputaților, în calitate de for decizional, a dat astăzi votul final pe proiectul de lege care elimină supraimpozitarea contractelor de muncă part-time pentru anumite categorii de angajați, după ce Senatul îl…",
-      "link": "https://sansanews.ro/esti-parinte-ai-cel-putin-doi-copii-si-muncesti-part-time-atunci-te-intereseaza-ce-a-facut-parlamentul/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "economie",
-      "image": "https://sansanews.ro/wp-content/uploads/2026/12/part-time-job-1024x683.jpg",
-      "publishedAt": "2026-12-09T13:11:15.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "video-dambovitean-retinut-dupa-ce-a-furat-o-masina-din-curtea-unui-service-auto-",
-      "title": "VIDEO / Dâmbovițean reținut după ce a furat o mașină din curtea unui service auto din Buzău",
-      "summary": "La data de 8 decembrie, polițiștii Serviciului de Investigații Criminale din cadrul Inspectoratului de Poliţie Judeţean Buzău au pus în executare trei mandate de percheziție domiciliară, în Dâmbovița și Ialomița, într-o…",
-      "link": "https://opiniabuzau.ro/dambovitean-retinut-dupa-ce-a-furat-o-masina-din-curtea-unui-service-auto-din-buzau/",
-      "source": "Opinia Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "",
-      "publishedAt": "2026-12-09T12:12:04.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "perchezitii-in-trei-locatii-dupa-furtul-unei-masini-din-buzau-politistii-au-gasi",
-      "title": "Percheziții în trei locații, după furtul unei mașini din Buzău. Polițiștii au găsit piese auto de 19.000 de euro",
-      "summary": "Articolul Percheziții în trei locații, după furtul unei mașini din Buzău. Polițiștii au găsit piese auto de 19.000 de euro se poate citi integral pe Stiri de Buzau . Un bărbat de 36 de ani, din Dâmbovița, a fost reținut…",
-      "link": "https://stiridebuzau.ro/perchezitii-in-trei-locatii-dupa-furtul-unei-masini-din-buzau-politistii-au-gasit-piese-auto-de-19-000-de-euro/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/IMG-20261209-WA0002-300x167.jpg",
-      "publishedAt": "2026-12-09T11:54:06.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "o-medalie-comemorativa-din-1894-noua-piesa-in-patrimoniul-muzeului-judetean-buza",
-      "title": "O medalie comemorativă din 1894, nouă piesă în patrimoniul Muzeului Județean Buzău",
-      "summary": "Patrimoniul Muzeului Județean Buzău s-a îmbogățit cu o nouă piesă de valoare istorică și documentară, reprezentată de o medalie comemorativă și de participare, datată 1894, donată instituției de Daniel Obreja. Prin…",
-      "link": "https://opiniabuzau.ro/o-medalie-comemorativa-din-1894-noua-piesa-in-patrimoniul-muzeului-judetean-buzau/",
-      "source": "Opinia Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "",
-      "publishedAt": "2026-12-09T11:30:20.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "sold-out-inainte-de-premiera-claudiu-bleont-adriana-irimescu-si-bogdan-farcas-au",
-      "title": "SOLD OUT înainte de premieră! Claudiu Bleonț, Adriana Irimescu și Bogdan Farcaș au cucerit publicul buzoian înainte să se ridice cortina (video)",
-      "summary": "Premieră care va avea loc pe scena teatrului din Buzău, prima după reorganizarea instituției și transformarea acesteia în Centrul Județean pentru Artele Spectacolului și Cultură „George Ciprian”, este sold out cu două…",
-      "link": "https://sansanews.ro/sold-out-inainte-de-premiera-claudiu-bleont-adriana-irimescu-si-bogdan-farcas-au-cucerit-publicul-buzoian-inainte-sa-ridice-cortina-video/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://sansanews.ro/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-03.09.53-1024x577.jpeg",
-      "publishedAt": "2026-12-09T11:22:13.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "peste-130-de-persoane-au-beneficiat-de-consultatii-medicale-gratuite-in-comuna-l",
-      "title": "Peste 130 de persoane au beneficiat de consultații medicale gratuite în comuna Luciu",
-      "summary": "Peste 130 de locuitori ai comunei Luciu au beneficiat de consultații medicale gratuite în cadrul campaniei „Prevenție și sănătate pentru fiecare comunitate”, organizată sâmbătă, 5 decembrie 2026, de Asociația „Buna…",
-      "link": "https://opiniabuzau.ro/peste-130-de-persoane-au-beneficiat-de-consultatii-medicale-gratuite-in-comuna-luciu/",
-      "source": "Opinia Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "comunitate",
-      "image": "",
-      "publishedAt": "2026-12-09T10:30:57.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "nu-aduce-anul-ce-aduce-eures-2027-te-poate-prinde-cu-bani-mai-multi-in-buzunar-p",
-      "title": "Nu aduce anul ce aduce…EURES. 2027 te poate prinde cu bani mai mulți în buzunar! Peste 220 de locuri de muncă, salarii de până la 6.100 de euro",
-      "summary": "Pe final de an, când fiecare își trage linie și își face planuri pentru anul care vine, pentru unii schimbarea ar putea însemna un nou loc de muncă și, implicit, bani mai mulți în buzunar. Cei care iau în calcul să…",
-      "link": "https://sansanews.ro/nu-aduce-anul-ce-aduceeures-2027-te-poate-prinde-cu-bani-mai-multi-in-buzunar-peste-220-de-locuri-de-munca-salarii-de-pana-la-6-100-de-euro/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "economie",
-      "image": "https://sansanews.ro/wp-content/uploads/2026/12/cv-angajare.jpg",
-      "publishedAt": "2026-12-09T10:27:41.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "foto-elevi-si-profesori-din-fagaras-in-vizita-la-colegiul-national-pedagogic-opi",
-      "title": "FOTO / Elevi și profesori din Făgăraș, în vizită la Colegiul Național Pedagogic",
-      "summary": "Colegiul Național Pedagogic „Spiru Haret” a găzduit, în 4 decembrie, o întâlnire dedicată colaborării educaționale și schimbului de bune practici, desfășurată în cadrul proiectului „Practici pedagogice moderne”. La…",
-      "link": "https://opiniabuzau.ro/foto-elevi-si-profesori-din-fagaras-in-vizita-la-colegiul-national-pedagogic/",
-      "source": "Opinia Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "comunitate",
-      "image": "",
-      "publishedAt": "2026-12-09T09:30:00.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "directorul-muzeului-judetean-la-un-eveniment-diplomatic-dedicat-istoriei-pakista",
-      "title": "Directorul Muzeului Județean, la un eveniment diplomatic dedicat istoriei Pakistanului",
-      "summary": "Promovarea patrimoniului cultural buzoian și posibilitatea dezvoltării unor proiecte culturale comune au fost printre temele participării directorului Muzeului Județean Buzău, Daniel Costache, la un eveniment organizat…",
-      "link": "https://opiniabuzau.ro/directorul-muzeului-judetean-la-un-eveniment-diplomatic-dedicat-istoriei-pakistanului/",
-      "source": "Opinia Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "",
-      "publishedAt": "2026-12-09T08:30:53.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "cele-mai-riscante-parole-folosite-de-romani-le-fac-viata-usoara-hackerilor-recom",
-      "title": "Cele mai riscante parole folosite de români. Le fac viața ușoară hackerilor! Recomandările specialiștilor pentru protejarea conturilor (video)",
-      "summary": "Parolele simple, combinațiile numerice previzibile și datele personale continuă să reprezinte o vulnerabilitate majoră pentru utilizatorii de internet. Prezent la Focus TV, Cezar Bărbuceanu, expert în cadrul…",
-      "link": "https://sansanews.ro/cele-mai-riscante-parole-folosite-de-romani-le-fac-viata-usoara-hackerilor-recomandarile-specialistilor-pentru-protejarea-conturilor-video/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://sansanews.ro/wp-content/uploads/2026/12/poza-parola.jpg",
-      "publishedAt": "2026-12-09T07:14:52.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "doua-case-din-hales-distruse-de-foc-flacarile-s-au-extins-rapid-favorizate-de-va",
-      "title": "Două case din Haleș, distruse de foc. Flăcările s-au extins rapid, favorizate de vânt (foto&video)",
-      "summary": "Două locuințe învecinate din Haleș, comuna Tisău, au fost distruse de foc, marți seară, în doar câteva minute. Focul s-a extins rapid, în contextul în care vântul bătea destul de tare la acea oră. Aproape trei ore s-au…",
-      "link": "https://sansanews.ro/doua-case-din-hales-distruse-de-foc-flacarile-s-au-extins-rapid-favorizate-de-vant-fotovideo/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://sansanews.ro/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-22.22.01-1-1024x576.jpeg",
-      "publishedAt": "2026-12-09T07:02:51.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "horoscopul-zilei-9-decembrie-2026-sansa-news",
-      "title": "Horoscopul zilei, 9 decembrie 2026",
-      "summary": "Berbec Poți resimți mai puternic presiunea celor din jur, iar diferențele de opinie te irită mai ușor decât de obicei. Dacă te simți deja grăbit în alte domenii ale vieții, o simplă observație poate declanșa o dispută…",
-      "link": "https://sansanews.ro/horoscopul-zilei-9-decembrie-2026/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://sansanews.ro/wp-content/uploads/2026/12/shutterstock-2737441565-1024x575.jpg",
-      "publishedAt": "2026-12-09T06:08:04.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "video-incendiu-puternic-in-hales-doua-locuinte-cuprinse-de-flacari-stiri-de-buza",
-      "title": "VIDEO Incendiu puternic în Haleș! Două locuințe, cuprinse de flăcări",
-      "summary": "Articolul VIDEO Incendiu puternic în Haleș! Două locuințe, cuprinse de flăcări se poate citi integral pe Stiri de Buzau . Incendiu de proporții în localitatea Haleș, comuna Tisău. Două locuințe au fost cuprinse de…",
-      "link": "https://stiridebuzau.ro/video-incendiu-puternic-in-hales-doua-locuinte-cuprinse-de-flacari/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/Screenshot_20261208_221739_WhatsApp-300x169.jpg",
-      "publishedAt": "2026-12-08T20:23:39.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": [],
-      "variants": [
-        {
-          "source": "Știri de Buzău",
-          "title": "VIDEO Incendiu puternic în Haleș! Două locuințe, cuprinse de flăcări",
-          "link": "https://stiridebuzau.ro/video-incendiu-puternic-in-hales-doua-locuinte-cuprinse-de-flacari/",
-          "publishedAt": "2026-12-08T20:23:39.000Z"
-        },
-        {
-          "source": "Știri de Buzău",
-          "title": "Incendiu la o locuință din Pârscov. O persoană a fost găsită carbonizată",
-          "link": "https://stiridebuzau.ro/incendiu-la-o-locuinta-din-parscov-o-persoana-a-fost-gasita-carbonizata/",
-          "publishedAt": "2026-12-08T15:45:21.000Z"
-        }
-      ]
-    },
-    {
-      "id": "de-la-o-cladire-cu-peretii-crapati-la-un-centru-modern-un-ministru-din-actualul-",
-      "title": "De la o clădire cu pereții crăpați, la un centru modern. Un ministru din actualul Guvern, printre primii donatori care i-au trecut pragul după renovare (video)",
-      "summary": "În urmă cu un an, clădirea era degradată, iar după un secol de existență devenise „un pacient în suferință”. Astăzi, pereții prin ale căror crăpături putea pătrunde cu ușurință mâna sunt complet refăcuți și prezintă…",
-      "link": "https://sansanews.ro/de-la-o-cladire-cu-peretii-crapati-la-un-centru-modern-un-ministru-din-actualul-guvern-printre-primii-donatori-care-i-au-trecut-pragul-dupa-renovare-video/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "politica",
-      "image": "https://sansanews.ro/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-20.48.38-1024x577.jpeg",
-      "publishedAt": "2026-12-08T19:14:54.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "escrocherie-cu-bijuterii-false-un-pensionar-de-79-de-ani-a-platit-7-000-de-lei-s",
-      "title": "Escrocherie cu bijuterii false. Un pensionar de 79 de ani a plătit 7.000 de lei",
-      "summary": "Articolul Escrocherie cu bijuterii false. Un pensionar de 79 de ani a plătit 7.000 de lei se poate citi integral pe Stiri de Buzau . Doi bărbați din județul Vâlcea au fost reținuți de polițiștii buzoieni, fiind acuzați…",
-      "link": "https://stiridebuzau.ro/escrocherie-cu-bijuterii-false-un-pensionar-de-79-de-ani-a-platit-7-000-de-lei/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/foto-bijuterii-inselaciune-3-300x223.jpeg",
-      "publishedAt": "2026-12-08T18:32:09.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "fostul-sediu-al-bibliotecii-judetene-din-buzau-se-redeschide-pe-15-ianuarie-clad",
-      "title": "Fostul sediu al Bibliotecii Județene din Buzău se redeschide pe 15 ianuarie. Clădirea devine centru cultural și expozițional",
-      "summary": "Articolul Fostul sediu al Bibliotecii Județene din Buzău se redeschide pe 15 ianuarie. Clădirea devine centru cultural și expozițional se poate citi integral pe Stiri de Buzau . Reabilitarea sediului Bibliotecii…",
-      "link": "https://stiridebuzau.ro/fosta-biblioteca-judeteana-din-buzau-se-redeschide-pe-15-ianuarie-cladirea-devine-centru-cultural-si-expozitional/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/Screenshot_20261208_202134_VLC-300x172.jpg",
-      "publishedAt": "2026-12-08T18:27:29.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "s-a-incheiat-reabilitarea-sediului-bibliotecii-judetene-un-nou-spatiu-dedicat-is",
-      "title": "S-a încheiat reabilitarea sediului Bibliotecii Județene. Un nou spațiu dedicat istoriei Buzăului, gata să intre în circuitul turistic",
-      "summary": "Reabilitarea sediului Bibliotecii Județene „Vasile Voiculescu” din Buzău a fost finalizată iar clădirea se va redeschide pentru public pe 15 ianuarie 2027, de Ziua Culturii Naționale. În clădirea de pe bulevardul Unirii…",
-      "link": "https://www.campusbuzau.ro/s-a-incheiat-reabilitarea-sediului-bibliotecii-judetene-un-nou-spatiu-dedicat-istoriei-buzaului-gata-sa-intre-in-circuitul-turistic/",
-      "source": "Campus TV Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://www.campusbuzau.ro/wp-content/uploads/2026/12/sala-top-t.jpg",
-      "publishedAt": "2026-12-08T17:47:00.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "atentie-la-pasarele-expertize-necesare-pentru-anul-viitor-campus-tv-buzau",
-      "title": "Atenție la pasarele. Expertize necesare pentru anul viitor",
-      "summary": "După ce în anii anteriori au fost reabilitate trei pasaje peste calea ferată și peste șoseaua către Brăila, alte două pasarele vor avea nevoie de expertiză anul viitor și, probabil, de reparații. Este vorba despre…",
-      "link": "https://www.campusbuzau.ro/atentie-la-pasarele-expertize-necesare-pentru-anul-viitor/",
-      "source": "Campus TV Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "local",
-      "image": "https://www.campusbuzau.ro/wp-content/uploads/2026/12/e7f177e2-1a4f-4d06-9978-8d5495b7ef50.jpg",
-      "publishedAt": "2026-12-08T17:45:00.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "padure-draga-padure-ce-se-mai-aude-despre-padurea-parc-crang-campus-tv-buzau",
-      "title": "Pădure, dragă pădure. Ce se mai aude despre Pădurea-parc Crâng",
-      "summary": "Anul viitor, în luna august expiră termenul de transformare a pădurii Crâng în pădure-parc.Primăria va solicita o prelungire a termenului inițial impus de Guvern. Întârzierea a fost provocată și ca urmare a unor…",
-      "link": "https://www.campusbuzau.ro/padure-draga-padure-ce-se-mai-aude-despre-padurea-parc-crang/",
-      "source": "Campus TV Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "local",
-      "image": "",
-      "publishedAt": "2026-12-08T17:42:00.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "genul-programului-thriller-hc-a-invins-la-suceava-si-e-pe-trei-in-campionat-camp",
-      "title": "Genul programului: thriller. HC a învins la Suceava și e pe trei în campionat",
-      "summary": "HC Buzău a reușit o victorie spectaculoasă în Bucovina, reușind să întoarcă soarta unei partide care părea pierdută la pauză. Lupii au trecut de CSU Suceava cu 34-33 urcând astfel pe podiumul Ligii Zimbrilor. Buzoienii…",
-      "link": "https://www.campusbuzau.ro/genul-programului-thriller-hc-a-invins-la-suceava-si-e-pe-trei-in-campionat/",
-      "source": "Campus TV Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "comunitate",
-      "image": "",
-      "publishedAt": "2026-12-08T17:41:00.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "sute-de-sportivi-la-k-1-warriors-cup-buzau-presedintele-wkf-romania-prezent-la-e",
-      "title": "Sute de sportivi la K-1 Warriors Cup Buzău. Președintele WKF România, prezent la eveniment",
-      "summary": "Sala de Sport din Săhăteni a găzduit, în weelemd 2026, competiția de kickboxing K-1 Warriors Cup Buzău, un eveniment sportiv de amploare care a reunit sute de sportivi, antrenori și iubitori ai artelor marțiale…",
-      "link": "https://www.campusbuzau.ro/sute-de-sportivi-la-k-1-warriors-cup-buzau-presedintele-wkf-romania-prezent-la-eveniment/",
-      "source": "Campus TV Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "comunitate",
-      "image": "https://www.campusbuzau.ro/wp-content/uploads/2026/12/competitie-k1-sahateni-p1.jpg",
-      "publishedAt": "2026-12-08T17:39:00.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
       "id": "primaria-gheraseni-informare-buzau-media",
       "title": "Primăria Gherăseni: INFORMARE",
       "summary": "Montajul turbinelor de lângă sat: câteva minute de răbdare pentru siguranța tuturor Dragi locuitori din Gherăseni, În decembrie 2026 am început montajul turbinelor eoliene din apropierea satului. Ridicăm piesele mari cu…",
@@ -891,36 +464,6 @@
       "section": "local",
       "image": "",
       "publishedAt": "2026-12-08T17:06:21.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "tragedie-la-parscov-un-barbat-a-fost-gasit-carbonizat-in-casa-care-a-ars-ca-o-to",
-      "title": "Tragedie la Pârscov! Un bărbat a fost găsit carbonizat în casa care a ars ca o torță (foto)",
-      "summary": "Incendiu cu urmări tragice, în această după-amiază, la Pârscov. Un bărbat a fost găsit fără suflare în propria locuință, mistuită de flăcări. Din primele date, o vecină a sunat la 112 după ce a observat fum și flăcări…",
-      "link": "https://sansanews.ro/tragedie-la-parscov-un-barbat-a-fost-gasit-carbonizat-in-casa-care-a-ars-ca-o-torta-foto/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://sansanews.ro/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-17.41.43-1024x768.jpeg",
-      "publishedAt": "2026-12-08T15:57:25.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "un-pensionar-din-buzau-repara-jucariile-aruncate-si-le-ofera-gratuit-copiilor-mi",
-      "title": "Un pensionar din Buzău repară jucăriile aruncate și le oferă gratuit copiilor. Mii de mașinuțe au primit o nouă viață",
-      "summary": "Articolul Un pensionar din Buzău repară jucăriile aruncate și le oferă gratuit copiilor. Mii de mașinuțe au primit o nouă viață se poate citi integral pe Stiri de Buzau . În balconul unui bloc din Buzău funcționează un…",
-      "link": "https://stiridebuzau.ro/un-pensionar-din-buzau-repara-jucariile-aruncate-si-le-ofera-gratuit-copiilor-mii-de-masinute-au-primit-o-noua-viata/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/vlcsnap-2026-12-08-16h52m52s233-300x169.png",
-      "publishedAt": "2026-12-08T14:58:32.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
@@ -937,36 +480,8 @@
       "image": "",
       "publishedAt": "2026-12-08T14:58:10.000Z",
       "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "Știri de Buzău"
-      ],
-      "variants": [
-        {
-          "source": "Buzău Media",
-          "title": "Primăria Municipiului Buzău: ANUNȚ",
-          "link": "https://buzaumedia.ro/stiri-buzau/primaria-municipiului-buzau-anunt-13/",
-          "publishedAt": "2026-12-08T14:58:10.000Z"
-        },
-        {
-          "source": "Știri de Buzău",
-          "title": "Primăria Buzău, anunț privind inițierea proiectului de hotărâre nr. 228 din 08.12.2026",
-          "link": "https://stiridebuzau.ro/primaria-buzau-anunt-privind-initierea-proiectului-de-hotarare-nr-228-din-08-12-2026/",
-          "publishedAt": "2026-12-08T14:44:10.000Z"
-        },
-        {
-          "source": "Știri de Buzău",
-          "title": "Primăria Buzău, anunț privind inițierea proiectului de hotărâre nr. 227 din 08.12.2026",
-          "link": "https://stiridebuzau.ro/primaria-buzau-anunt-privind-initierea-proiectului-de-hotarare-nr-227-din-08-12-2026/",
-          "publishedAt": "2026-12-08T12:19:47.000Z"
-        },
-        {
-          "source": "Știri de Buzău",
-          "title": "Primăria Buzău, anunț privind adoptarea unei hotărâri cu caracter normativ în ședința CLM din 27.11.2026",
-          "link": "https://stiridebuzau.ro/primaria-buzau-anunt-privind-adoptarea-unei-hotarari-cu-caracter-normativ-in-sedinta-clm-din-27-11-2026/",
-          "publishedAt": "2026-12-07T14:47:46.000Z"
-        }
-      ]
+      "coverage": 1,
+      "alsoIn": []
     },
     {
       "id": "vin-colindatorii-la-galleria-mall-buzau-media",
@@ -979,51 +494,6 @@
       "section": "diverse",
       "image": "https://buzaumedia.ro/wp-content/uploads/2026/12/931698513_1677828897719144_6541028718459060500_n.jpg",
       "publishedAt": "2026-12-08T14:45:13.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "oportunitate-de-angajare-in-sistemul-mai-la-buzau-ce-post-este-disponibil-sansa-",
-      "title": "Oportunitate de angajare în sistemul MAI, la Buzău. Ce post este disponibil",
-      "summary": "Se fac angajări la Centrul Medical Județean Buzău, unitate care asigură asistența medicală pentru polițiști și alte categorii de personal din structurile MAI. Potrivit anunțului sindicatului SIDEPOL, este vorba despre…",
-      "link": "https://sansanews.ro/oportunitate-de-angajare-in-sistemul-mai-la-buzau-ce-post-este-disponibil/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "comunitate",
-      "image": "https://sansanews.ro/wp-content/uploads/2025/11/medic-doctor-spital-pexels-e1616423648590-640x400-1.jpeg",
-      "publishedAt": "2026-12-08T14:13:01.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "batran-din-buzau-victima-unei-inselatorii-cu-bijuterii-false-paguba-a-fost-insem",
-      "title": "Bătrân din Buzău, victima unei înșelătorii cu bijuterii false. Paguba a fost însemnată. Metoda folosită de escroci (foto)",
-      "summary": "Mare atenție la persoanele care vă bat la ușă! Un bătrân din municipiul Buzău a fost păcălit de doi bărbați din Vâlcea și lăsat fără suma de 7.000 lei, după ce aceștia au pus la cale o înșelătorie cu bijuterii…",
-      "link": "https://sansanews.ro/batran-din-buzau-victima-unei-inselatorii-cu-bijuterii-false-paguba-a-fost-insemnata-metoda-folosita-de-escroci-foto/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "politica",
-      "image": "https://sansanews.ro/wp-content/uploads/2026/12/foto-bijuterii-înșelăciune-1.jpg",
-      "publishedAt": "2026-12-08T13:37:53.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "transbus-anunt-privind-relocarea-statiei-de-autobuz-parcul-crang-stiri-de-buzau",
-      "title": "Transbus, anunț privind relocarea stației de autobuz „Parcul Crâng”",
-      "summary": "Articolul Transbus, anunț privind relocarea stației de autobuz „Parcul Crâng” se poate citi integral pe Stiri de Buzau . Societatea Transbus Buzău anunță modificarea temporară a amplasamentului stației de autobuz…",
-      "link": "https://stiridebuzau.ro/transbus-anunt-privind-relocarea-statiei-de-autobuz-parcul-crang/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/Screenshot_20261209-001613_Gmail-300x176.jpg",
-      "publishedAt": "2026-12-08T13:23:35.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
@@ -1089,590 +559,109 @@
       "alsoIn": []
     },
     {
-      "id": "gata-cu-drumurile-la-ghiseu-pentru-chitante-senatul-a-adoptat-o-initiativa-usr-p",
-      "title": "Gata cu drumurile la ghișeu pentru chitanțe. Senatul a adoptat o inițiativă USR prin care instituțiile vor trebui să verifice singure plata taxelor",
-      "summary": "Articolul Gata cu drumurile la ghișeu pentru chitanțe. Senatul a adoptat o inițiativă USR prin care instituțiile vor trebui să verifice singure plata taxelor se poate citi integral pe Stiri de Buzau . O inițiativă…",
-      "link": "https://stiridebuzau.ro/gata-cu-drumurile-la-ghiseu-pentru-chitante-senatul-a-adoptat-o-initiativa-usr-prin-care-institutiile-vor-trebui-sa-verifice-singure-plata-taxelor/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "politica",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/Screenshot_20261208-233146_ChatGPT-300x184.jpg",
-      "publishedAt": "2026-12-08T12:32:08.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "ce-s-a-intamplat-cu-surorile-gemene-abuzate-de-tatal-lor-ce-interdectie-a-primit",
-      "title": "Ce s-a întâmplat cu surorile gemene abuzate de tatăl lor? Ce interdecție a primit mama care știa coșmarul fetelor dar nu a luat nicio măsură",
-      "summary": "Cazul celor două surori gemene abuzate sexual de tatăl lor a cutremurat o țară întreagă. Coșmarul copilelor ar fi durat cinci ani de zile, încă de pe vremea când aveau doar 8 ani, până în această vară, în luna august…",
-      "link": "https://sansanews.ro/ce-s-a-intamplat-cu-surorile-gemene-abuzate-de-tatal-lor-ce-interdectie-a-primit-mama-care-stia-cosmarul-fetelor-dar-nu-a-luat-nicio-masura/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://sansanews.ro/wp-content/uploads/2023/02/copii-abuzati-1024x539.jpg",
-      "publishedAt": "2026-12-08T12:06:34.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "scoala-din-aliceni-afectata-de-incendiu-va-fi-demolata-autoritatile-promit-o-cla",
-      "title": "Școala din Aliceni, afectată de incendiu, va fi demolată. Autoritățile promit o clădire nouă (video)",
-      "summary": "Clădirea școlii din satul Aliceni, comuna Poșta Câlnău, grav avariată în urma incendiului de ieri dimineață, va fi demolată, iar în locul ei va fi ridicată o școală nouă. Anunțul a fost făcut astăzi de președintele…",
-      "link": "https://sansanews.ro/scoala-din-aliceni-afectata-de-incendiu-va-fi-demolata-autoritatile-promit-o-cladire-noua-video/",
-      "source": "Șansa News",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "local",
-      "image": "https://sansanews.ro/wp-content/uploads/2026/12/Untitled.png",
-      "publishedAt": "2026-12-08T12:05:01.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "inteligenta-artificiala-poate-schimba-regulile-securitatii-digitale-andi-cristea",
-      "title": "Inteligența artificială poate schimba regulile securității digitale. Andi Cristea: Europa trebuie să accelereze tranziția către o nouă generație de criptare",
-      "summary": "Articolul Inteligența artificială poate schimba regulile securității digitale. Andi Cristea: Europa trebuie să accelereze tranziția către o nouă generație de criptare se poate citi integral pe Stiri de Buzau…",
-      "link": "https://stiridebuzau.ro/inteligenta-artificiala-poate-schimba-regulile-securitatii-digitale-andi-cristea-europa-trebuie-sa-accelereze-tranzitia-catre-o-noua-generatie-de-criptare/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "politica",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2023/04/Andi-Cristea-2-300x169.png",
-      "publishedAt": "2026-12-08T12:02:05.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "sot-si-sotie-de-pe-valea-buzaului-trimisi-in-judecata-dupa-ce-fetele-lor-ar-fi-f",
-      "title": "Soț și soție de pe Valea Buzăului, trimiși în judecată după ce fetele lor ar fi fost abuzate sexual chiar de propriul tată, timp de doi ani, în Germania",
-      "summary": "https://www.observatorulbuzoian.ro/feed/ Un bărbat de pe Valea Buzăului a fost trimis în judecată, în stare de arest preventiv, pentru „viol săvârșit asupra a două minore, în formă continuată” și „corupere sexuală a…",
-      "link": "https://www.observatorulbuzoian.ro/sot-si-sotie-de-pe-valea-buzaului-trimisi-in-judecata-dupa-ce-fetele-lor-ar-fi-fost-abuzate-sexual-chiar-de-propriul-tata-timp-de-doi-ani-in-germania/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=sot-si-sotie-de-pe-valea-buzaului-trimisi-in-judecata-dupa-ce-fetele-lor-ar-fi-fost-abuzate-sexual-chiar-de-propriul-tata-timp-de-doi-ani-in-germania",
-      "source": "Observatorul Buzoian",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "",
-      "publishedAt": "2026-12-07T18:40:40.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "ciolacu-intrebat-de-recorder-despre-anghel-saligny-nu-e-niciun-ban-risipit-obser",
-      "title": "Ciolacu, întrebat de Recorder despre Anghel Saligny: „Nu e niciun ban risipit”",
-      "summary": "https://www.observatorulbuzoian.ro/feed/ Marcel Ciolacu a fost întrebat luni, la conferința de bilanț de la CJ Buzău, despre programul Anghel Saligny. Jurnalistul Recorder Alex Nedea a vrut să știe ce a făcut, ca…",
-      "link": "https://www.observatorulbuzoian.ro/ciolacu-intrebat-de-recorder-despre-anghel-saligny-nu-e-niciun-ban-risipit/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ciolacu-intrebat-de-recorder-despre-anghel-saligny-nu-e-niciun-ban-risipit",
-      "source": "Observatorul Buzoian",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "",
-      "publishedAt": "2026-12-07T18:29:23.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "un-an-cu-ciolacu-la-cj-buzau-27-de-medici-din-afara-fac-garzi-la-spitalul-judete",
-      "title": "Un an cu Ciolacu la CJ Buzău: 27 de medici din afară fac gărzi la Spitalul Județean, iar memorialul de la Râmnicu Sărat primește 18 milioane de euro",
-      "summary": "https://www.observatorulbuzoian.ro/feed/ Spitalul Județean Buzău are acum 27 de medici din afara unității care fac gărzi acolo, „pentru prima oară”. Anunțul l-a făcut Marcel Ciolacu la bilanțul primului său an ca…",
-      "link": "https://www.observatorulbuzoian.ro/un-an-cu-ciolacu-la-cj-buzau-27-de-medici-din-afara-fac-garzi-la-spitalul-judetean-iar-memorialul-de-la-ramnicu-sarat-primeste-18-milioane-de-euro/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=un-an-cu-ciolacu-la-cj-buzau-27-de-medici-din-afara-fac-garzi-la-spitalul-judetean-iar-memorialul-de-la-ramnicu-sarat-primeste-18-milioane-de-euro",
-      "source": "Observatorul Buzoian",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "politica",
-      "image": "",
-      "publishedAt": "2026-12-07T18:13:10.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "fosta-biblioteca-judeteana-vasile-voiculescu-se-deschide-pe-15-ianuarie-ca-centr",
-      "title": "Fosta Bibliotecă Județeană „Vasile Voiculescu” se deschide pe 15 ianuarie, ca centru cultural și expozițional al Buzăului",
-      "summary": "https://www.observatorulbuzoian.ro/feed/ Buzoienii vor putea vizita clădirea monument istoric a Bibliotecii Județene „Vasile Voiculescu”, de pe Bulevardul Unirii, începând cu 15 ianuarie 2027, de Ziua Culturii…",
-      "link": "https://www.observatorulbuzoian.ro/fosta-biblioteca-judeteana-vasile-voiculescu-se-deschide-pe-15-ianuarie-ca-centru-cultural-si-expozitional-al-buzaului/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=fosta-biblioteca-judeteana-vasile-voiculescu-se-deschide-pe-15-ianuarie-ca-centru-cultural-si-expozitional-al-buzaului",
-      "source": "Observatorul Buzoian",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "comunitate",
-      "image": "https://www.observatorulbuzoian.ro/wp-content/uploads/2026/12/Biblioteca-judeteana-11-630x420.jpg",
-      "publishedAt": "2026-12-07T18:07:53.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "surubel-collect-se-lanseaza-in-judetul-buzau-colectare-gratuita-a-aparatelor-ele",
-      "title": "Șurubel Collect se lansează în județul Buzău: colectare gratuită a aparatelor electrice vechi și premii de 3.000 de lei pentru cei care reciclează",
-      "summary": "Șurubel Collect își extinde rețeaua națională de francize în județul Buzău, printr-un parteneriat strategic cu operatorul autorizat de colectare a deșeurilor DC&DS, reprezentat de Robert Danoiu. Activitatea de colectare…",
-      "link": "https://stiridinsursebuzau.ro/surubel-collect-se-lanseaza-in-judetul-buzau-colectare-gratuita-a-aparatelor-electrice-vechi-si-premii-de-3-000-de-lei-pentru-cei-care-recicleaza/",
-      "source": "Știri din Surse",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridinsursebuzau.ro/wp-content/uploads/2026/12/bandicam-2026-12-07-19-38-33-370-1024x533.jpg",
-      "publishedAt": "2026-12-07T18:06:03.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "s-a-semnat-contractul-pentru-dj-203k-vintila-voda-plaiul-nucului-387-de-milioane",
-      "title": "S-a semnat contractul pentru DJ 203K Vintilă Vodă – Plaiul Nucului: 387 de milioane de lei, 30 de kilometri și 11 poduri, în 36 de luni",
-      "summary": "https://www.observatorulbuzoian.ro/feed/ Consiliul Județean Buzău a semnat luni contractul de execuție pentru modernizarea DJ 203K între Vintilă Vodă și Plaiul Nucului. Lucrarea revine asocierii conduse de Construcții…",
-      "link": "https://www.observatorulbuzoian.ro/s-a-semnat-contractul-pentru-dj-203k-vintila-voda-plaiul-nucului-387-de-milioane-de-lei-30-de-kilometri-si-11-poduri-in-36-de-luni/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=s-a-semnat-contractul-pentru-dj-203k-vintila-voda-plaiul-nucului-387-de-milioane-de-lei-30-de-kilometri-si-11-poduri-in-36-de-luni",
-      "source": "Observatorul Buzoian",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "administratie",
-      "image": "https://www.observatorulbuzoian.ro/wp-content/uploads/2026/12/Semnare-contract-DJ203K-1-630x420.jpg",
-      "publishedAt": "2026-12-07T17:52:33.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "constantin-toma-critica-majorarea-taxelor-locale-din-2027-iei-de-la-toata-popula",
-      "title": "Constantin Toma critică majorarea taxelor locale din 2027: „Iei de la toată populația ca să dai la pensionari”",
-      "summary": "Primarul municipiului Buzău, Constantin Toma, critică decizia Guvernului de a majora taxele și impozitele locale cu 7,3% începând din 2027. Edilul social-democrat susține că primarii PSD nu au fost consultați înaintea…",
-      "link": "https://stiridinsursebuzau.ro/constantin-toma-critica-majorarea-taxelor-locale-din-2027-iei-de-la-toata-populatia-ca-sa-dai-la-pensionari-1/",
-      "source": "Știri din Surse",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "local",
-      "image": "https://stiridinsursebuzau.ro/wp-content/uploads/2026/02/ChatGPT-Image-10-feb.-2026-22_24_01.png",
-      "publishedAt": "2026-12-07T17:04:57.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "transportul-public-din-buzau-la-bilantul-unui-deceniu-de-la-32-de-autobuze-vechi",
-      "title": "Transportul public din Buzău, la bilanțul unui deceniu: de la 32 de autobuze vechi la 151 de vehicule. Investiție de 164 de milioane de lei într-o nouă autobază",
-      "summary": "Transportul public din municipiul Buzău a trecut printr-o amplă transformare în perioada 2016–2026. Primarul Constantin Toma a prezentat bilanțul investițiilor realizate în ultimii zece ani, evidențiind modernizarea…",
-      "link": "https://stiridinsursebuzau.ro/transportul-public-din-buzau-la-bilantul-unui-deceniu-de-la-32-de-autobuze-vechi-la-151-de-vehicule-investitie-de-164-de-milioane-de-lei-intr-o-noua-autobaza/",
-      "source": "Știri din Surse",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "local",
-      "image": "https://stiridinsursebuzau.ro/wp-content/uploads/2026/02/ChatGPT-Image-10-feb.-2026-22_24_01.png",
-      "publishedAt": "2026-12-07T16:56:48.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "gemenele-abuzate-sexual-timp-de-doi-ani-de-propriul-tata-in-germania-salvate-de-",
-      "title": "Gemenele abuzate sexual timp de doi ani de propriul tată în Germania, salvate de unchiul lor din Buzău",
-      "summary": "Articolul Gemenele abuzate sexual timp de doi ani de propriul tată în Germania, salvate de unchiul lor din Buzău se poate citi integral pe Stiri de Buzau . Două surori în vârstă de 11 ani au trecut printr-un coșmar de…",
-      "link": "https://stiridebuzau.ro/gemenele-abuzate-sexual-timp-de-doi-ani-de-propriul-tata-in-germania-salvate-de-unchiul-lor-din-buzau/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/politia-fetite-300x164.jpg",
-      "publishedAt": "2026-12-07T16:34:13.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "dupa-ani-de-asteptare-dj203k-intra-in-reabilitare-investitie-de-387-de-milioane-",
-      "title": "După ani de așteptare, DJ203K intră în reabilitare. Investiție de 387 de milioane de lei pentru 30 de kilometri de drum",
-      "summary": "Articolul După ani de așteptare, DJ203K intră în reabilitare. Investiție de 387 de milioane de lei pentru 30 de kilometri de drum se poate citi integral pe Stiri de Buzau . Cel mai amplu contract de modernizare a unui…",
-      "link": "https://stiridebuzau.ro/dupa-ani-de-asteptare-dj203k-intra-in-reabilitare-investitie-de-387-de-milioane-de-lei-pentru-30-de-kilometri-de-drum/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "administratie",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-17.51.07-300x169.jpeg",
-      "publishedAt": "2026-12-07T16:32:06.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "scandal-pe-santierul-parcului-eolian-de-la-smeeni-angajatii-unei-firme-colaborat",
-      "title": "Scandal pe șantierul parcului eolian de la Smeeni. Angajații unei firme colaboratoare PORR acuză că sunt constrânși să demisioneze: „Am doi copii. Cum să trăiesc cinci luni cu două salarii?”",
-      "summary": "Situație tensionată, în pragul sărbătorilor de iarnă, pe șantierul parcului eolian din comuna Smeeni, județul Buzău. Mai mulți șoferi și mecanici de utilaje grele, angajați ai societății Activ Grup, firmă colaboratoare…",
-      "link": "https://stiridinsursebuzau.ro/scandal-pe-santierul-parcului-eolian-de-la-smeeni-angajatii-unei-firme-colaboratoare-porr-acuza-ca-sunt-constransi-sa-demisioneze-am-doi-copii-cum-sa-traiesc-cinci-luni-cu-doua-salarii/",
-      "source": "Știri din Surse",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "economie",
-      "image": "https://stiridinsursebuzau.ro/wp-content/uploads/2026/12/Imagine-ChatGPT-7-dec.-2026-17_51_06-1024x768.jpg",
-      "publishedAt": "2026-12-07T15:56:50.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "s-au-deschis-inscrierile-la-buzau-21k-2027-cinci-cauze-caritabile-isi-cauta-aler",
-      "title": "S-au deschis înscrierile la Buzău 21K 2027! Cinci cauze caritabile își caută alergători",
-      "summary": "Buzoienii sunt invitați să îmbine sportul cu solidaritatea la cea de-a treia ediție a Buzău 21K, semimaratonul caritabil al Buzăului. Înscrierile au fost deschise duminică, 6 decembrie 2026, de Moș Nicolae, iar…",
-      "link": "https://stiridinsursebuzau.ro/s-au-deschis-inscrierile-la-buzau-21k-2027-cinci-cauze-caritabile-isi-cauta-alergatori/",
-      "source": "Știri din Surse",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridinsursebuzau.ro/wp-content/uploads/2026/12/cauze-buzau-21k-5.jpg",
-      "publishedAt": "2026-12-07T15:17:32.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "depozit-de-deseuri-periculoase-fara-paza-si-imprejmuire-amenda-de-100-000-de-lei",
-      "title": "Depozit de deșeuri periculoase fără pază și împrejmuire. Amendă de 100.000 de lei în Râmnicu Sărat",
-      "summary": "Articolul Depozit de deșeuri periculoase fără pază și împrejmuire. Amendă de 100.000 de lei în Râmnicu Sărat se poate citi integral pe Stiri de Buzau . Depozitul neconform de deșeuri industriale periculoase al fostei…",
-      "link": "https://stiridebuzau.ro/depozit-de-deseuri-periculoase-fara-paza-si-imprejmuire-amenda-de-100-000-de-lei-in-ramnicu-sarat/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/garda-mediun-300x225.jpg",
-      "publishedAt": "2026-12-07T13:36:27.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "tata-trimis-in-judecata-pentru-viol-si-corupere-sexuala-a-celor-doua-fiice-minor",
-      "title": "Tată trimis în judecată pentru viol și corupere sexuală a celor două fiice minore. Le-ar fi abuzat ani la rând",
-      "summary": "Articolul Tată trimis în judecată pentru viol și corupere sexuală a celor două fiice minore. Le-ar fi abuzat ani la rând se poate citi integral pe Stiri de Buzau . Un bărbat a fost trimis în judecată de procurorii din…",
-      "link": "https://stiridebuzau.ro/tata-trimis-in-judecata-pentru-viol-si-corupere-sexuala-a-celor-doua-fiice-minore-le-ar-fi-abuzat-ani-la-rand/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/06/politia0-300x200.jpeg",
-      "publishedAt": "2026-12-07T11:01:35.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "video-incendiu-la-scoala-din-aliceni-acoperisul-cladirii-afectat-pe-o-suprafata-",
-      "title": "VIDEO Incendiu la școala din Aliceni. Acoperișul clădirii, afectat pe o suprafață de 300 mp",
-      "summary": "Articolul VIDEO Incendiu la școala din Aliceni. Acoperișul clădirii, afectat pe o suprafață de 300 mp se poate citi integral pe Stiri de Buzau . Un incendiu puternic a izbucnit luni dimineață la școala din satul…",
-      "link": "https://stiridebuzau.ro/video-incendiu-la-scoala-din-aliceni-acoperisul-cladirii-afectat-pe-o-suprafata-de-300-mp/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "local",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/vlcsnap-2026-12-07-10h28m56s282-300x169.png",
-      "publishedAt": "2026-12-07T06:59:24.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "magia-sarbatorilor-la-shopping-city-buzau-impachetare-gratuita-a-cadourilor-dist",
-      "title": "Magia sărbătorilor la Shopping City Buzău: împachetare gratuită a cadourilor, distracție pe patinoar și program special de Crăciun și Revelion",
-      "summary": "Shopping City Buzău îi întâmpină pe vizitatori, în luna decembrie, cu numeroase surprize și facilități dedicate sărbătorilor de iarnă. Buzoienii au la dispoziție un serviciu gratuit de împachetare a cadourilor…",
-      "link": "https://stiridinsursebuzau.ro/magia-sarbatorilor-la-shopping-city-buzau-impachetare-gratuita-a-cadourilor-distractie-pe-patinoar-si-program-special-de-craciun-si-revelion/",
-      "source": "Știri din Surse",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridinsursebuzau.ro/wp-content/uploads/2026/12/Nepi_BZ_Card-Nou_1080x1080-1024x1024.jpg",
-      "publishedAt": "2026-12-06T21:04:52.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "adrian-mocanu-acuza-psd-ca-nu-isi-respecta-promisiunile-privind-taxele-ne-a-mint",
-      "title": "Adrian Mocanu acuză PSD că nu își respectă promisiunile privind taxele: „Ne-a mințit frumos",
-      "summary": "Parlamentarul buzoian Adrian Mocanu lansează un nou atac la adresa Partidului Social Democrat și a liderului acestuia, Sorin Grindeanu, pe fondul modificărilor fiscale adoptate de Guvern la 4 decembrie 2026. Acesta…",
-      "link": "https://stiridinsursebuzau.ro/adrian-mocanu-acuza-psd-ca-nu-isi-respecta-promisiunile-privind-taxele-ne-a-mintit-frumos/",
-      "source": "Știri din Surse",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "politica",
-      "image": "https://stiridinsursebuzau.ro/wp-content/uploads/2026/02/ChatGPT-Image-10-feb.-2026-22_24_01.png",
-      "publishedAt": "2026-12-06T20:15:00.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "adrian-mocanu-mesaj-de-sfantul-nicolae-sa-ne-amintim-cat-de-mult-conteaza-bunata",
-      "title": "Adrian Mocanu, mesaj de Sfântul Nicolae: „Să ne amintim cât de mult contează bunătatea și generozitatea",
-      "summary": "Parlamentarul buzoian Adrian Mocanu a transmis, cu prilejul sărbătorii Sfântului Nicolae, un mesaj de felicitare tuturor celor care își sărbătoresc onomastica, adresându-le urări de sănătate, bucurie și împliniri…",
-      "link": "https://stiridinsursebuzau.ro/adrian-mocanu-mesaj-de-sfantul-nicolae-sa-ne-amintim-cat-de-mult-conteaza-bunatatea-si-generozitatea/",
-      "source": "Știri din Surse",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridinsursebuzau.ro/wp-content/uploads/2026/02/ChatGPT-Image-10-feb.-2026-22_24_01.png",
-      "publishedAt": "2026-12-06T19:09:00.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "strat-de-zapada-pe-drumurile-nationale-din-buzau-drumarii-imprastie-material-ant",
-      "title": "Strat de zăpadă pe drumurile naționale din Buzău. Drumarii împrăștie material antiderapant",
-      "summary": "Articolul Strat de zăpadă pe drumurile naționale din Buzău. Drumarii împrăștie material antiderapant se poate citi integral pe Stiri de Buzau . Ninge slab pe drumurile naționale din județul Buzău, iar drumarii intervin…",
-      "link": "https://stiridebuzau.ro/strat-de-zapada-pe-drumurile-nationale-din-buzau-drumarii-imprastie-material-antiderapant/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/vlcsnap-2026-12-06-10h54m22s928-300x169.png",
-      "publishedAt": "2026-12-06T08:55:14.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "video-craciunul-prin-vocile-copiilor-de-la-magic-voices-stiri-de-buzau",
-      "title": "VIDEO Crăciunul, prin vocile copiilor de la „Magic Voices”",
-      "summary": "Articolul VIDEO Crăciunul, prin vocile copiilor de la „Magic Voices” se poate citi integral pe Stiri de Buzau . O seară dedicată muzicii, emoției și bucuriei copilăriei a marcat începutul sărbătorilor de iarnă pentru…",
-      "link": "https://stiridebuzau.ro/video-craciunul-prin-vocile-copiilor-de-la-magic-voices/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/IMG-20261204-WA0000-300x169.jpg",
-      "publishedAt": "2026-12-04T20:22:45.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "interviurile-observatorului-l-au-intalnit-pe-lupul-nr-1-din-victoria-de-la-porto",
-      "title": "„Interviurile Observatorului” l-au întâlnit pe lupul nr. 1 din victoria de la Porto",
-      "summary": "https://www.observatorulbuzoian.ro/feed/ Eugen Crăciunescu are deja cinci ani și jumătate de când a venit la Buzău (transferat de la Dunărea Călărași , desființată în vara lui 2021), dar mereu a fost etichetat drept al…",
-      "link": "https://www.observatorulbuzoian.ro/interviurile-observatorului-l-au-intalnit-pe-lupul-nr-1-din-victoria-de-la-porto/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=interviurile-observatorului-l-au-intalnit-pe-lupul-nr-1-din-victoria-de-la-porto",
-      "source": "Observatorul Buzoian",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "",
-      "publishedAt": "2026-12-04T15:03:56.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "play-strindberg-claudiu-bleont-adriana-irimescu-si-bogdan-farcas-intr-o-noua-pro",
-      "title": "PLAY STRINDBERG” – Claudiu Bleonț, Adriana Irimescu și Bogdan Farcaș, într-o nouă producție a Teatrului „George Ciprian” Buzău",
-      "summary": "Articolul PLAY STRINDBERG” – Claudiu Bleonț, Adriana Irimescu și Bogdan Farcaș, într-o nouă producție a Teatrului „George Ciprian” Buzău se poate citi integral pe Stiri de Buzau . Muzeul Relațiilor Eșuate: o confruntare…",
-      "link": "https://stiridebuzau.ro/play-strindberg-claudiu-bleont-adriana-irimescu-si-bogdan-farcas-intr-o-noua-productie-a-teatrului-george-ciprian-buzau/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/Screenshot_20261204-163605_WhatsApp-300x181.jpg",
-      "publishedAt": "2026-12-04T14:39:44.000Z",
-      "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "Observatorul Buzoian"
-      ],
-      "variants": [
-        {
-          "source": "Știri de Buzău",
-          "title": "PLAY STRINDBERG” – Claudiu Bleonț, Adriana Irimescu și Bogdan Farcaș, într-o nouă producție a Teatrului „George Ciprian” Buzău",
-          "link": "https://stiridebuzau.ro/play-strindberg-claudiu-bleont-adriana-irimescu-si-bogdan-farcas-intr-o-noua-productie-a-teatrului-george-ciprian-buzau/",
-          "publishedAt": "2026-12-04T14:39:44.000Z"
-        },
-        {
-          "source": "Observatorul Buzoian",
-          "title": "Claudiu Bleonț, Adriana Irimescu și Bogdan Farcaș joacă la Buzău în premiera „Play Strindberg”",
-          "link": "https://www.observatorulbuzoian.ro/claudiu-bleont-adriana-irimescu-si-bogdan-farcas-joaca-la-buzau-in-premiera-play-strindberg/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=claudiu-bleont-adriana-irimescu-si-bogdan-farcas-joaca-la-buzau-in-premiera-play-strindberg",
-          "publishedAt": "2026-12-03T18:31:57.000Z"
-        }
-      ]
-    },
-    {
-      "id": "contract-de-387-de-milioane-de-lei-pentru-reabilitarea-tronsonului-vintila-voda-",
-      "title": "Contract de 387 de milioane de lei pentru reabilitarea tronsonului Vintilă Vodă – Plaiul Nucului din DJ203K",
-      "summary": "Articolul Contract de 387 de milioane de lei pentru reabilitarea tronsonului Vintilă Vodă – Plaiul Nucului din DJ203K se poate citi integral pe Stiri de Buzau . Reabilitarea tronsonului Vintilă Vodă – Plaiul Nucului, de…",
-      "link": "https://stiridebuzau.ro/contract-de-387-de-milioane-de-lei-pentru-reabilitarea-tronsonului-vintila-voda-plaiul-nucului-din-dj203k/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "administratie",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2019/10/DRUMURI-225x300.jpg",
-      "publishedAt": "2026-12-04T14:05:27.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "schimbare-pe-traseele-transbus-din-zona-spitalului-judetean-incepand-cu-data-de-",
-      "title": "Schimbare pe traseele Transbus din zona Spitalului Județean, începând cu data de 4 decembrie",
-      "summary": "Articolul Schimbare pe traseele Transbus din zona Spitalului Județean, începând cu data de 4 decembrie se poate citi integral pe Stiri de Buzau . Lucrările de pe Bulevardul Stadionului aduc o schimbare importantă pentru…",
-      "link": "https://stiridebuzau.ro/schimbare-pe-traseele-transbus-din-zona-spitalului-judetean-incepand-cu-data-de-4-decembrie/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "local",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/autobuz-300x225.jpg",
-      "publishedAt": "2026-12-04T14:00:59.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "captura-de-320-de-kilograme-de-petarde-si-artificii-in-casa-unui-buzoian-stiri-d",
-      "title": "Captură de 320 de kilograme de petarde și artificii, în casa unui buzoian",
-      "summary": "Articolul Captură de 320 de kilograme de petarde și artificii, în casa unui buzoian se poate citi integral pe Stiri de Buzau . Polițiștii din Buzău au intensificat controalele pentru depistarea celor care vând ilegal…",
-      "link": "https://stiridebuzau.ro/captura-de-320-de-kilograme-de-petarde-si-artificii-in-casa-unui-buzoian/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2025/12/artificii-politia-300x170.png",
-      "publishedAt": "2026-12-04T13:27:03.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "incendiu-la-fundeni-un-garaj-si-o-masina-au-fost-distruse-de-flacari-stiri-de-bu",
-      "title": "Incendiu la Fundeni. Un garaj și o mașină au fost distruse de flăcări",
-      "summary": "Articolul Incendiu la Fundeni. Un garaj și o mașină au fost distruse de flăcări se poate citi integral pe Stiri de Buzau . Un incendiu puternic a izbucnit la un garaj din localitatea Fundeni, comuna Zărnești. Flăcările…",
-      "link": "https://stiridebuzau.ro/incendiu-la-fundeni-un-garaj-si-o-masina-au-fost-distruse-de-flacari/",
-      "source": "Știri de Buzău",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "diverse",
-      "image": "https://stiridebuzau.ro/wp-content/uploads/2026/12/IMG-20261204-WA0028-300x169.jpg",
-      "publishedAt": "2026-12-04T11:13:12.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "cum-va-arata-viitorul-spital-municipal-buzau-primarul-constantin-toma-anunta-sta",
-      "title": "Cum va arăta viitorul Spital Municipal Buzău. Primarul Constantin Toma anunță stadiul proiectului și prezintă noi imagini",
-      "summary": "Unul dintre cele mai ambițioase proiecte de investiții din municipiul Buzău, construirea unui spital municipal, se apropie de finalizarea studiului de fezabilitate. Primarul Constantin Toma a prezentat, în cadrul…",
-      "link": "https://stiridinsursebuzau.ro/cum-va-arata-viitorul-spital-municipal-buzau-primarul-constantin-toma-anunta-stadiul-proiectului-si-prezinta-noi-imagini/",
-      "source": "Știri din Surse",
-      "scope": "local",
-      "bucket": "buzau",
-      "section": "local",
-      "image": "https://stiridinsursebuzau.ro/wp-content/uploads/2026/12/935213639_1699448561540936_9109250890373664826_n-1024x576.jpg",
-      "publishedAt": "2026-12-03T21:18:49.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "anuntul-mae-dupa-ce-doi-romani-o-mama-si-fiul-ei-au-murit-in-vietnam-in-timp-ce-",
-      "title": "Anunțul MAE după ce doi români, o mamă și fiul ei, au murit în Vietnam, în timp ce se aflau în vacanță",
-      "summary": "Ministerul Afacerilor Externe (MAE) a anunțat, miercuri seară, că Ambasada României la Hanoi a fost informată de moartea a doi cetățeni români la data de 4 decembrie 2026 în capitala Vietnamului. Cei doi...",
-      "link": "https://www.antena3.ro/externe/anuntul-mae-dupa-ce-doi-romani-o-mama-si-fiul-ei-au-murit-in-vietnam-in-timp-ce-se-aflau-in-vacanta-814365.html",
+      "id": "cand-se-va-termina-razboiul-din-ucraina-vladimir-putin-asta-e-o-intrebare-buna-a",
+      "title": "Când se va termina războiul din Ucraina? Vladimir Putin: „Asta e o întrebare bună”",
+      "summary": "Putin, despre războiul din Ucraina. „Rezultatele sunt bune”",
+      "link": "https://www.antena3.ro/externe/vladimir-putin-sustine-conferinta-anuala-de-presa-la-kremlin-ziaristii-obligati-sa-faca-teste-coronavirus-inainte-de-a-fi-primiti-814422.html",
       "source": "Antena 3",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/09/anuntul-mae-dupa-ce-doi-romani-o-mama-si-fiul-ei-au-murit-in-vietnam-in-timp-ce-se-aflau-in-vacanta-1126235.png",
-      "publishedAt": "2026-12-09T20:37:00.000Z",
+      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/10/vladimir-putin-sustine-conferinta-anuala-de-presa-la-kremlin-ziaristii-obligati-sa-faca-teste-coronavirus-inainte-de-a-fi-primiti-1126340.jpg",
+      "publishedAt": "2026-12-10T10:19:00.000Z",
       "promoted": false,
       "coverage": 2,
       "alsoIn": [
-        "Digi24"
+        "HotNews"
       ],
       "variants": [
         {
           "source": "Antena 3",
-          "title": "Anunțul MAE după ce doi români, o mamă și fiul ei, au murit în Vietnam, în timp ce se aflau în vacanță",
-          "link": "https://www.antena3.ro/externe/anuntul-mae-dupa-ce-doi-romani-o-mama-si-fiul-ei-au-murit-in-vietnam-in-timp-ce-se-aflau-in-vacanta-814365.html",
-          "publishedAt": "2026-12-09T20:37:00.000Z"
+          "title": "Când se va termina războiul din Ucraina? Vladimir Putin: „Asta e o întrebare bună”",
+          "link": "https://www.antena3.ro/externe/vladimir-putin-sustine-conferinta-anuala-de-presa-la-kremlin-ziaristii-obligati-sa-faca-teste-coronavirus-inainte-de-a-fi-primiti-814422.html",
+          "publishedAt": "2026-12-10T10:19:00.000Z"
         },
+        {
+          "source": "HotNews",
+          "title": "VIDEO Cum a răspuns Putin la cea mai importantă întrebare: „Când se va sfârși războiul din Ucraina?”. Un moment urmărit de milioane de ruși",
+          "link": "https://hotnews.ro/anunturi-importante-asteptate-de-la-vladimir-putin-intr-un-moment-crucial-al-razboiului-din-ucraina-2427610",
+          "publishedAt": "2026-12-10T08:09:54.000Z"
+        }
+      ]
+    },
+    {
+      "id": "ajutorul-pentru-facturile-la-energie-se-dubleaza-si-va-fi-de-100-de-lei-decizia-",
+      "title": "Ajutorul pentru facturile la energie se dublează și va fi de 100 de lei. Decizia a fost luată de Guvern. Cine îl va primi și până când",
+      "summary": "Un sprijin pentru persoanele vulnerabile din peste 750.000 de gospodării",
+      "link": "https://www.antena3.ro/economic/ajutorul-pentru-plata-facturilor-la-energie-se-va-majora-la-100-de-lei-cine-va-beneficia-de-sprijin-814385.html",
+      "source": "Antena 3",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/10/ajutorul-pentru-plata-facturilor-la-energie-se-va-majora-la-100-de-lei-cine-va-beneficia-de-sprijin-1126345.jpg",
+      "publishedAt": "2026-12-10T10:18:00.000Z",
+      "promoted": false,
+      "coverage": 2,
+      "alsoIn": [
+        "DC News"
+      ],
+      "variants": [
+        {
+          "source": "Antena 3",
+          "title": "Ajutorul pentru facturile la energie se dublează și va fi de 100 de lei. Decizia a fost luată de Guvern. Cine îl va primi și până când",
+          "link": "https://www.antena3.ro/economic/ajutorul-pentru-plata-facturilor-la-energie-se-va-majora-la-100-de-lei-cine-va-beneficia-de-sprijin-814385.html",
+          "publishedAt": "2026-12-10T10:18:00.000Z"
+        },
+        {
+          "source": "DC News",
+          "title": "Guvernul dublează ajutorul pentru plata facturilor la energie. Cine va primi 100 de lei pe lună",
+          "link": "https://www.dcnews.ro/guvernul-dubleaza-ajutorul-pentru-plata-facturilor-la-energie-cine-va-primi-100-de-lei-pe-luna_1101759.html",
+          "publishedAt": "2026-12-10T06:39:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "accident-in-lant-in-bucuresti-un-sofer-beat-a-lovit-7-masini-si-un-politist-care",
+      "title": "Accident în lanț în București: Un șofer beat a lovit 7 mașini și un polițist care a încercat să-l oprească",
+      "summary": "Accident grav în București, provocat de un șofer cu alcoolemie uriașă, de 1,06 mg/l alcool pur în aerul expirat. El a lovit 3 mașini parcate și alte 4 care așteptau la semafor, dar și pe polițistul care a încercat să-l…",
+      "link": "https://www.digi24.ro/stiri/accident-in-lant-in-bucuresti-provocat-de-un-sofer-baut-5-masini-au-fost-avariate-4073283",
+      "source": "Digi24",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEwJTJGMzEyMDM3OF8zMTIw/Mzc4X2FjY2lkZW50LTIuanBnJmhhc2g9/MGM1MTE0Y2Y3MDdmYjJjYjhhMDI3NWYyMzgwNGUwZDA=.jpg",
+      "publishedAt": "2026-12-10T09:51:42.000Z",
+      "promoted": false,
+      "coverage": 2,
+      "alsoIn": [
+        "HotNews"
+      ],
+      "variants": [
         {
           "source": "Digi24",
-          "title": "Doi români au murit „subit” în Vietnam, unde se aflau în vacanță. Ce spune Ministerul de Externe",
-          "link": "https://www.digi24.ro/stiri/actualitate/doi-romani-au-murit-subit-in-vietnam-unde-se-aflau-in-vacanta-ce-spune-ministerul-de-externe-4072971",
-          "publishedAt": "2026-12-09T20:09:29.000Z"
-        }
-      ]
-    },
-    {
-      "id": "romania-primeste-avizul-favorabil-al-comisiei-europene-pentru-prima-cerere-de-pl",
-      "title": "România primește avizul favorabil al Comisiei Europene pentru prima cerere de plată prin SAFE. Se vor încasa aproape 995 milioane €",
-      "summary": "Ministerul Finanţelor anunţă, miercuri, că România face un nou pas în implementarea Planului de investiții finanțat prin instrumentul european SAFE. Comisia Europeană a evaluat pozitiv prima cerere de plată,...",
-      "link": "https://www.antena3.ro/actualitate/romania-primeste-avizul-favorabil-al-comisiei-europene-pentru-prima-cerere-de-plata-prin-safe-ce-suma-va-fi-incasata-luna-aceasta-814354.html",
-      "source": "Antena 3",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/09/romania-primeste-avizul-favorabil-al-comisiei-europene-pentru-prima-cerere-de-plata-prin-safe-ce-suma-va-fi-incasata-luna-aceasta-1126213.jpg",
-      "publishedAt": "2026-12-09T20:25:00.000Z",
-      "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "DC News"
-      ],
-      "variants": [
-        {
-          "source": "Antena 3",
-          "title": "România primește avizul favorabil al Comisiei Europene pentru prima cerere de plată prin SAFE. Se vor încasa aproape 995 milioane €",
-          "link": "https://www.antena3.ro/actualitate/romania-primeste-avizul-favorabil-al-comisiei-europene-pentru-prima-cerere-de-plata-prin-safe-ce-suma-va-fi-incasata-luna-aceasta-814354.html",
-          "publishedAt": "2026-12-09T20:25:00.000Z"
+          "title": "Accident în lanț în București: Un șofer beat a lovit 7 mașini și un polițist care a încercat să-l oprească",
+          "link": "https://www.digi24.ro/stiri/accident-in-lant-in-bucuresti-provocat-de-un-sofer-baut-5-masini-au-fost-avariate-4073283",
+          "publishedAt": "2026-12-10T09:51:42.000Z"
         },
         {
-          "source": "DC News",
-          "title": "România a primit avizul favorabil al CE pentru prima cerere de plată în cadrul SAFE, de 1,2 miliarde de euro",
-          "link": "https://www.dcnews.ro/romania-primit-avizul-favorabil-prima-cerere-plata-safe_1101708.html",
-          "publishedAt": "2026-12-09T19:36:00.000Z"
+          "source": "HotNews",
+          "title": "Accident în lanț provocat de un șofer băut, în București. Un polițist care a încercat să-l oprească, lovit și dus la spital",
+          "link": "https://hotnews.ro/carambol-provocat-de-un-sofer-baut-in-bucuresti-azi-dimineata-o-victima-dusa-la-spital-2427605",
+          "publishedAt": "2026-12-10T09:06:00.000Z"
         }
       ]
     },
     {
-      "id": "sorin-grindeanu-a-anuntat-ca-romania-va-pierde-2-2-miliarde-de-euro-din-ultimele",
-      "title": "Sorin Grindeanu a anunțat că România va pierde 2,2 miliarde de euro din ultimele cereri de plată din PNRR: „Merg direct în deficit”",
-      "summary": "Președintele PSD, Sorin Grindeanu, a anunțat miercuri, la România TV, că 2,2 miliarde de euro, bani pe care țara noastră ar fi trebuit să îi primească în cadrul PNRR, sunt în acest moment suspendate. Liderul...",
-      "link": "https://www.antena3.ro/politica/sorin-grindeanu-a-anuntat-ca-romania-va-pierde-2-2-miliarde-de-euro-din-ultimele-cereri-de-plata-din-pnrr-merg-direct-in-deficit-814362.html",
-      "source": "Antena 3",
+      "id": "elcen-pune-in-functiune-un-nou-cazan-la-cet-bucuresti-sud-lucrarile-vor-duce-la-",
+      "title": "ELCEN pune în funcţiune un nou cazan la CET Bucureşti Sud. Lucrările vor duce la o „reducere temporară” a temperaturii agentului termic",
+      "summary": "Echipele Electrocentrale Bucureşti (ELCEN) vor realiza, pe parcursul zilei de joi, lucrări de racordare a staţiilor electrice ale noului cazan (CAF 3) de apă fierbinte de 100 Gcal/h de la CET Bucureşti Sud, a transmis…",
+      "link": "https://www.digi24.ro/stiri/economie/energie/elcen-pune-in-functiune-un-nou-cazan-la-cet-bucuresti-sud-lucrarile-vor-duce-la-o-reducere-temporara-a-temperaturii-agentului-termic-4073453",
+      "source": "Digi24",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/09/sorin-grindeanu-a-anuntat-ca-romania-va-pierde-2-2-miliarde-de-euro-din-ultimele-cereri-de-plata-din-pnrr-merg-direct-in-deficit-1126226.jpeg",
-      "publishedAt": "2026-12-09T20:24:00.000Z",
-      "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "DC News"
-      ],
-      "variants": [
-        {
-          "source": "Antena 3",
-          "title": "Sorin Grindeanu a anunțat că România va pierde 2,2 miliarde de euro din ultimele cereri de plată din PNRR: „Merg direct în deficit”",
-          "link": "https://www.antena3.ro/politica/sorin-grindeanu-a-anuntat-ca-romania-va-pierde-2-2-miliarde-de-euro-din-ultimele-cereri-de-plata-din-pnrr-merg-direct-in-deficit-814362.html",
-          "publishedAt": "2026-12-09T20:24:00.000Z"
-        },
-        {
-          "source": "DC News",
-          "title": "Sorin Grindeanu: România riscă să piardă 2,2 miliarde de euro din PNRR",
-          "link": "https://www.dcnews.ro/sorin-grindeanu-romania-risca-piarda-2-2-miliarde-euro-pnrr_1101705.html",
-          "publishedAt": "2026-12-09T19:44:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "mae-incearca-sa-afle-de-ce-au-murit-cei-doi-medici-romani-in-vacanta-din-vietnam",
-      "title": "MAE încearcă să afle de ce au murit cei doi medici români în vacanța din Vietnam",
-      "summary": "Ministerul Afacerilor Externe (MAE) anunță căa fost informat de autoritățile vietnameze cu privire la decesul celor doi medici români.",
-      "link": "https://www.dcnews.ro/mae-incearca-afle-murit-doi-medici-romani-vacanta-vietnam_1101720.html",
-      "source": "DC News",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "https://www.dcnews.ro/thumbs/landscape/2026/12/09/mae-incearca-afle-murit-doi-medici-romani-vacanta-vietnam-5475474.jpg",
-      "publishedAt": "2026-12-09T20:16:00.000Z",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEwJTJGMzEyMDYyMV8zMTIw/NjIxX0VMQ0VOLUJ1Y3VyZXN0aS1DRVQt/U3VkLmpwZyZoYXNoPTM2ZTIyN2YzOWI5OTQ1ZDllNTllMWExYjA5OGE0YmI1.jpg",
+      "publishedAt": "2026-12-10T09:37:32.000Z",
       "promoted": false,
       "coverage": 2,
       "alsoIn": [
@@ -1680,61 +669,185 @@
       ],
       "variants": [
         {
-          "source": "DC News",
-          "title": "MAE încearcă să afle de ce au murit cei doi medici români în vacanța din Vietnam",
-          "link": "https://www.dcnews.ro/mae-incearca-afle-murit-doi-medici-romani-vacanta-vietnam_1101720.html",
-          "publishedAt": "2026-12-09T20:16:00.000Z"
+          "source": "Digi24",
+          "title": "ELCEN pune în funcţiune un nou cazan la CET Bucureşti Sud. Lucrările vor duce la o „reducere temporară” a temperaturii agentului termic",
+          "link": "https://www.digi24.ro/stiri/economie/energie/elcen-pune-in-functiune-un-nou-cazan-la-cet-bucuresti-sud-lucrarile-vor-duce-la-o-reducere-temporara-a-temperaturii-agentului-termic-4073453",
+          "publishedAt": "2026-12-10T09:37:32.000Z"
         },
         {
           "source": "Stiripesurse.ro",
-          "title": "Doi medici români au murit în Vietnam în timpul vacanței",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdzhEa3MzTVJfZlNqdC1yOVh3WUd1SXItbVF3blZGVUR0RjN4ZWxjN2s5by1wSmJfQ1pJM01VMW5LYkszQlJ6cVZFQ0dzdEwza1cyc2sxZEJ4VzJqbHlKNVR1LVRGWi1KSGRaWW1lX1ZTUzBWOHRYYWlDV0MwN1Z3Y1ZucnlKS2o1eEE4Z2hwMm5xQ2dlSEFHRzctekhnRk1IRzVTY0ZDMUc?oc=5",
-          "publishedAt": "2026-12-09T18:40:03.000Z"
+          "title": "Temperatura agentului termic din București va scădea temporar. Ce lucrări face ELCEN la CET București Sud",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeHk2dE5tVVluNjFTTUwwNjF3MXZ1X05GdzZfb3BCMi1FT1lWNm93d3BLX3hRWUNhZzNaMFJWQ3cxYWhmR2pabDhzeXFYc3NEVXpyM29vM2ZzNnI2Vy1vMzZGQ21vTUp0ZjlSR1dQVkVfdDY3aktzMlMxeWd0dnF6MlNGanVsMzViUThubktCUGpKd2xlZUJ1clNBYW9TTl9qMVdMQWxwSzROWWhOdS1PNU5TaVJqMTNNUnNPSGdUOTlQd3pzQllUdg?oc=5",
+          "publishedAt": "2026-12-10T08:24:39.000Z"
         }
       ]
     },
     {
-      "id": "o-sonda-nasa-va-deveni-o-mini-luna-a-planetei-rosii-mars-odyssey-a-cartografiat-",
-      "title": "O sondă NASA va deveni o „mini-lună” a Planetei Roșii. Mars Odyssey a cartografiat Marte timp de un sfert de secol",
-      "summary": "După mai bine de 25 de ani pe orbită în jurul Planetei Roşii, misiunea celei mai longevive sonde spaţiale de pe orbita Planetei Roşii, Mars Odyssey, a ajuns la final, a anunțat NASA. Sonda va începe în curând...",
-      "link": "https://www.antena3.ro/life/stiinta/o-sonda-nasa-va-deveni-o-mini-luna-a-planetei-rosii-mars-odyssey-a-cartografiat-marte-timp-de-un-sfert-de-secol-814360.html",
-      "source": "Antena 3",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/09/o-sonda-nasa-va-deveni-o-mini-luna-a-planetei-rosii-mars-odyssey-a-cartografiat-marte-timp-de-un-sfert-de-secol-1126227.jpg",
-      "publishedAt": "2026-12-09T20:08:00.000Z",
-      "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "HotNews"
-      ],
-      "variants": [
-        {
-          "source": "Antena 3",
-          "title": "O sondă NASA va deveni o „mini-lună” a Planetei Roșii. Mars Odyssey a cartografiat Marte timp de un sfert de secol",
-          "link": "https://www.antena3.ro/life/stiinta/o-sonda-nasa-va-deveni-o-mini-luna-a-planetei-rosii-mars-odyssey-a-cartografiat-marte-timp-de-un-sfert-de-secol-814360.html",
-          "publishedAt": "2026-12-09T20:08:00.000Z"
-        },
-        {
-          "source": "HotNews",
-          "title": "Misiune spațială încheiată după 25 de ani. Ce se va întâmpla cu sonda care a dezvăluit secretele planetei Marte",
-          "link": "https://hotnews.ro/misiune-spatiala-incheiata-dupa-25-de-ani-ce-se-va-intampla-cu-sonda-care-a-dezvaluit-secretele-planetei-marte-2427252",
-          "publishedAt": "2026-12-09T19:49:38.000Z"
-        }
-      ]
-    },
-    {
-      "id": "bolojan-cand-am-atras-atentia-asupra-aspectelor-negative-ale-proiectului-smr-am-",
-      "title": "Bolojan: Când am atras atenţia asupra aspectelor negative ale proiectului SMR, am fost ţinta unor atacuri. Cine răspunde pentru pagubă?",
-      "summary": "Preşedintele PNL, fostul premier Ilie Bolojan, afirmă, miercuri seară, că avertismentul său cu privire la Proiectul Reactoarelor Modulare Mici de la Doiceşti s-a adeverit. „Proiectul de la Doiceşti este păgubos pentru…",
-      "link": "https://www.digi24.ro/stiri/economie/energie/bolojan-cand-am-atras-atentia-asupra-aspectelor-negative-ale-proiectului-smr-am-fost-tinta-unor-atacuri-cine-raspunde-pentru-paguba-4072917",
+      "id": "euro-digital-mai-aproape-de-lansare-ue-a-ajuns-la-un-acord-cand-vom-putea-plati-",
+      "title": "Euro digital, mai aproape de lansare. UE a ajuns la un acord. Când vom putea plăti cu noua monedă",
+      "summary": "Statele membre UE şi Parlamentul European au ajuns joi la un acord care deschide calea pentru lansarea, în 2029, a unei versiuni electronice a monedei unice, aşa-numitul euro digital, care va oferi o alternativă la…",
+      "link": "https://www.digi24.ro/stiri/economie/euro-digital-mai-aproape-de-lansare-ue-a-ajuns-la-un-acord-cand-vom-putea-plati-cu-noua-moneda-4073263",
       "source": "Digi24",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNSUyRjE0JTJGMjczMTYxM18yNzMx/NjEzX0lOU1RBTlRfR1VWRVJOX0JSSUVG/SU5HXzAzX0lOUVVBTV9QaG90b3NfT2N0/YXZfR2FuZWEuanBnJmhhc2g9ZTIzMWU2/YWM4MDY3OTY0MGViNjdmN2I2NTJhYzNmMTc=.jpg",
-      "publishedAt": "2026-12-09T19:18:44.000Z",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYwOSUyRjE5JTJGMjM1NTY5N18yMzU1/Njk3X2V1cm8tZGlnaXRhbC5qcGcmaGFz/aD01OTg3YjViMzk3YmNhZjZmYzdmODU3ZDUyZWJlOTZkNQ==.jpg",
+      "publishedAt": "2026-12-10T09:34:34.000Z",
+      "promoted": false,
+      "coverage": 2,
+      "alsoIn": [
+        "DC News"
+      ],
+      "variants": [
+        {
+          "source": "Digi24",
+          "title": "Euro digital, mai aproape de lansare. UE a ajuns la un acord. Când vom putea plăti cu noua monedă",
+          "link": "https://www.digi24.ro/stiri/economie/euro-digital-mai-aproape-de-lansare-ue-a-ajuns-la-un-acord-cand-vom-putea-plati-cu-noua-moneda-4073263",
+          "publishedAt": "2026-12-10T09:34:34.000Z"
+        },
+        {
+          "source": "DC News",
+          "title": "Euro digital, mai aproape de lansare. Statele UE și Parlamentul European au ajuns la un acord",
+          "link": "https://www.dcnews.ro/euro-digital-aproape-lansare-statele-ue-parlamentul-european_1101765.html",
+          "publishedAt": "2026-12-10T07:21:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "phill-collins-dezvaluire-emotionanta-dupa-ce-a-fost-la-un-pas-de-moarte-hotnews",
+      "title": "Phill Collins, dezvăluire emoționantă după ce a fost la un pas de moarte",
+      "summary": "Phil Collins a făcut o mărturisire tulburătoare despre momentul în care a fost la un pas de moarte, după ani în care s-a confruntat cu grave probleme de sănătate, relatează The Express, citat de News.ro. Collins, acum…",
+      "link": "https://hotnews.ro/phill-collins-dezvaluire-emotionanta-dupa-ce-a-fost-la-un-pas-de-moarte-2427757",
+      "source": "HotNews",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "",
+      "publishedAt": "2026-12-10T09:26:40.000Z",
+      "promoted": false,
+      "coverage": 2,
+      "alsoIn": [
+        "Digi24"
+      ],
+      "variants": [
+        {
+          "source": "HotNews",
+          "title": "Phill Collins, dezvăluire emoționantă după ce a fost la un pas de moarte",
+          "link": "https://hotnews.ro/phill-collins-dezvaluire-emotionanta-dupa-ce-a-fost-la-un-pas-de-moarte-2427757",
+          "publishedAt": "2026-12-10T09:26:40.000Z"
+        },
+        {
+          "source": "Digi24",
+          "title": "Phil Collins face mărturisiri tulburătoare despre momentul în care a fost la un pas de moarte. „Vreau să fiu aici şi peste 20 de ani”",
+          "link": "https://www.digi24.ro/magazin/timp-liber/showbiz/phil-collins-face-marturisiri-tulburatoare-despre-momentul-in-care-a-fost-la-un-pas-de-moarte-vreau-sa-fiu-aici-si-peste-20-de-ani-4073351",
+          "publishedAt": "2026-12-10T08:33:07.000Z"
+        }
+      ]
+    },
+    {
+      "id": "nicusor-dan-cere-parlamentului-reexaminarea-legii-pentru-implementarea-proiectel",
+      "title": "Nicușor Dan cere Parlamentului reexaminarea legii pentru implementarea proiectelor de importanţă naţională în domeniul gazelor naturale",
+      "summary": "Preşedintele Nicuşor Dan a trimis joi Parlamentului, spre reexaminare, legea care stabilește măsuri pentru implementarea proiectelor de importanță națională din domeniul gazelor naturale. În opinia acestuia,...",
+      "link": "https://www.antena3.ro/politica/nicusor-dan-cere-parlamentului-reexaminarea-legii-pentru-implementarea-proiectelor-de-importanta-nationala-in-domeniul-gazelor-naturale-814409.html",
+      "source": "Antena 3",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/10/nicusor-dan-cere-parlamentului-reexaminarea-legii-pentru-implementarea-proiectelor-de-importanta-nationala-in-domeniul-gazelor-naturale-1126316.jpg",
+      "publishedAt": "2026-12-10T09:03:00.000Z",
+      "promoted": false,
+      "coverage": 2,
+      "alsoIn": [
+        "DC News"
+      ],
+      "variants": [
+        {
+          "source": "Antena 3",
+          "title": "Nicușor Dan cere Parlamentului reexaminarea legii pentru implementarea proiectelor de importanţă naţională în domeniul gazelor naturale",
+          "link": "https://www.antena3.ro/politica/nicusor-dan-cere-parlamentului-reexaminarea-legii-pentru-implementarea-proiectelor-de-importanta-nationala-in-domeniul-gazelor-naturale-814409.html",
+          "publishedAt": "2026-12-10T09:03:00.000Z"
+        },
+        {
+          "source": "DC News",
+          "title": "Nicușor Dan retrimite Parlamentului legea pentru implementarea proiectelor de importanță națională în domeniul gazelor naturale",
+          "link": "https://www.dcnews.ro/nicusor-dan-retrimite-parlamentului-legea-implementarea_1101780.html",
+          "publishedAt": "2026-12-10T08:01:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "presedintele-columbiei-a-fost-tinta-unui-atac-cu-drona-in-urma-caruia-o-persoana",
+      "title": "Preşedintele Columbiei a fost ţinta unui atac cu dronă în urma căruia o persoană a murit: „Veți suporta cele mai grave consecințe”",
+      "summary": "Președintele Columbiei a fost ținta unui atentat terorist. Elicopterul în care urma să se urce a fost vizat de un atac cu dronă. Proiectilul a căzut însă la câteva străzi distanță de heliport, într-o zonă rezidențială…",
+      "link": "https://www.digi24.ro/stiri/externe/presedintele-columbiei-a-fost-tinta-unui-atac-cu-drona-in-urma-caruia-o-persoana-a-murit-veti-suporta-cele-mai-grave-consecinte-4073395",
+      "source": "Digi24",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEwJTJGMzEyMDUyNV8zMTIw/NTI1X3Byb2ZpbWVkaWEtMTE1OTAzNzcz/OS5qcGcmaGFzaD1mMzU2MThlMWMxMzU2MjNjYTBhOTZhOGNiMDhjNmIwZA==.jpg",
+      "publishedAt": "2026-12-10T08:50:56.000Z",
+      "promoted": false,
+      "coverage": 2,
+      "alsoIn": [
+        "DC News"
+      ],
+      "variants": [
+        {
+          "source": "Digi24",
+          "title": "Preşedintele Columbiei a fost ţinta unui atac cu dronă în urma căruia o persoană a murit: „Veți suporta cele mai grave consecințe”",
+          "link": "https://www.digi24.ro/stiri/externe/presedintele-columbiei-a-fost-tinta-unui-atac-cu-drona-in-urma-caruia-o-persoana-a-murit-veti-suporta-cele-mai-grave-consecinte-4073395",
+          "publishedAt": "2026-12-10T08:50:56.000Z"
+        },
+        {
+          "source": "DC News",
+          "title": "Atentat terorist asupra președintelui Columbiei. Elicopterul său, țintit într-un atac cu drone",
+          "link": "https://www.dcnews.ro/presedintele-columbiei-victima-atentat-elicopterul-tintit_1101777.html",
+          "publishedAt": "2026-12-10T07:53:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "sua-blocheaza-romania-bulgaria-si-croatia-sa-adere-la-ocde-din-cauza-disputelor-",
+      "title": "SUA blochează România, Bulgaria și Croația să adere la OCDE din cauza disputelor comerciale cu UE (presă)",
+      "summary": "Statele Unite blochează aderarea României, Bulgariei și Croației la Organizația pentru Cooperare și Dezvoltare Economică (OCDE) din cauza dezacordurilor comerciale existente între Washington și Bruxelles, relatează…",
+      "link": "https://www.digi24.ro/stiri/externe/sua-blocheaza-romania-bulgaria-si-croatia-sa-adere-la-ocde-din-cauza-disputelor-comerciale-cu-ue-presa-4073233",
+      "source": "Digi24",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNCUyRjAyJTJGMjY3MTExMl8yNjcx/MTEyX29jZGUtcHJvZmltZWRpYS5qcGcm/aGFzaD04NzIxZWFkZGJjNDg0MGY5MDA0NDg1YjJlNzBlNDBmNw==.jpg",
+      "publishedAt": "2026-12-10T08:45:38.000Z",
+      "promoted": false,
+      "coverage": 2,
+      "alsoIn": [
+        "DC News"
+      ],
+      "variants": [
+        {
+          "source": "Digi24",
+          "title": "SUA blochează România, Bulgaria și Croația să adere la OCDE din cauza disputelor comerciale cu UE (presă)",
+          "link": "https://www.digi24.ro/stiri/externe/sua-blocheaza-romania-bulgaria-si-croatia-sa-adere-la-ocde-din-cauza-disputelor-comerciale-cu-ue-presa-4073233",
+          "publishedAt": "2026-12-10T08:45:38.000Z"
+        },
+        {
+          "source": "DC News",
+          "title": "SUA blochează aderarea României, Croației și Bulgariei la OCDE. Premierul croat explică motivul blocajului",
+          "link": "https://www.dcnews.ro/sua-blocheaza-aderarea-romaniei-croatiei-bulgariei-ocde_1101753.html",
+          "publishedAt": "2026-12-10T06:58:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "schengen-militar-acord-in-cadrul-ue-pentru-simplificarea-deplasarii-echipamentel",
+      "title": "”Schengen militar”: Acord în cadrul UE pentru simplificarea deplasării echipamentelor militare",
+      "summary": "”Schengen militar”: Acord în cadrul UE pentru simplificarea deplasării echipamentelor militare Stiripesurse",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONy03QXVxdGZFeW9CTXdtM1J4TXl4WFhfaW13YTJ1aUhCbXFXSnBnb21vakQ4dWtackpYWFZKRzRzdE1aVFY0bUR6bmpfWGJUa2FUTUVYcEhTaHFjam1kRm5LeUc3ck42emdBajZZdGRiclJZUURMcXdTWVhabjBRbEVsbTNzUzM1U0V5Q3l2TW5OREwwMHZ6TDlxMkI2aFU3LTJIN3ctSXhlRGhJSmZTOGU0d2dsc0JyWVc1bkJJbk9icm5tUWc?oc=5",
+      "source": "Stiripesurse.ro",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "",
+      "publishedAt": "2026-12-10T08:44:12.000Z",
       "promoted": false,
       "coverage": 2,
       "alsoIn": [
@@ -1742,30 +855,30 @@
       ],
       "variants": [
         {
-          "source": "Digi24",
-          "title": "Bolojan: Când am atras atenţia asupra aspectelor negative ale proiectului SMR, am fost ţinta unor atacuri. Cine răspunde pentru pagubă?",
-          "link": "https://www.digi24.ro/stiri/economie/energie/bolojan-cand-am-atras-atentia-asupra-aspectelor-negative-ale-proiectului-smr-am-fost-tinta-unor-atacuri-cine-raspunde-pentru-paguba-4072917",
-          "publishedAt": "2026-12-09T19:18:44.000Z"
+          "source": "Stiripesurse.ro",
+          "title": "”Schengen militar”: Acord în cadrul UE pentru simplificarea deplasării echipamentelor militare",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONy03QXVxdGZFeW9CTXdtM1J4TXl4WFhfaW13YTJ1aUhCbXFXSnBnb21vakQ4dWtackpYWFZKRzRzdE1aVFY0bUR6bmpfWGJUa2FUTUVYcEhTaHFjam1kRm5LeUc3ck42emdBajZZdGRiclJZUURMcXdTWVhabjBRbEVsbTNzUzM1U0V5Q3l2TW5OREwwMHZ6TDlxMkI2aFU3LTJIN3ctSXhlRGhJSmZTOGU0d2dsc0JyWVc1bkJJbk9icm5tUWc?oc=5",
+          "publishedAt": "2026-12-10T08:44:12.000Z"
         },
         {
           "source": "Antena 3",
-          "title": "Bolojan, după ce Nuclearelectrica a renunțat la parteneriatul cu NuScale pentru Doicești: „Se confirmă ceea ce am spus de la început”",
-          "link": "https://www.antena3.ro/politica/bolojan-dupa-ce-nuclearelectrica-a-renuntat-la-parteneriatul-cu-nuscale-pentru-doicesti-se-confirma-ceea-ce-am-spus-de-la-inceput-814355.html",
-          "publishedAt": "2026-12-09T19:15:00.000Z"
+          "title": "\"Schengen militar\" a fost aprobat de țările UE. Ce înseamnă pentru deplasarea trupelor și echipamentelor militare în cadrul Uniunii",
+          "link": "https://www.antena3.ro/externe/schengen-militar-a-fost-aprobat-de-tarile-ue-ce-inseamna-pentru-deplasarea-trupelor-si-echipamentelor-militare-in-cadrul-uniunii-814392.html",
+          "publishedAt": "2026-12-10T08:31:00.000Z"
         }
       ]
     },
     {
-      "id": "referendum-pentru-aderarea-la-ue-in-armenia-decizie-luata-dupa-intalnirea-premie",
-      "title": "Referendum pentru aderarea la UE în Armenia. Decizie luată după întâlnirea premierului cu Putin",
-      "summary": "Armenia va organiza în 2027 un referendum privind aderarea sa la Uniunea Europeană sau rămânerea într-un bloc economic condus de Rusia, a anunţat miercuri premierul armean Nikol Pashinian, informează Reuters, preluată…",
-      "link": "https://hotnews.ro/referendum-pentru-aderarea-la-ue-in-armenia-decizia-luata-dupa-intalnirea-premierului-cu-putin-2427224",
-      "source": "HotNews",
+      "id": "vremea-schimba-iar-foaia-se-anunta-vreme-severa-cu-ninsori-polei-si-viscol-ce-sp",
+      "title": "Vremea schimbă iar foaia. Se anunță vreme severă, cu ninsori, polei și viscol / Ce spune Elena Mateescu",
+      "summary": "Vremea schimbă iar foaia. Se anunță vreme severă, cu ninsori, polei și viscol / Ce spune Elena Mateescu Stiripesurse",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc0JXZE5FNnR0eWFwMHhLc1RCd3QwSUZJY2pFVTk1ZWxCQ3RxME9LbUlFTWttMVlsWnVzV205TzJZR3hUVEpxOWN2aUZHZVRYR3Q4OTBlOU90b1pXYlJtZTY5anlwd3NUTnkxaWZLMF9FYk5WT1dlU0YwMWZ5ZmxTVVEyTDJmS3JTTllLb29xMFVMSkJXYkFiVWphSXVsMWNrRGk0YWctQ2E1anYzNlZqUllKeXRfMXNST2YxNmdMWElTMU9CRzJEQTI5WktwMTQ?oc=5",
+      "source": "Stiripesurse.ro",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
       "image": "",
-      "publishedAt": "2026-12-09T19:11:43.000Z",
+      "publishedAt": "2026-12-10T08:20:32.000Z",
       "promoted": false,
       "coverage": 2,
       "alsoIn": [
@@ -1773,502 +886,315 @@
       ],
       "variants": [
         {
-          "source": "HotNews",
-          "title": "Referendum pentru aderarea la UE în Armenia. Decizie luată după întâlnirea premierului cu Putin",
-          "link": "https://hotnews.ro/referendum-pentru-aderarea-la-ue-in-armenia-decizia-luata-dupa-intalnirea-premierului-cu-putin-2427224",
-          "publishedAt": "2026-12-09T19:11:43.000Z"
+          "source": "Stiripesurse.ro",
+          "title": "Vremea schimbă iar foaia. Se anunță vreme severă, cu ninsori, polei și viscol / Ce spune Elena Mateescu",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc0JXZE5FNnR0eWFwMHhLc1RCd3QwSUZJY2pFVTk1ZWxCQ3RxME9LbUlFTWttMVlsWnVzV205TzJZR3hUVEpxOWN2aUZHZVRYR3Q4OTBlOU90b1pXYlJtZTY5anlwd3NUTnkxaWZLMF9FYk5WT1dlU0YwMWZ5ZmxTVVEyTDJmS3JTTllLb29xMFVMSkJXYkFiVWphSXVsMWNrRGk0YWctQ2E1anYzNlZqUllKeXRfMXNST2YxNmdMWElTMU9CRzJEQTI5WktwMTQ?oc=5",
+          "publishedAt": "2026-12-10T08:20:32.000Z"
         },
         {
           "source": "Digi24",
-          "title": "Armenia va organiza în 2027 un referendum privind aderarea la Uniunea Europeană. Moscova amenință Erevanul",
-          "link": "https://www.digi24.ro/stiri/externe/armenia-va-organiza-in-2027-un-referendum-privind-aderarea-la-uniunea-europeana-moscova-ameninta-erevanul-4072829",
-          "publishedAt": "2026-12-09T17:55:08.000Z"
+          "title": "Vremea se răcește din nou în weekend. Meteorologii anunță în ce zone sunt așteptate ninsori",
+          "link": "https://www.digi24.ro/meteo/vremea-se-raceste-din-nou-in-weekend-meteorologii-anunta-in-ce-zone-sunt-asteptate-ninsori-4073291",
+          "publishedAt": "2026-12-10T07:47:35.000Z"
         }
       ]
     },
     {
-      "id": "moscova-sustine-ca-romania-foloseste-serviciile-secrete-ca-sa-influenteze-politi",
-      "title": "Moscova susține că România folosește serviciile secrete ca să influențeze politica de la Chișinău. Lista lungă a acuzațiilor Rusiei",
-      "summary": "Ministerul rus de Externe acuză România, într-un raport privind situaţia cetăţenilor ruşi şi a conaţionalilor acestora în străinătate, că urmăreşte absorbţia Republicii Moldova, susţinând că serviciile secrete româneşti…",
-      "link": "https://hotnews.ro/moscova-sustine-ca-romania-foloseste-serviciile-secrete-ca-sa-influenteze-politica-de-la-chisinau-lista-lunga-a-acuzatiilor-rusiei-2427213",
-      "source": "HotNews",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "",
-      "publishedAt": "2026-12-09T18:52:50.000Z",
-      "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "Digi24"
-      ],
-      "variants": [
-        {
-          "source": "HotNews",
-          "title": "Moscova susține că România folosește serviciile secrete ca să influențeze politica de la Chișinău. Lista lungă a acuzațiilor Rusiei",
-          "link": "https://hotnews.ro/moscova-sustine-ca-romania-foloseste-serviciile-secrete-ca-sa-influenteze-politica-de-la-chisinau-lista-lunga-a-acuzatiilor-rusiei-2427213",
-          "publishedAt": "2026-12-09T18:52:50.000Z"
-        },
-        {
-          "source": "Digi24",
-          "title": "Rusia acuză România că urmăreşte absorbţia R. Moldova şi că îşi exercită influenţa prin serviciile secrete şi Mitropolia Basarabiei",
-          "link": "https://www.digi24.ro/stiri/externe/rusia/rusia-acuza-romania-ca-urmareste-absorbtia-r-moldova-si-ca-isi-exercita-influenta-prin-serviciile-secrete-si-mitropolia-basarabiei-4072807",
-          "publishedAt": "2026-12-09T17:43:50.000Z"
-        }
-      ]
-    },
-    {
-      "id": "canada-oficializeaza-doctrina-carney-prin-care-se-distanteaza-de-sua-si-se-aprop",
-      "title": "Canada oficializează „Doctrina Carney”, prin care se distanțează de SUA și se apropie de UE. Ce prevede „Steaua Nordului”",
-      "summary": "Canada și-a oficializat miercuri, în primul său document cuprinzător de politică externă după mai bine de două decenii, doctrina avansată de premierul canadian Mark Carney la Forumul de la Davos în ianuarie....",
-      "link": "https://www.antena3.ro/externe/canada-oficializeaza-doctrina-carney-prin-care-se-distanteaza-de-sua-si-se-apropie-de-ue-ce-prevede-steaua-nordului-814350.html",
-      "source": "Antena 3",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/09/canada-oficializeaza-doctrina-carney-prin-care-se-distanteaza-de-sua-si-se-apropie-de-ue-ce-prevede-steaua-nordului-1126210.jpg",
-      "publishedAt": "2026-12-09T18:36:00.000Z",
-      "promoted": false,
-      "coverage": 3,
-      "alsoIn": [
-        "Digi24",
-        "HotNews"
-      ],
-      "variants": [
-        {
-          "source": "Antena 3",
-          "title": "Canada oficializează „Doctrina Carney”, prin care se distanțează de SUA și se apropie de UE. Ce prevede „Steaua Nordului”",
-          "link": "https://www.antena3.ro/externe/canada-oficializeaza-doctrina-carney-prin-care-se-distanteaza-de-sua-si-se-apropie-de-ue-ce-prevede-steaua-nordului-814350.html",
-          "publishedAt": "2026-12-09T18:36:00.000Z"
-        },
-        {
-          "source": "Digi24",
-          "title": "Canada formalizează „doctrina Carney”. Cum încearcă Ottawa să își reducă dependenţa faţă de SUA şi să se apropie de UE",
-          "link": "https://www.digi24.ro/stiri/externe/canada-formalizeaza-doctrina-carney-cum-incearca-ottawa-sa-isi-reduca-dependenta-fata-de-sua-si-sa-se-apropie-de-ue-4072763",
-          "publishedAt": "2026-12-09T17:13:41.000Z"
-        },
-        {
-          "source": "HotNews",
-          "title": "Canada oficializează „Doctrina Carney”, prin care se distanțează de SUA. Care este obiectivul în relația cu UE",
-          "link": "https://hotnews.ro/canada-oficializeaza-doctrina-carney-prin-care-se-distanteaza-de-sua-care-este-obiectivul-in-relatia-cu-ue-2427129",
-          "publishedAt": "2026-12-09T17:00:52.000Z"
-        }
-      ]
-    },
-    {
-      "id": "rochia-razbunarii-a-printesei-diana-vanduta-pentru-o-suma-record-povestea-tinute",
-      "title": "„Rochia răzbunării” a prințesei Diana, vândută pentru o sumă-record. Povestea ținutei care a făcut istorie",
-      "summary": "„Rochia răzbunării” purtată de prinţesa Diana a fost vândută miercuri la o licitaţie organizată la New York de Casa Sotheby's pentru suma de aproape 7,2 milioane de dolari, depăşind cu mult estimarea casei de licitaţii…",
-      "link": "https://www.digi24.ro/magazin/rochia-razbunarii-a-printesei-diana-vanduta-pentru-o-suma-record-povestea-tinutei-care-a-facut-istorie-4072837",
+      "id": "guvernul-dubleaza-voucherele-pentru-energie-in-primele-trei-luni-din-2027-cati-b",
+      "title": "Guvernul dublează voucherele pentru energie în primele trei luni din 2027. Câți bani vor primi persoanele vulnerabile",
+      "summary": "Premierul Luca Niculescu a anunțat, la începutul ședinței de Guvern, dublarea valorii voucherelor pentru energie electrică, de la 50 la 100 de lei pe lună, în lunile ianuarie, februarie și martie. Măsura se adresează…",
+      "link": "https://www.digi24.ro/stiri/actualitate/social/voucherele-pentru-energie-vor-fi-dublate-in-primele-trei-luni-din-2027-cati-bani-vor-primi-persoanele-vulnerabile-4073557",
       "source": "Digi24",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA5JTJGMzEyMDA0M18zMTIw/MDQzX3Byb2ZpbWVkaWEtMTE1ODg5MDUz/OS5qcGcmaGFzaD04Y2ZhNjc0YTg4MTM0MjUzMDU2ZGNjN2E5YmFkYTFmNw==.jpg",
-      "publishedAt": "2026-12-09T18:09:04.000Z",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMSUyRjE2JTJGMzA3MjI1NF8zMDcy/MjU0X0Nvc3R1cmktZW5lcmdpZS1lbGVj/dHJpY2FfLUZvdG8tR2V0dHktSW1hZ2Vz/LmpwZyZoYXNoPWEzNzNjZDVmYTUzZjhiNWFiOTNhMDZmYmIyOGVmN2M1.jpg",
+      "publishedAt": "2026-12-10T10:18:05.000Z",
       "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "DC News"
-      ],
-      "variants": [
-        {
-          "source": "Digi24",
-          "title": "„Rochia răzbunării” a prințesei Diana, vândută pentru o sumă-record. Povestea ținutei care a făcut istorie",
-          "link": "https://www.digi24.ro/magazin/rochia-razbunarii-a-printesei-diana-vanduta-pentru-o-suma-record-povestea-tinutei-care-a-facut-istorie-4072837",
-          "publishedAt": "2026-12-09T18:09:04.000Z"
-        },
-        {
-          "source": "DC News",
-          "title": "„Rochia răzbunării” purtată de prințesa Diana, vândută cu un preț record la licitație",
-          "link": "https://www.dcnews.ro/rochia-razbunarii-purtata-printesa-diana-vanduta-pret-record_1101678.html",
-          "publishedAt": "2026-12-09T18:03:00.000Z"
-        }
-      ]
+      "coverage": 1,
+      "alsoIn": []
     },
     {
-      "id": "care-sunt-candidatii-la-presedintia-frantei-vizati-de-dezinformarile-rusesti-miz",
-      "title": "Care sunt candidații la președinția Franței vizați de dezinformările rusești. Miza este susținerea pentru Ucraina",
-      "summary": "Peste 200 de informaţii false i-au vizat din vară până în prezent pe Edouard Philippe, Gabriel Attal şi Raphael Glucksmann, candidaţi la alegerile prezidenţiale în Franţa, în cadrul campaniilor de dezinformare ruseşti…",
-      "link": "https://hotnews.ro/care-sunt-candidatii-la-presedintia-frantei-vizati-de-dezinformarile-rusesti-miza-este-sustinerea-pentru-ucraina-2427176",
+      "id": "sfaturi-de-la-consiliul-concurentei-pentru-romanii-care-vor-sa-plateasca-facturi",
+      "title": "Sfaturi de la Consiliul Concurenței pentru românii care vor să plătească facturi mai mici la energie",
+      "summary": "Peste două milioane de români riscă să plătească facturi mai mari și cu 50%. Este vorba de acei clienți care au rămas pe oferte universale. În toate cazurile, la aceiași furnizori, oferta concurențială este chiar și cu…",
+      "link": "https://www.digi24.ro/stiri/economie/sfaturi-de-la-consiliul-concurentei-pentru-romanii-care-vor-sa-plateasca-facturi-mai-mici-la-energie-4073581",
+      "source": "Digi24",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjMl/MkYwMyUyRjIyJTJGMTcwMDQzNV8xNzAw/NDM1X0JvZ2Rhbi1DaGlyaXRvaXUtMS5q/cGcmaGFzaD02ZTY0MTkzODAwYjg4NTZmMTZiNzBkYWZkMGJkM2Q5MQ==.jpg",
+      "publishedAt": "2026-12-10T10:14:24.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "o-iarna-cum-nu-am-mai-vazut-de-ani-buni-anm-in-ianuarie-ar-putea-fi-si-mai-frig-",
+      "title": "O iarnă cum nu am mai văzut de ani buni. ANM: În ianuarie ar putea fi și mai frig, sub -20 grade. Vine un nou val de ger în weekend",
+      "summary": "România traversează unul dintre cele mai lungi episoade de vreme rece din ultimii ani",
+      "link": "https://www.antena3.ro/meteo/o-iarna-cum-nu-am-mai-vazut-de-ani-buni-anm-in-ianuarie-ar-putea-fi-si-mai-frig-sub-20-grade-vine-un-nou-val-de-ger-in-weekend-814371.html",
+      "source": "Antena 3",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/10/o-iarna-cum-nu-am-mai-vazut-de-ani-buni-anm-in-ianuarie-ar-putea-fi-si-mai-frig-sub-20-grade-vine-un-nou-val-de-ger-in-weekend-1126244.jpg",
+      "publishedAt": "2026-12-10T10:14:00.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "necrologurile-cercetatorilor-ucisi-la-centrul-nuclear-din-sarov-arata-ce-autorit",
+      "title": "Necrologurile cercetătorilor uciși la centrul nuclear din Sarov arată ce autoritățile nu au vrut să spună",
+      "summary": "Doi oameni de știință de prim rang, care lucraseră la sisteme experimentale pentru Ministerul Apărării din Rusia începând din 2022, s-au numărat printre angajații uciși săptămâna trecută într-o explozie produsă la cel…",
+      "link": "https://hotnews.ro/necrologurile-cercetatorilor-ucisi-la-centrul-nuclear-din-sarov-arata-ce-autoritatile-nu-au-vrut-sa-spuna-2427811",
       "source": "HotNews",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
       "image": "",
-      "publishedAt": "2026-12-09T18:01:11.000Z",
+      "publishedAt": "2026-12-10T10:08:32.000Z",
       "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "Digi24"
-      ],
-      "variants": [
-        {
-          "source": "HotNews",
-          "title": "Care sunt candidații la președinția Franței vizați de dezinformările rusești. Miza este susținerea pentru Ucraina",
-          "link": "https://hotnews.ro/care-sunt-candidatii-la-presedintia-frantei-vizati-de-dezinformarile-rusesti-miza-este-sustinerea-pentru-ucraina-2427176",
-          "publishedAt": "2026-12-09T18:01:11.000Z"
-        },
-        {
-          "source": "Digi24",
-          "title": "Trei candidaţi la alegerile prezidenţiale din Franța, vizaţi de operaţiuni masive de dezinformare ruseşti",
-          "link": "https://www.digi24.ro/stiri/externe/trei-candidati-la-alegerile-prezidentiale-din-franta-vizati-de-operatiuni-masive-de-dezinformare-rusesti-4072745",
-          "publishedAt": "2026-12-09T16:59:41.000Z"
-        }
-      ]
+      "coverage": 1,
+      "alsoIn": []
     },
     {
-      "id": "pnl-pas-cu-pas-dar-inapoi-catalin-predoiu-excluderea-unor-parlamentari-din-grup-",
-      "title": "PNL - \"pas cu pas, dar înapoi\". Cătălin Predoiu: Excluderea unor parlamentari din grup a dus la pierderea comisiilor",
-      "summary": "Cătălin Predoiu consideră că excluderea unor parlamentari liberali din grupurile parlamentare a avut drept consecință pierderea de către PNL a unor comisii parlamentare importante.",
-      "link": "https://www.dcnews.ro/pnl-pas-pas-catalin-predoiu-excluderea-parlamentari-grup-dus_1101672.html",
+      "id": "17-locuinte-sociale-cuprinse-de-flacari-peste-130-de-oameni-s-au-autoevacuat-ant",
+      "title": "17 locuinţe sociale cuprinse de flăcări: peste 130 de oameni s-au autoevacuat",
+      "summary": "Alertă în miez de noapte în municipiul Carei din Satu Mare. 130 de oameni au fugit de urgenţă din calea flăcărilor după ce un complex de locuinţe sociale a fost cuprins de flăcări.",
+      "link": "https://www.antena3.ro/videos-antena3-cnn/17-locuinte-sociale-cuprinse-de-flacari-peste-130-de-oameni-s-au-autoevacuat-814424.html",
+      "source": "Antena 3",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/10/17-locuinte-sociale-cuprinse-de-flacari-peste-130-de-oameni-s-au-autoevacuat-1126344.png",
+      "publishedAt": "2026-12-10T10:04:00.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "lamine-yamal-a-facut-senzatie-si-in-tribuna-la-champions-league-s-a-imbracat-in-",
+      "title": "Lamine Yamal a făcut senzație și în tribună, la Champions League. S-a îmbrăcat în roz și a avut gentuță de 30.000 de euro",
+      "summary": "Lamine Yamal, celebrul fotbalist în vârstă de 19 ani a fost prezent în tribunele de pe Camp Nou din Barcelona, pentru a-și susține coechipierii în meciul împotriva celor de la Manchester City, din Liga...",
+      "link": "https://www.antena3.ro/sport/lamine-yamal-a-facut-senzatie-si-in-tribuna-la-champions-league-s-a-imbracat-in-roz-si-a-avut-gentuta-de-30-000-de-euro-814413.html",
+      "source": "Antena 3",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/10/lamine-yamal-a-facut-senzatie-si-in-tribuna-la-champions-league-s-a-imbracat-in-roz-si-a-avut-gentuta-de-30-000-de-euro-1126322.jpg",
+      "publishedAt": "2026-12-10T10:00:00.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "cel-mai-lung-sir-de-case-medievale-cu-arcade-la-parter-din-romania-este-consolid",
+      "title": "Cel mai lung şir de case medievale cu arcade la parter din România este consolidat. Stâlpii din Șirul Sugălete sunt „injectați”",
+      "summary": "A început consolidarea unui monument medieval emblematic din România. Șirul Sugălete, pus în siguranță printr-o tehnologie specială",
+      "link": "https://www.antena3.ro/actualitate/locale/cel-mai-lung-sir-de-case-medievale-cu-arcade-la-parter-din-romania-este-consolidat-stalpii-din-sirul-sugalete-sunt-injectati-814246.html",
+      "source": "Antena 3",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/10/cel-mai-lung-sir-de-case-medievale-cu-arcade-la-parter-din-romania-este-consolidat-stalpii-din-sirul-sugalete-sunt-injectati-1126013.jpg",
+      "publishedAt": "2026-12-10T09:59:00.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "noi-date-in-studiul-de-genomica-medlife-hipertensiunea-de-doua-ori-mai-frecventa",
+      "title": "Noi date în studiul de genomică MedLife: hipertensiunea, de două ori mai frecventă la cei cu predispoziție genetică ridicată",
+      "summary": "Noile date din programul de cercetare Longevity 100+ derulat exclusiv cu fonduri proprii MedLife arată că predispozițiile genetice pentru afecțiuni ale inimii și ale vaselor de sânge se reflectă deja în istoricul…",
+      "link": "https://hotnews.ro/noi-date-in-studiul-de-genomica-medlife-hipertensiunea-de-doua-ori-mai-frecventa-la-cei-cu-predispozitie-genetica-ridicata-2427769",
+      "source": "HotNews",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "",
+      "publishedAt": "2026-12-10T09:58:53.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "nato-se-pregateste-pentru-razboiul-modern-cum-au-aratat-exercitiile-cu-drone-de-",
+      "title": "NATO se pregătește pentru războiul modern. Cum au arătat exercițiile cu drone de la Cincu, în România",
+      "summary": "Pe poligonul de la Cincu s-a desfășurat, timp de patru zile, exerciţiul Eagle Spearhead. Au luat parte la manevre militari din Belgia, Polonia, Luxemburg şi Franţa, aceasta din urmă fiind naţiunea-cadru a batalionului…",
+      "link": "https://www.digi24.ro/stiri/actualitate/nato-se-pregateste-pentru-razboiul-modern-cum-au-aratat-exercitiile-cu-drone-de-la-cincu-in-romania-4073301",
+      "source": "Digi24",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEwJTJGMzEyMDQ5NF8zMTIw/NDk0X0V4ZXJjaXRpdWwtRWFnbGUtU3Bl/YXJoZWFkLWxhLUNpbmN1Xy1Gb3RvLVN0/YXR1bC1NYWpvci1hbC1Bcm1hdGVpLUZy/YW5jZXplLmpwZyZoYXNoPWUwYjhiYjU0YjQ4N2MxNzkyNDAwMDAxNGNmOWNjZmZl.jpg",
+      "publishedAt": "2026-12-10T09:57:27.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "noi-audieri-in-dosarul-camatarilor-anchetatorii-fac-perchezitii-informatice-tzan",
+      "title": "Noi audieri în dosarul Cămătarilor: anchetatorii fac percheziții informatice. Tzancă Uraganu ar urma să ajungă la DIICOT (surse)",
+      "summary": "Procurorii DIICOT caută noi probe în dispozitivele electronice ridicate în dosarul în care frații Nuțu și Sile Cămătaru sunt acuzați că ar fi controlat mai mulți cunoscuți din lumea manelelor prin amenințări și șantaj…",
+      "link": "https://www.digi24.ro/stiri/actualitate/justitie/noi-audieri-in-dosarul-camatarilor-anchetatorii-fac-perchezitii-informatice-tzanca-uraganu-ar-urma-sa-ajunga-la-diicot-surse-4073499",
+      "source": "Digi24",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEwJTJGMzEyMDY3M18zMTIw/NjczX0NvcHktb2YtVW50aXRsZWQtMTAu/cG5nJmhhc2g9MDRmYmFlYjVhZTEzNjMzMDM5MDA0ZTMyNzgxZDkzMTM=.png",
+      "publishedAt": "2026-12-10T09:57:06.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "tragedie-pe-munte-o-persoana-gasita-fara-viata-si-alte-trei-salvate-de-salvamont",
+      "title": "Tragedie pe munte. O persoană găsită fără viață și alte trei salvate de salvamontiști",
+      "summary": "Tragedie pe munte. O persoană găsită fără viață și alte trei salvate de salvamontiști Stiripesurse",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3psRFlETVRmQjhLR3V2LW92RzBCX1RFZ01ybmk0UXRCdWRJZlMwYnRqTG9saThzV3NrVlU5UDNUU0c4dnhrMWlKZWd6NWdSUGhmZm9mU0NVLUtaQmZkeVVRWmhmV2VWYUIxRUdkRVhtOHc1TEFmYkpfbE9GZ1FMcmstMGpnbjNIQ3hlZGNFWlFnWmhpbFJMX0hmdFBDNUFvRG1QWQ?oc=5",
+      "source": "Stiripesurse.ro",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "",
+      "publishedAt": "2026-12-10T09:56:50.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "alerta-in-marea-japoniei-dupa-ce-coreea-de-nord-a-lansat-mai-multe-rachete-balis",
+      "title": "Alertă în Marea Japoniei după ce Coreea de Nord a lansat mai multe rachete balistice: „Navele să fie atente”",
+      "summary": "Coreea de Nord a efectuat, joi, mai multe tiruri cu rachete balistice pentru a doua zi consecutiv, a anunţat armata sud-coreeană, după ce Seulul şi Washingtonul au reafirmat că denuclearizarea ţării reprezintă un…",
+      "link": "https://www.digi24.ro/stiri/externe/alerta-in-marea-japoniei-dupa-ce-coreea-de-nord-a-lansat-mai-multe-rachete-balistice-navele-sa-fie-atente-4073521",
+      "source": "Digi24",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMCUyRjI5JTJGMjQwOTUyMF8yNDA5/NTIwX2NvcmVlYS1kZS1ub3JkLmpwZyZo/YXNoPTZmZjllYTQwYmI2MjNmNjE2NGE1MDAwMGI1ZWI3OGI0.jpg",
+      "publishedAt": "2026-12-10T09:55:27.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "putin-anunta-consolidarea-apararii-in-kaliningrad-si-pregateste-masuri-pentru-de",
+      "title": "Putin anunță consolidarea apărării în Kaliningrad și pregătește măsuri pentru descurajarea amenințărilor din Marea Baltică",
+      "summary": "Președintele rus Vladimir Putin a anunțat joi că Moscova va consolida capacitățile de apărare și reziliența economică a regiunii Kaliningrad, exclava rusă situată între Polonia și Lituania, la Marea Baltică.",
+      "link": "https://www.dcnews.ro/putin-anunta-consolidarea-apararii-kaliningrad-pregateste_1101798.html",
       "source": "DC News",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://www.dcnews.ro/thumbs/landscape/2026/12/09/pnl-pas-pas-catalin-predoiu-excluderea-parlamentari-grup-dus-5475420.jpeg",
-      "publishedAt": "2026-12-09T17:56:00.000Z",
+      "image": "https://www.dcnews.ro/thumbs/landscape/2026/12/10/putin-anunta-consolidarea-apararii-kaliningrad-pregateste-5475630.jpeg",
+      "publishedAt": "2026-12-10T09:55:00.000Z",
       "promoted": false,
-      "coverage": 3,
-      "alsoIn": [
-        "HotNews",
-        "Digi24"
-      ],
-      "variants": [
-        {
-          "source": "DC News",
-          "title": "PNL - \"pas cu pas, dar înapoi\". Cătălin Predoiu: Excluderea unor parlamentari din grup a dus la pierderea comisiilor",
-          "link": "https://www.dcnews.ro/pnl-pas-pas-catalin-predoiu-excluderea-parlamentari-grup-dus_1101672.html",
-          "publishedAt": "2026-12-09T17:56:00.000Z"
-        },
-        {
-          "source": "HotNews",
-          "title": "Cătălin Predoiu are o explicație pentru pierderea comisiilor din Senat: „Efectul colateral”. Cei 5 pași pe care îi propune conducerii PNL",
-          "link": "https://hotnews.ro/catalin-predoiu-are-o-explicatie-pentru-pierderea-comisiilor-din-senat-efectul-colateral-cei-5-pasi-pe-care-ii-propune-conducerii-pnl-2427170",
-          "publishedAt": "2026-12-09T17:47:27.000Z"
-        },
-        {
-          "source": "Digi24",
-          "title": "„Pas cu pas, dar înapoi”. Cătălin Predoiu spune că excluderea unor liberali din grupurile parlamentare a dus la pierderea comisiilor",
-          "link": "https://www.digi24.ro/stiri/actualitate/politica/pas-cu-pas-dar-inapoi-catalin-predoiu-spune-ca-excluderea-unor-liberali-din-grupurile-parlamentare-a-dus-la-pierderea-comisiilor-4072765",
-          "publishedAt": "2026-12-09T17:13:41.000Z"
-        }
-      ]
+      "coverage": 1,
+      "alsoIn": []
     },
     {
-      "id": "cab-a-anulat-numirile-facute-de-ilie-bolojan-la-conducerea-amepip-instanta-i-a-d",
-      "title": "CAB a anulat numirile făcute de Ilie Bolojan la conducerea AMEPIP. Instanţa i-a dat dreptate fostului vicepreşedinte",
-      "summary": "Curtea de Apel Bucureşti a anulat miercuri procedura prin care fostul Guvern Bolojan a selectat conducerea Agenţiei pentru Monitorizarea şi Evaluarea Performanţelor Întreprinderilor Publice (AMEPIP), informează...",
-      "link": "https://www.antena3.ro/actualitate/justitie/cab-a-anulat-numirile-facute-de-ilie-bolojan-la-conducerea-amepip-instanta-i-a-dat-dreptate-fostului-vicepresedinte-814317.html",
+      "id": "romania-victima-colaterala-a-conflictului-sua-ue-americanii-blocheaza-proiectul-",
+      "title": "România, victimă colaterală a conflictului SUA – UE. Americanii blochează proiectul de care se ocupa Luca Niculescu înainte să fie premier, dezvăluie presa bulgară și croată",
+      "summary": "Americanii blochează aderarea României, Bulgariei și Croației la OCDE din cauza conflictelor comerciale dintre Statele Unite și Uniunea Europeană, scrie agenția bulgară BGNES. Informația a fost confirmată de guvernul de…",
+      "link": "https://hotnews.ro/romania-victima-colaterala-a-conflictului-sua-ue-americanii-blocheaza-proiectul-de-care-se-ocupa-luca-niculescu-inainte-sa-fie-premier-dezvaluie-presa-bulgara-si-croata-2427756",
+      "source": "HotNews",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "",
+      "publishedAt": "2026-12-10T09:54:15.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "ins-bilant-demografic-negativ-in-octombrie-numarul-deceselor-cu-aproape-9-000-ma",
+      "title": "INS: Bilanț demografic negativ în octombrie. Numărul deceselor, cu aproape 9.000 mai mare decât cel al nașterilor",
+      "summary": "Numărul nașterilor înregistrate în octombrie 2026 a scăzut atât față de aceeași lună a anului trecut, cât și comparativ cu septembrie 2026, în timp ce numărul deceselor a crescut față de luna precedentă, dar a fost mai…",
+      "link": "https://www.digi24.ro/stiri/actualitate/social/ins-bilant-demografic-negativ-in-octombrie-numarul-deceselor-cu-aproape-9-000-mai-mare-decat-cel-al-nasterilor-4073515",
+      "source": "Digi24",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEwJTJGMzEyMDY2M18zMTIw/NjYzX0dldHR5SW1hZ2VzLTY2OTYxMzQ2/OC5qcGcmaGFzaD01NzU3YzNkMDJjNDE0YjUxZjQ1NDQ5ZTgyYTUwYjFmYg==.jpg",
+      "publishedAt": "2026-12-10T09:51:33.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "zelenski-desemnat-de-politico-cea-mai-influenta-persoana-din-europa-pe-ce-loc-es",
+      "title": "Zelenski, desemnat de Politico cea mai influentă persoană din Europa. Pe ce loc este Putin",
+      "summary": "Președintele ucrainean Volodimir Zelenski este pe primul loc în clasamentul anual al publicației Politico, care consideră că deciziile sale privind războiul cu Rusia și condițiile pentru încheierea acestuia vor contura…",
+      "link": "https://hotnews.ro/zelenski-desemnat-de-politico-cea-mai-influenta-persoana-din-europa-pe-ce-loc-este-putin-2427750",
+      "source": "HotNews",
+      "scope": "tara",
+      "bucket": "tara",
+      "section": "national",
+      "image": "",
+      "publishedAt": "2026-12-10T09:50:35.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "surse-a-doua-functie-in-stat-ar-putea-ajunge-la-aur-au-loc-negocieri-ca-petrisor",
+      "title": "Surse: A doua funcție în stat ar putea ajunge la AUR. Au loc negocieri ca Petrișor Peiu să primească funcția de președinte al Senatului",
+      "summary": "Mircea Abrudean va fi dat jos în februarie",
+      "link": "https://www.antena3.ro/politica/surse-a-doua-functie-in-stat-ar-putea-ajunge-la-aur-au-loc-negocieri-ca-petrisor-peiu-sa-primeasca-functia-de-presedinte-al-senatului-814310.html",
       "source": "Antena 3",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/09/cab-a-anulat-numirile-facute-de-ilie-bolojan-la-conducerea-amepip-instanta-i-a-dat-dreptate-fostului-vicepresedinte-1126129.jpg",
-      "publishedAt": "2026-12-09T17:50:00.000Z",
-      "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "DC News"
-      ],
-      "variants": [
-        {
-          "source": "Antena 3",
-          "title": "CAB a anulat numirile făcute de Ilie Bolojan la conducerea AMEPIP. Instanţa i-a dat dreptate fostului vicepreşedinte",
-          "link": "https://www.antena3.ro/actualitate/justitie/cab-a-anulat-numirile-facute-de-ilie-bolojan-la-conducerea-amepip-instanta-i-a-dat-dreptate-fostului-vicepresedinte-814317.html",
-          "publishedAt": "2026-12-09T17:50:00.000Z"
-        },
-        {
-          "source": "DC News",
-          "title": "Curtea de Apel București a anulat numirile făcute de Guvernul Bolojan la conducerea AMEPIP",
-          "link": "https://www.dcnews.ro/curtea-apel-bucuresti-anulat-numirile-facute-guvernul-amepip_1101627.html",
-          "publishedAt": "2026-12-09T15:18:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "nicusor-dan-face-primele-numiri-de-ambasadori-din-mandat-ambasadorul-demisionar-",
-      "title": "Nicușor Dan face primele numiri de ambasadori din mandat. Ambasadorul demisionar de la Washington a fost rechemat în țară",
-      "summary": "Președintele Nicușor Dan semnat decretele de rechemare în țară a șapte ambasadori, printre aceștia fiind și Andrei Muraru, care și-a anunțat demisia din funcție pe 7 decembrie. Totodată, sunt făcute și trei numiri de…",
-      "link": "https://hotnews.ro/nicusor-dan-face-primele-numiri-de-ambasadori-din-mandat-ambasadorul-demisionar-de-la-washington-a-fost-rechemat-in-tara-2427153",
-      "source": "HotNews",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "",
-      "publishedAt": "2026-12-09T17:38:20.000Z",
-      "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "DC News"
-      ],
-      "variants": [
-        {
-          "source": "HotNews",
-          "title": "Nicușor Dan face primele numiri de ambasadori din mandat. Ambasadorul demisionar de la Washington a fost rechemat în țară",
-          "link": "https://hotnews.ro/nicusor-dan-face-primele-numiri-de-ambasadori-din-mandat-ambasadorul-demisionar-de-la-washington-a-fost-rechemat-in-tara-2427153",
-          "publishedAt": "2026-12-09T17:38:20.000Z"
-        },
-        {
-          "source": "DC News",
-          "title": "Nicușor Dan recheamă mai mulți ambasadori, printre care și Andrei Muraru. Noi numiri la NATO, UNESCO și Consiliul Europei",
-          "link": "https://www.dcnews.ro/nicusor-dan-recheama-multi-ambasadori-numiri-nato-unesco_1101666.html",
-          "publishedAt": "2026-12-09T17:36:00.000Z"
-        }
-      ]
-    },
-    {
-      "id": "lista-impresionanta-de-26-de-documentare-despre-regele-mihai-si-familia-regala-d",
-      "title": "Listă impresionantă de 26 de documentare despre Regele Mihai și Familia Regală",
-      "summary": "Camelia Csiki, realizatoare și prezentatoare a emisiunii \"Ora Regelui\", a prezentat o listă cu 26 de documentare despre Regele Mihai și Familia Regală.",
-      "link": "https://www.dcnews.ro/lista-impresionanta-26-documentare-regele-mihai-familia_1101717.html",
-      "source": "DC News",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "https://www.dcnews.ro/thumbs/landscape/2026/12/09/lista-impresionanta-26-documentare-regele-mihai-familia-5475483.jpeg",
-      "publishedAt": "2026-12-09T20:32:00.000Z",
+      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/10/surse-a-doua-functie-in-stat-ar-putea-ajunge-la-aur-au-loc-negocieri-ca-petrisor-peiu-sa-primeasca-functia-de-presedinte-al-senatului-1126126.jpg",
+      "publishedAt": "2026-12-10T09:50:00.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "italia-a-batut-palma-cu-nasa-ce-vor-construi-in-premiera-pe-luna-acord-de-20-000",
-      "title": "Italia a bătut palma cu NASA. Ce vor construi, în premieră, pe Lună. Acord de 20.000.000.000 de dolari",
-      "summary": "Giorgia Meloni a calificat acordul privind dezvoltarea unui habitat presurizat pentru astronauți drept o „realizare semnificativă”. Italia a încheiat un acord cu SUA pentru construirea primei locuințe pentru oameni pe…",
-      "link": "https://hotnews.ro/italia-a-batut-palma-cu-nasa-ce-vor-construi-in-premiera-pe-luna-acord-de-20-000-000-000-de-dolari-2427278",
-      "source": "HotNews",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "",
-      "publishedAt": "2026-12-09T20:29:13.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "o-romanca-de-38-de-ani-oprita-pe-o-autostrada-din-germania-si-trimisa-direct-la-",
-      "title": "O româncă de 38 de ani, oprită pe o autostradă din Germania și trimisă direct la închisoare. Avea trei mandate pe numele său",
-      "summary": "O româncă în vârstă de 38 de ani va petrece 121 de zile într-un penitenciar din Germania, după ce a fost depistată de polițiștii federali în timpul unui control rutier. Femeia avea trei mandate de executare pe numele…",
-      "link": "https://www.digi24.ro/stiri/externe/o-romanca-de-38-de-ani-oprita-pe-o-autostrada-din-germania-si-trimisa-direct-la-inchisoare-avea-trei-mandate-pe-numele-sau-4072995",
-      "source": "Digi24",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMSUyRjE1JTJGMjU0MzI3N18yNTQz/Mjc3X3Byb2ZpbWVkaWEtMDYyNDg4NTg0/OC5qcGcmaGFzaD0yMzE4MzA4ZjNiZTA1YzcyNDM2N2Q4YjQwMTIwMTRiZQ==.jpg",
-      "publishedAt": "2026-12-09T20:28:33.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "prima-locuinta-pentru-oameni-pe-luna-va-fi-construita-in-italia-planul-nasa-pent",
-      "title": "Prima locuință pentru oameni pe Lună va fi construită în Italia. Planul NASA pentru o bază de 20 de miliarde de dolari",
-      "summary": "Italia și NASA au încheiat un acord pentru construirea primului habitat destinat astronauților pe Lună, în cadrul planurilor agenției spațiale americane de a înființa o bază lunară permanentă până în 2032. Modulul…",
-      "link": "https://www.digi24.ro/stiri/sci-tech/prima-locuinta-pentru-oameni-pe-luna-va-fi-construita-in-italia-planul-nasa-pentru-o-baza-de-20-de-miliarde-de-dolari-4072987",
-      "source": "Digi24",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA5JTJGMzEyMDE3MF8zMTIw/MTcwX3Byb2ZpbWVkaWEtMTA4NjEwNTA1/MS5qcGcmaGFzaD0wMjdlOTQ1OGY5NGE4NjNhNmM2MjYxZjIxMjczMDUzOQ==.jpg",
-      "publishedAt": "2026-12-09T20:27:10.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "sorin-grindeanu-promite-indexarea-pensiilor-cu-7-3-si-da-asigurari-ca-alexandru-",
-      "title": "Sorin Grindeanu promite indexarea pensiilor cu 7,3% și dă asigurări că Alexandru Nazare „găsește bani”: „Punct. Nenegociabil”",
-      "summary": "Sorin Grindeanu, președintele PSD, a afirmat că Guvernul încearcă să repare „ceea ce s-a făcut greşit” în guvernarea Bolojan, încercând totodată să păstreze deficitul în limitele negociate cu Comisia Europeană…",
-      "link": "https://www.digi24.ro/stiri/actualitate/politica/sorin-grindeanu-promite-indexarea-pensiilor-cu-73-si-da-asigurari-ca-alexandru-nazare-gaseste-bani-punct-nenegociabil-4072989",
-      "source": "Digi24",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMCUyRjI1JTJGMjQwNDk5MF8yNDA0/OTkwX05EbGxNMkk1T1RCa05tTTRObUUx/TUdJelptVXdNbU0yTlRBX3RodW1iXy5q/cGcmaGFzaD00MDQ3ZWQ2ODg3ZWU4MzdiYjRiZTJiOTMxN2IwOGJhYw==.jpg",
-      "publishedAt": "2026-12-09T20:24:11.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "grindeanu-insista-ca-pensiile-vor-creste-cu-7-3-mesaj-pentru-nazare-gaseste-bani",
-      "title": "Grindeanu insistă că pensiile vor crește cu 7,3%. Mesaj pentru Nazare: „Găsește bani. Punct”",
-      "summary": "Ce se întâmplă dacă ministrul Finanțelor spune că nu sunt bani pentru indexarea pensiilor? Sorin Grindeanu nici nu ia în calcul această variantă. „Găsește bani”, a răspuns liderul PSD, miercuri seară. Gr...",
-      "link": "https://www.antena3.ro/politica/grindeanu-insista-ca-pensiile-vor-creste-cu-7-3-mesaj-pentru-nazare-gaseste-bani-punct-814363.html",
+      "id": "alerta-in-maldive-primul-ciclon-din-ultimii-150-de-ani-loveste-insulele-scolile-",
+      "title": "Alertă în Maldive. Primul ciclon din ultimii 150 de ani lovește insulele. Școlile au fost închise. Sute de români se află acolo",
+      "summary": "Prima furtună ciclonică din ultimii 150 de ani: Insulele Maldive se pregătesc pentru Kaani, un fenomen meteo rar",
+      "link": "https://www.antena3.ro/externe/alerta-in-maldive-primul-ciclon-din-ultimii-150-de-ani-loveste-insulele-sute-de-romani-se-afla-acolo-814403.html",
       "source": "Antena 3",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/09/grindeanu-insista-ca-pensiile-vor-creste-cu-7-3-mesaj-pentru-nazare-gaseste-bani-punct-1126232.jpg",
-      "publishedAt": "2026-12-09T20:24:00.000Z",
+      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/10/alerta-in-maldive-primul-ciclon-din-ultimii-150-de-ani-loveste-insulele-sute-de-romani-se-afla-acolo-1126292.jpg",
+      "publishedAt": "2026-12-10T09:48:00.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "mihai-gadea-despre-decizia-din-dosarul-telepatia-daca-ar-fi-sa-o-iau-de-la-capat",
-      "title": "Mihai Gâdea, despre decizia din dosarul Telepatia: „Dacă ar fi să o iau de la capăt, aș duce aceeași luptă pentru aceleași principii”",
-      "summary": "Mihai Gâdea, despre decizia din dosarul Telepatia: „Dacă ar fi să o iau de la capăt, aș duce aceeași luptă pentru aceleași principii, pentru libertate”",
-      "link": "https://www.antena3.ro/videos-antena3-cnn/mihai-gadea-despre-decizia-din-dosarul-telepatia-daca-ar-fi-sa-o-iau-de-la-capat-as-duce-aceeasi-lupta-pentru-aceleasi-principii-p-814367.html",
+      "id": "zelenski-intr-un-interviu-pentru-politico-putin-a-divizat-europa-si-statele-unit",
+      "title": "Zelenski, într-un interviu pentru Politico: \"Putin a divizat Europa și Statele Unite ca să atace NATO. Planul lui funcționează\"",
+      "summary": "Președintele Ucrainei a avertizat într-un interviu pentru Politico, că Rusia profită de neînțelegerile dintre Europa și SUA și că ar putea ataca o țară NATO dacă Alianța nu îi ține piept. Planul lui...",
+      "link": "https://www.antena3.ro/externe/zelenski-intr-un-interviu-pentru-politico-putin-a-divizat-europa-si-statele-unite-ca-sa-atace-nato-planul-lui-functioneaza-814419.html",
       "source": "Antena 3",
       "scope": "tara",
       "bucket": "tara",
       "section": "national",
-      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/09/mihai-gadea-despre-decizia-din-dosarul-telepatia-daca-ar-fi-sa-o-iau-de-la-capat-as-duce-aceeasi-lupta-pentru-aceleasi-principii-p-1126230.png",
-      "publishedAt": "2026-12-09T20:23:00.000Z",
+      "image": "https://www.antena3.ro/thumbs/landscape/2026/12/10/zelenski-intr-un-interviu-pentru-politico-putin-a-divizat-europa-si-statele-unite-ca-sa-atace-nato-planul-lui-functioneaza-1126338.jpg",
+      "publishedAt": "2026-12-10T09:46:00.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "doi-romani-au-murit-in-vietnam-anunta-ministerul-de-externe-cauza-mortii-este-de",
-      "title": "Doi români au murit în Vietnam, anunță Ministerul de Externe. Cauza morții este deocamdată incertă",
-      "summary": "Ministerul de Externe anunţă, miercuri seară, că doi cetăţeni români au murit în Vietnam, cauzele decesului fiind investigate de autorităţile locale. Ambasada României la Hanoi se află în contact direct cu familia celor…",
-      "link": "https://hotnews.ro/doi-romani-au-murit-in-vietnam-anunta-ministerul-de-externe-cauza-mortii-este-deocamdata-incerta-2427268",
-      "source": "HotNews",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "",
-      "publishedAt": "2026-12-09T20:15:30.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "moscova-sustine-ca-romania-a-amplificat-artificial-acuzatiile-privind-agresiunea",
-      "title": "Moscova susține că România a amplificat artificial acuzaţiile privind „agresiunea hibridă rusă” pentru a justifica anularea alegerilor",
-      "summary": "Ministerul rus de Externe susţine, într-un amplu raport despre situaţia cetăţenilor ruşi în străinătate, publicat miercuri, că acuzaţiile privind „agresiunea hibridă rusă” au fost amplificate artificial de clasa…",
-      "link": "https://www.digi24.ro/stiri/actualitate/moscova-sustine-ca-romania-a-amplificat-artificial-acuzatiile-privind-agresiunea-hibrida-rusa-pentru-a-justifica-anularea-alegerilor-4072967",
-      "source": "Digi24",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwNiUyRjI0JTJGMjgwNTg0N18yODA1/ODQ3X3NlcmdoZWktbGF2cm92LXByb2Zp/bWVkaWEuanBnJmhhc2g9Yzk5ZTU4MmNlMjg5NjQyNGIwNzA1ZjdjNTBmZTk0YTA=.jpg",
-      "publishedAt": "2026-12-09T20:11:59.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "rezerva-federala-a-sua-majoreaza-din-nou-dobanda-cheie-in-pofida-presiunilor-lui",
-      "title": "Rezerva Federală a SUA majorează din nou dobânda-cheie, în pofida presiunilor lui Trump",
-      "summary": "Rezerva Federală a SUA (Fed) a decis miercuri, în unanimitate, majorarea dobânzii de referinţă cu 0,25%, la un interval cuprins între 4% şi 4,25%, în linie cu estimările şi pentru a contracara inflaţia, informează…",
-      "link": "https://hotnews.ro/rezerva-federala-a-sua-majoreaza-din-nou-dobanda-cheie-in-pofida-presiunilor-lui-trump-2427261",
-      "source": "HotNews",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "",
-      "publishedAt": "2026-12-09T20:07:53.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "aur-a-reusit-in-parlament-revenirea-la-taxarea-corecta-a-tuturor-contractelor-pa",
-      "title": "AUR a reușit în Parlament revenirea la taxarea corectă a tuturor contractelor part-time, nu a unor categorii din ele",
-      "summary": "AUR a reușit în Parlament revenirea la taxarea corectă a tuturor contractelor part-time, nu a unor categorii din ele Stiripesurse",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTTRxcENoWUhFbWNYUEp5T0hxUDU2Nmtrc3pXWlRaMXlqZUlrRU1RWVNxX3NWcGd6a0NJRjExcDdYYmlDakV0dE5SRFkzbXVBRlFPLTBkNHExVExPdEpKTkVjanhNNW8za0Y0NWV2VXJlbU1GRWJMTDV3RkdCTS1fWGE2TG9CZHJ3LVZQR0FZclJUMmFGTURtUFVfMzh3YnZiR09pVTI3WEZkOXl5aUlfQ1NOZF9BTUo4NDY3N3lOb0twMnNVY2F4Q3k5cVhGRDBiM3poNjdtdlEwbkpFbUJ0b1AtRmI4Zw?oc=5",
-      "source": "Stiripesurse.ro",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "",
-      "publishedAt": "2026-12-09T20:05:23.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "romania-receives-ec-s-favorable-opinion-for-first-payment-request-under-safe-sti",
-      "title": "Romania receives EC's favorable opinion for first payment request under SAFE",
-      "summary": "Romania receives EC's favorable opinion for first payment request under SAFE Stiripesurse",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZEpwc2Noek1iZDdPUThSbzI2OXIxSW9ra0F6cDA0blFFZGxBOU1CeVBnV2FBSk4yY3Vwei1ZY190WndoTF9fcUNkQXlJYjM2ZFpQRmI3cV91eWJ6WHdXR25feFJoYVJwZU1qSGtNOE43anNHaXNnUWZ6dm93M3prUHZlaThHV3Q4MEFWRjZrODZqME1aek1pa3lsZnAwcXR1Ym9zNXBiXzN2c3RvSDBJRA?oc=5",
-      "source": "Stiripesurse.ro",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "",
-      "publishedAt": "2026-12-09T20:05:07.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "grindeanu-ciolacu-era-la-prima-aparitie-alaturi-de-sorina-stiripesurse-ro",
-      "title": "Grindeanu: Ciolacu era la prima apariție alături de Sorina",
-      "summary": "Grindeanu: Ciolacu era la prima apariție alături de Sorina Stiripesurse",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMktRSjNINGZfVjk4amEzcHp0NGNkWHFMT3piMGlIT2Nqazl6RlpldTZfWHRpTllERk9fenhxWGJQczhPek9tUnBxcVVHZ0VSLXByMlItUUhtNlhYMFQwX3RRa1NTNVVsanRnOVAwVE5od0JUQXJ1aUt3b1JzWXMyOXBqVFFwaG1XRERrTjVjcUJRVVkyVlpVQVd2eU9BeU9mNEtmV2p0Q0ZwX1JuaVFpUWE1aUN6TjU4blJoLWdJcHREUEtOZEZpT2xtNUxrOWNfR3lPMEVFODhXZGhzN0VkQmd4d3dZTVZMQmJiTVR2V2phblVwdS1qS0NqZFNoNmw3SzRV?oc=5",
-      "source": "Stiripesurse.ro",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "",
-      "publishedAt": "2026-12-09T20:01:22.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "sorin-grindeanu-anunta-cati-bani-va-primi-romania-din-cererile-de-plata-5-si-6-d",
-      "title": "Sorin Grindeanu anunță câți bani va primi România din cererile de plată 5 și 6 din PNRR: „Din păcate, nu e o veste bună”",
-      "summary": "Preşedintele PSD, Sorin Grindeanu, afirmă, miercuri seară, că România va primi doar „undeva la 4,2” miliarde de euro din cererile 5 şi 6 din PNRR, restul fondurilor fiind momentan suspendate.",
-      "link": "https://www.digi24.ro/stiri/actualitate/politica/sorin-grindeanu-anunta-cati-bani-va-primi-romania-din-cererile-de-plata-5-si-6-din-pnrr-din-pacate-nu-e-o-veste-buna-4072939",
-      "source": "Digi24",
-      "scope": "tara",
-      "bucket": "tara",
-      "section": "national",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA5JTJGMzEyMDE0NV8zMTIw/MTQ1X3NvcmluLWdyaW5kZWFudS1pbnF1/YW0uanBnJmhhc2g9NGZlNjhjYTlmZTJkZDhmMWMyMjY1N2Y5OTk3NTkwZDg=.jpg",
-      "publishedAt": "2026-12-09T19:54:31.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "mesajul-conducerii-lui-cfr-cluj-pentru-sumudica-si-fotbalisti-dupa-depunctarea-d",
-      "title": "Mesajul conducerii lui CFR Cluj pentru Șumudică și fotbaliști după depunctarea drastică din Superliga: „Asta le transmitem!”",
-      "summary": "CFR Cluj a fost depunctată, iar la scurt timp după ce a venit verdictul oficial din partea FRF, clubul a făcut anunțul pentru jucători și pentru Marius Șumudică. De ce le-a fost frică nu au scăpat „feroviarii”. În…",
-      "link": "https://www.prosport.ro/fotbal-intern/superliga/mesaj-cfr-jucatori-marius-sumudica-depunctare-superliga-20585579",
-      "source": "Prosport",
-      "scope": "sport",
-      "bucket": "sport",
-      "section": "sport",
-      "image": "https://www.prosport.ro/wp-content/uploads/2026/12/mesaj-cfr-jucatori-marius-sumudica-depunctare-superliga.jpg",
-      "publishedAt": "2026-12-09T20:39:18.000Z",
-      "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "Digi Sport"
-      ],
-      "variants": [
-        {
-          "source": "Prosport",
-          "title": "Mesajul conducerii lui CFR Cluj pentru Șumudică și fotbaliști după depunctarea drastică din Superliga: „Asta le transmitem!”",
-          "link": "https://www.prosport.ro/fotbal-intern/superliga/mesaj-cfr-jucatori-marius-sumudica-depunctare-superliga-20585579",
-          "publishedAt": "2026-12-09T20:39:18.000Z"
-        },
-        {
-          "source": "Digi Sport",
-          "title": "Răsturnare de situație cu Marius Șumudică, după ce CFR Cluj a fost depunctată!",
-          "link": "https://www.digisport.ro/fotbal/liga-1/rasturnare-de-situatie-cu-marius-sumudica-dupa-ce-cfr-cluj-a-fost-depunctata-4651583",
-          "publishedAt": "2026-12-09T19:50:45.000Z"
-        }
-      ]
-    },
-    {
-      "id": "comunicatul-emis-de-cfr-cluj-dupa-depunctare-clubul-a-mai-traversat-momente-difi",
-      "title": "Comunicatul emis de CFR Cluj după depunctare: „Clubul a mai traversat momente dificile și...”",
-      "summary": "CFR Cluj a emis un comunicat oficial după ce Comisia de Licențiere din cadrul Federației Române de Fotbal a decis să penalizeze formația din Superliga cu 11 puncte în clasamentul campionatului intern. CFR Cluj a anunțat…",
-      "link": "https://www.gsp.ro/fotbal/liga-1/cfr-cluj-comunicat-depunctare-superliga-1007908.html",
+      "id": "fostul-antrenor-al-lui-ianis-se-confrunta-cu-o-boala-grava-hagi-jr-i-a-trimis-im",
+      "title": "Fostul antrenor al lui Ianis se confruntă cu o boală gravă » Hagi jr i-a trimis imediat un mesaj de încurajare",
+      "summary": "Philippe Clement, cu care Ianis Hagi a lucrat la Rangers în sezonul 2024 - 2025, a fost diagnosticat cu un cancer pancreatic. Clement, acum antrenor la Norwich, în Championship, a dezvăluit el însuși problema de…",
+      "link": "https://www.gsp.ro/international/campionate/clement-cancer-mesaj-ianis-hagi-rangers-norwich-1008033.html",
       "source": "GSP",
       "scope": "sport",
       "bucket": "sport",
       "section": "sport",
-      "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/27102026/f1aa650e-1512-4038-917e-742bc2ac19e7.jpg?width=290&height=208",
-      "publishedAt": "2026-12-09T20:16:10.000Z",
+      "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/10122026/09ba76ab-fadc-465d-ada5-723a7b39d888.jpg?width=290&height=208",
+      "publishedAt": "2026-12-10T10:06:11.000Z",
       "promoted": false,
       "coverage": 2,
       "alsoIn": [
@@ -2277,202 +1203,195 @@
       "variants": [
         {
           "source": "GSP",
-          "title": "Comunicatul emis de CFR Cluj după depunctare: „Clubul a mai traversat momente dificile și...”",
-          "link": "https://www.gsp.ro/fotbal/liga-1/cfr-cluj-comunicat-depunctare-superliga-1007908.html",
-          "publishedAt": "2026-12-09T20:16:10.000Z"
+          "title": "Fostul antrenor al lui Ianis se confruntă cu o boală gravă » Hagi jr i-a trimis imediat un mesaj de încurajare",
+          "link": "https://www.gsp.ro/international/campionate/clement-cancer-mesaj-ianis-hagi-rangers-norwich-1008033.html",
+          "publishedAt": "2026-12-10T10:06:11.000Z"
         },
         {
           "source": "Digi Sport",
-          "title": "Pe ce loc ajunge CFR Cluj în SuperLigă, după depunctare",
-          "link": "https://www.digisport.ro/fotbal/liga-1/pe-ce-loc-ajunge-cfr-cluj-in-superliga-dupa-depunctare-4651595",
-          "publishedAt": "2026-12-09T19:08:08.000Z"
-        },
-        {
-          "source": "GSP",
-          "title": "Cutremur în Superligă! CFR Cluj a primit o depunctare MASIVĂ",
-          "link": "https://www.gsp.ro/fotbal/liga-1/cutremur-in-superliga-cfr-cluj-a-primit-o-depunctare-masiva-1007875.html",
-          "publishedAt": "2026-12-09T18:17:17.000Z"
+          "title": "\"Am cancer\". Clipe grele pentru fostul antrenor al lui Ianis Hagi! Mesajul românului",
+          "link": "https://www.digisport.ro/fotbal/fotbal-international/am-cancer-clipe-grele-pentru-fostul-antrenor-al-lui-ianis-hagi-mesajul-romanului-4652587",
+          "publishedAt": "2026-12-10T07:23:31.000Z"
         }
       ]
     },
     {
-      "id": "cfr-cluj-a-dat-comunicat-si-a-transmis-ce-urmeaza-dupa-depunctarea-primita-de-la",
-      "title": "CFR Cluj a dat comunicat și a transmis ce urmează după depunctarea primită de la FRF",
-      "summary": "CFR Cluj a dat comunicat și a transmis ce urmează după depunctarea primită de la FRF",
-      "link": "https://www.digisport.ro/fotbal/liga-1/cfr-cluj-a-dat-comunicat-si-a-transmis-ce-urmeaza-dupa-depunctarea-primita-de-la-frf-4651775",
-      "source": "Digi Sport",
-      "scope": "sport",
-      "bucket": "sport",
-      "section": "sport",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI1JTJGMDgl/MkYyMSUyRjIzMzMzODVfMjMzMzM4NV9j/ZnItY2x1ai1sb2dvLmpwZyZoYXNoPTIw/YWYwNjM0MWEyZGQ5YTliYTI1Y2NhYjRmOWYyODVh.jpg",
-      "publishedAt": "2026-12-09T20:05:51.000Z",
-      "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "Prosport"
-      ],
-      "variants": [
-        {
-          "source": "Digi Sport",
-          "title": "CFR Cluj a dat comunicat și a transmis ce urmează după depunctarea primită de la FRF",
-          "link": "https://www.digisport.ro/fotbal/liga-1/cfr-cluj-a-dat-comunicat-si-a-transmis-ce-urmeaza-dupa-depunctarea-primita-de-la-frf-4651775",
-          "publishedAt": "2026-12-09T20:05:51.000Z"
-        },
-        {
-          "source": "Prosport",
-          "title": "EXCLUSIV Prima reacție de la CFR Cluj după depunctarea bombă din Superliga: „Mergem la TAS!”",
-          "link": "https://www.prosport.ro/fotbal-intern/superliga/reactie-cfr-cluj-depunctare-superliga-tas-20585508",
-          "publishedAt": "2026-12-09T18:45:15.000Z"
-        }
-      ]
-    },
-    {
-      "id": "nici-petrolul-n-a-scapat-depunctare-drastica-si-pentru-ploiesteni-dupa-cfr-cluj-",
-      "title": "Nici Petrolul n-a scăpat! Depunctare drastică și pentru ploieșteni, după CFR Cluj",
-      "summary": "Nici Petrolul n-a scăpat! Depunctare drastică și pentru ploieșteni, după CFR Cluj",
-      "link": "https://www.digisport.ro/fotbal/liga-1/nici-petrolul-n-a-scapat-depunctare-drastica-si-pentru-ploiesteni-dupa-cfr-cluj-4651703",
-      "source": "Digi Sport",
-      "scope": "sport",
-      "bucket": "sport",
-      "section": "sport",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDcl/MkYyNCUyRjI4NjYzOTlfMjg2NjM5OV9Q/RVRST0xVTC1QTE9JRVNUSS1JTFVTVFJB/VElWLURJR0lTUE9SVC5qcGcmaGFzaD01/OTVjYTAwODQwN2ZkMjg3MDAwZmNhMTVhZGIzNWYzMw==.jpg",
-      "publishedAt": "2026-12-09T19:36:19.000Z",
-      "promoted": false,
-      "coverage": 2,
-      "alsoIn": [
-        "GSP"
-      ],
-      "variants": [
-        {
-          "source": "Digi Sport",
-          "title": "Nici Petrolul n-a scăpat! Depunctare drastică și pentru ploieșteni, după CFR Cluj",
-          "link": "https://www.digisport.ro/fotbal/liga-1/nici-petrolul-n-a-scapat-depunctare-drastica-si-pentru-ploiesteni-dupa-cfr-cluj-4651703",
-          "publishedAt": "2026-12-09T19:36:19.000Z"
-        },
-        {
-          "source": "GSP",
-          "title": "Nu doar CFR Cluj! Petrolul a primit și ea o depunctare drastică din partea FRF",
-          "link": "https://www.gsp.ro/fotbal/liga-1/petrolul-a-primit-si-ea-o-depunctare-drastica-1007897.html",
-          "publishedAt": "2026-12-09T19:08:28.000Z"
-        }
-      ]
-    },
-    {
-      "id": "arsenal-real-2-3-dortmund-inter-0-0-liverpool-porto-0-0-psv-atletico-0-1-acum-dg",
-      "title": "Arsenal-Real 2-3 / Dortmund-Inter 0-0 / Liverpool-Porto 0-0 / PSV-Atletico 0-1, ACUM, DGS 1, 2, 3, 4. Toate meciurile",
-      "summary": "Arsenal-Real 2-3 / Dortmund-Inter 0-0 / Liverpool-Porto 0-0 / PSV-Atletico 0-1, ACUM, DGS 1, 2, 3, 4. Toate meciurile",
-      "link": "https://www.digisport.ro/fotbal/champions-league/real-betis-como-1945-dgs-1-slovan-sahtior-1945-dgs-2-arsenal-real-2200-dgs-1-programul-etapei-6-din-ucl-4646563",
-      "source": "Digi Sport",
-      "scope": "sport",
-      "bucket": "sport",
-      "section": "sport",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwNyUyRjMxMTM5NDdfMzExMzk0N19w/cmV2aWV3LWNoYW1waW9ucy1sZWFndWUt/bG9nby1kaWdpc3BvcnQuanBnJmhhc2g9/MDM0NThmMmRkZTI2YmU2N2YzNWMyMThjMWI0NjQwZmI=.jpg",
-      "publishedAt": "2026-12-09T20:38:26.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "cfr-cluj-minus-11-puncte-frf-a-sanctionat-o-drastic-clubul-din-gruia-a-luat-deci",
-      "title": "CFR Cluj, MINUS 11 puncte: FRF a sancționat-o drastic! Clubul din Gruia a luat decizia: ”Este evident”",
-      "summary": "CFR Cluj, MINUS 11 puncte: FRF a sancționat-o drastic! Clubul din Gruia a luat decizia: ”Este evident”",
-      "link": "https://www.digisport.ro/fotbal/liga-1/cfr-cluj-minus-11-puncte-frf-a-sanctionat-o-drastic-clubul-din-gruia-a-luat-decizia-este-evident-4651539",
-      "source": "Digi Sport",
-      "scope": "sport",
-      "bucket": "sport",
-      "section": "sport",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTEl/MkYxMiUyRjMwNjUyNzlfMzA2NTI3OV9D/b2xhai1MT0dPLUNGUi5wbmcmaGFzaD03/Yzg1YWI2YjYzZGFhNmY5YmE2MTkwYjdhZmViMzAwMA==.png",
-      "publishedAt": "2026-12-09T20:38:18.000Z",
-      "promoted": false,
-      "coverage": 1,
-      "alsoIn": []
-    },
-    {
-      "id": "a-confirmat-ca-fcsb-negociaza-pentru-atacant-concurenta-serioasa-sunt-foarte-int",
-      "title": "A confirmat că FCSB negociază pentru atacant » Concurență serioasă: „Sunt foarte interesate”",
-      "summary": "Impresarul atacantului Nardin Mulahusejnovic (28 de ani), de la Vojvodina, a confirmat că cei de la FCSB negociază pentru transferul acestuia. Totuși, bucureștenii au concurență serioasă pentru semnătura acestuia. După…",
-      "link": "https://www.gsp.ro/fotbal/liga-1/fcsb-nardin-mulahusejovic-transfer-gigi-becali-1007912.html",
+      "id": "super-drop-marca-superbet-cota-2-00-pentru-gol-marcat-de-craiova-contra-lui-kair",
+      "title": "Super Drop marca Superbet: cotă 2.00 pentru gol marcat de Craiova contra lui Kairat!",
+      "summary": "Universitatea Craiova se deplasează, joi (ora 17:30), în Kazahstan pentru duelul cu Kairat Almaty, din etapa a cincea a grupei de Conference League, o partidă care-i poate asigura calificarea în faza următoare a…",
+      "link": "https://www.gsp.ro/comercial/advertorial/super-drop-marca-superbet-cota-200-pentru-gol-marcat-de-craiova-contra-lui-kairat-1008012.html",
       "source": "GSP",
       "scope": "sport",
       "bucket": "sport",
       "section": "sport",
-      "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/09122026/6694e786-bc86-481d-9321-fa800d78a89b.jpg?width=290&height=208",
-      "publishedAt": "2026-12-09T20:36:11.000Z",
+      "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/10122026/8d68973f-8fd0-442d-bab2-e4d85ba23f26.png?width=290&height=208",
+      "publishedAt": "2026-12-10T08:05:36.000Z",
+      "promoted": false,
+      "coverage": 2,
+      "alsoIn": [
+        "Digi Sport"
+      ],
+      "variants": [
+        {
+          "source": "GSP",
+          "title": "Super Drop marca Superbet: cotă 2.00 pentru gol marcat de Craiova contra lui Kairat!",
+          "link": "https://www.gsp.ro/comercial/advertorial/super-drop-marca-superbet-cota-200-pentru-gol-marcat-de-craiova-contra-lui-kairat-1008012.html",
+          "publishedAt": "2026-12-10T08:05:36.000Z"
+        },
+        {
+          "source": "Digi Sport",
+          "title": "(P) Super Drop marca Superbet: cotă 2.00 pentru gol marcat de Craiova contra lui Kairat!",
+          "link": "https://www.digisport.ro/special/p-super-drop-marca-superbet-cota-2-00-pentru-gol-marcat-de-craiova-contra-lui-kairat-4651365",
+          "publishedAt": "2026-12-09T16:44:52.000Z"
+        }
+      ]
+    },
+    {
+      "id": "fc-voluntari-a-reactionat-dupa-ce-gigi-becali-s-a-interesat-de-remus-gutea-digi-",
+      "title": "FC Voluntari a reacționat, după ce Gigi Becali s-a interesat de Remus Guțea",
+      "summary": "FC Voluntari a reacționat, după ce Gigi Becali s-a interesat de Remus Guțea",
+      "link": "https://www.digisport.ro/fotbal/liga-1/fc-voluntari-a-reactionat-dupa-ce-gigi-becali-s-a-interesat-de-remus-gutea-4652863",
+      "source": "Digi Sport",
+      "scope": "sport",
+      "bucket": "sport",
+      "section": "sport",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxMCUyRjMxMjA2OThfMzEyMDY5OF9G/Qy1WT0xVTlRBUkktQ0ZSLUNMVUotU1VQ/RVJMSUdBLVNVUEVSQkVULTI4XzExXzIw/MjYuanBnJmhhc2g9NmM2OTZmOTlkNDg1MjJkYjU3MmVkZjAwZmMyZGIxODU=.jpg",
+      "publishedAt": "2026-12-10T10:15:49.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "declaratii-gigi-becali-a-rabufnit-dupa-ce-a-auzit-ce-vrea-sa-schimbe-gica-hagi-i",
-      "title": "DECLARAȚII Gigi Becali a răbufnit după ce a auzit ce vrea să schimbe Gică Hagi în fotbalul românesc: „Asta nu!”",
-      "summary": "Gigi Becali a avut o intervenție furibundă după ce a auzit schimbarea drastică pe care vrea să o facă Gică Hagi în fotbalul românesc. Selecționerul României și-a pus în cap toți conducătorii din Superliga la ultima…",
-      "link": "https://www.prosport.ro/fotbal-intern/superliga/gigi-becali-reactie-dura-regula-u21-gica-hagi-propunere-20585561",
+      "id": "jackpot-spectaculos-la-joker-casino-peste-650-000-de-lei-la-slotul-20-super-hot-",
+      "title": "Jackpot spectaculos la Joker Casino: peste 650.000 de lei la slotul 20 Super Hot Bell Link",
+      "summary": "Un nou jackpot de șase cifre a fost înregistrat la Joker Casino! Jucătorul G. A. I. a obținut jackpotul Grand din sistemul Bell Link în cadrul unei sesiuni de joc la slotul 20 Super Hot, unul din cele mai populare…",
+      "link": "https://www.gsp.ro/comercial/advertorial/jackpot-spectaculos-la-joker-casino-peste-650000-de-lei-la-slotul-20-super-hot-bell-link-1008040.html",
+      "source": "GSP",
+      "scope": "sport",
+      "bucket": "sport",
+      "section": "sport",
+      "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/10122026/a09e18ef-2709-4157-8886-a06abf236458.jpg?width=290&height=208",
+      "publishedAt": "2026-12-10T10:14:44.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "dinamo-gog-live-video-dulaii-cauta-prima-victorie-din-faza-principala-a-ehf-cham",
+      "title": "Dinamo - GOG Live Video | ”Dulăii” caută prima victorie din faza principală a EHF Champions League",
+      "summary": "Dinamo - GOG Live Video | ”Dulăii” caută prima victorie din faza principală a EHF Champions League",
+      "link": "https://www.digisport.ro/handbal/dinamo-gog-live-video-dulaii-cauta-prima-victorie-din-faza-principala-a-ehf-champions-league-4652833",
+      "source": "Digi Sport",
+      "scope": "sport",
+      "bucket": "sport",
+      "section": "sport",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxMCUyRjMxMjA3MTVfMzEyMDcxNV9E/aW5hbW8taGFuZGJhbC5qcGcmaGFzaD1i/NjdmNzI5NDUzMmI0NTI5YmU3MjcwM2IxZDllZTI1NA==.jpg",
+      "publishedAt": "2026-12-10T10:14:35.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "dupa-cfr-si-petrolul-inca-o-echipa-din-superliga-ar-urma-sa-fie-depunctata-digi-",
+      "title": "După CFR și Petrolul, încă o echipă din SuperLiga ar urma să fie depunctată",
+      "summary": "Miercuri, 9 decembrie, Comisia de Disciplină din cadrul FRF a luat două măsuri drastice: CFR Cluj a fost sancționată cu 11 de puncte, iar Petrolul a fost penalizată cu 8 puncte.",
+      "link": "https://www.digisport.ro/fotbal/liga-1/dupa-cfr-si-petrolul-inca-o-echipa-din-superliga-ar-urma-sa-fie-depunctata-4652835",
+      "source": "Digi Sport",
+      "scope": "sport",
+      "bucket": "sport",
+      "section": "sport",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDcl/MkYyMSUyRjI4NjIxNDVfMjg2MjE0NV9s/b2dvLXN1cGVybGlnYS5wbmcmaGFzaD1k/MTg5MTQzNWFmZTI5OGFjMDM3MTg0ZTBhMTQ0MmY5Ng==.png",
+      "publishedAt": "2026-12-10T10:09:19.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "antrenoarea-danemarcei-a-descris-echipa-romaniei-in-doar-4-cuvinte-inaintea-duel",
+      "title": "Antrenoarea Danemarcei a descris echipa României în doar 4 cuvinte, înaintea duelului de la EURO 2026",
+      "summary": "Antrenoarea Danemarcei a descris echipa României în doar 4 cuvinte, înaintea duelului de la EURO 2026",
+      "link": "https://www.digisport.ro/handbal/antrenoarea-danemarcei-a-descris-echipa-romaniei-in-doar-4-cuvinte-inaintea-duelului-de-la-euro-2026-4652823",
+      "source": "Digi Sport",
+      "scope": "sport",
+      "bucket": "sport",
+      "section": "sport",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI0JTJGMDcl/MkYxNSUyRjIwMjUzMDRfMjAyNTMwNF9o/ZWxsZS10aG9tc2VuLmpwZyZoYXNoPTFh/NGIxNWI2ZDAyYTNmNzM1MWZjYzVkNTFiNTczYTM3.jpg",
+      "publishedAt": "2026-12-10T10:07:21.000Z",
+      "promoted": false,
+      "coverage": 1,
+      "alsoIn": []
+    },
+    {
+      "id": "radu-dragusin-a-dezvaluit-ce-face-cu-cei-care-il-jignesc-pe-internet-nu-au-curaj",
+      "title": "Radu Drăgușin a dezvăluit ce face cu cei care îl jignesc pe internet: „Nu au curajul să-mi spună în față”",
+      "summary": "Pe rețelele de socializare, sportivii au o mulțime de fani, dar se lovesc adesea și de critici. Unii sunt afectați, în timp ce alții aleg să le ignore, pur și simplu. Recent, Radu Drăgușin (24 de ani) a luat parte la un…",
+      "link": "https://www.prosport.ro/fotbal-extern/radu-dragusin-jigniri-online-20585802",
       "source": "Prosport",
       "scope": "sport",
       "bucket": "sport",
       "section": "sport",
-      "image": "https://www.prosport.ro/wp-content/uploads/2026/12/gigi-becali-reactie-dura-regula-u21-gica-hagi-propunere.jpg",
-      "publishedAt": "2026-12-09T20:27:14.000Z",
+      "image": "https://www.prosport.ro/wp-content/uploads/2026/12/radu-dragusin-a-dezvaluit-ce-face-cu-cei-care-il-jignesc-pe-internet-nu-au-curajul-sa-mi-spuna-in-fata.jpg",
+      "publishedAt": "2026-12-10T10:05:57.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "out-prima-echipa-eliminata-matematic-din-uefa-champions-league-0-6-si-1-22-digi-",
-      "title": "OUT! Prima echipă eliminată matematic din UEFA Champions League: 0/6 și 1:22",
-      "summary": "OUT! Prima echipă eliminată matematic din UEFA Champions League: 0/6 și 1:22",
-      "link": "https://www.digisport.ro/fotbal/champions-league/out-prima-echipa-eliminata-matematic-din-uefa-champions-league-0-6-si-122-4651769",
-      "source": "Digi Sport",
+      "id": "fosta-finalista-de-la-wimbledon-vacanta-exotica-pe-insula-miliardarului-m-as-put",
+      "title": "Fosta finalistă de la Wimbledon, vacanță exotică pe insula miliardarului: „M-aș putea obișnui cu asta”",
+      "summary": "Eugenie Bouchard (32 de ani), fosta finalistă la Wimbledon în 2014 și rivală a Simonei Halep în perioada în care românca evolua la cel mai înalt nivel al circuitului WTA, și-a petrecut vacanța pe insula miliardului…",
+      "link": "https://www.gsp.ro/sporturi/tenis/fosta-finalista-wimbledon-vacanta-exotica-insula-miliardarului-eugenie-bouchard-1008036.html",
+      "source": "GSP",
       "scope": "sport",
       "bucket": "sport",
       "section": "sport",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwOSUyRjMxMjAxNTFfMzEyMDE1MV9w/cm9maW1lZGlhLTExNTg5MjQxNDEuanBn/Jmhhc2g9N2FlZjEyM2E3NzUxZjVmYmZjNWFlY2MzNWJiOTEwMGM=.jpg",
-      "publishedAt": "2026-12-09T20:23:53.000Z",
+      "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/10122026/9a66a834-d737-4240-9404-50f200fc401c.png?width=290&height=208",
+      "publishedAt": "2026-12-10T10:03:11.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "moment-omagial-dedicat-lui-diogo-jota-inainte-de-liverpool-fc-porto-rute-cardoso",
-      "title": "Moment omagial dedicat lui Diogo Jota, înainte de Liverpool - FC Porto. Rute Cardoso, prezentă",
-      "summary": "Moment omagial dedicat lui Diogo Jota, înainte de Liverpool - FC Porto. Rute Cardoso, prezentă",
-      "link": "https://www.digisport.ro/fotbal/champions-league/moment-omagial-dedicat-lui-diogo-jota-inainte-de-liverpool-fc-porto-rute-cardoso-prezenta-4651801",
+      "id": "brighton-as-monaco-22-00-live-video-dgs-2-programul-etapei-5-si-clasamentul-din-",
+      "title": "Brighton - AS Monaco, 22:00, LIVE VIDEO, DGS 2. Programul etapei 5 și clasamentul din Conference League",
+      "summary": "Brighton - AS Monaco, 22:00, LIVE VIDEO, DGS 2. Programul etapei 5 și clasamentul din Conference League",
+      "link": "https://www.digisport.ro/fotbal/conference-league/brighton-as-monaco-2200-live-video-dgs-2-programul-etapei-5-si-clasamentul-din-conference-league-4652827",
       "source": "Digi Sport",
       "scope": "sport",
       "bucket": "sport",
       "section": "sport",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwOSUyRjMxMjAxNTVfMzEyMDE1NV90/cmljb3VyaS1kaW9nby1qb3RhLmpwZWcm/aGFzaD00ZjU2OGQ3ZjM4MWVhMmNjZDA1OGU1MjBmM2M5MjBiMw==.jpeg",
-      "publishedAt": "2026-12-09T20:23:37.000Z",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMDIl/MkYyNyUyRjI2MDg0NTRfMjYwODQ1NF9j/b25mZXJlbmNlLnBuZyZoYXNoPWE0ZjRk/MWQ4NDgxMGZmZmQ2YjZlMzczNDc3NWQ3OTZh.png",
+      "publishedAt": "2026-12-10T10:01:40.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "mbappe-si-diomande-real-madrid-doua-goluri-in-primele-patru-minute-cu-arsenal-di",
-      "title": "Mbappe și Diomande: Real Madrid, două goluri în primele patru minute cu Arsenal!",
-      "summary": "Mbappe și Diomande: Real Madrid, două goluri în primele patru minute cu Arsenal!",
-      "link": "https://www.digisport.ro/fotbal/champions-league/mbappe-si-diomande-real-madrid-doua-goluri-in-primele-patru-minute-cu-arsenal-4651835",
+      "id": "razvan-burleanu-i-a-dat-raspunsul-final-lui-gica-hagi-dupa-schimbarea-ceruta-pub",
+      "title": "Răzvan Burleanu i-a dat răspunsul final lui Gică Hagi, după schimbarea cerută public de selecționer",
+      "summary": "Răzvan Burleanu i-a dat răspunsul final lui Gică Hagi, după schimbarea cerută public de selecționer",
+      "link": "https://www.digisport.ro/fotbal/echipa-nationala/razvan-burleanu-i-a-dat-raspunsul-final-lui-gica-hagi-dupa-schimbarea-ceruta-public-de-selectioner-4652829",
       "source": "Digi Sport",
       "scope": "sport",
       "bucket": "sport",
       "section": "sport",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwOSUyRjMxMjAxNjdfMzEyMDE2N19k/aW9tYW5kZS1tYmFwcGUucG5nJmhhc2g9/N2ZhNGM1ZjdiNTRkODM2MDg5MTg3OTY1ODI0NzlmZDU=.png",
-      "publishedAt": "2026-12-09T20:18:52.000Z",
+      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYxMCUyRjMxMjA2ODZfMzEyMDY4Nl9y/YXp2YW4tYnVybGVhbnUtZ2ljYS1oYWdp/LWZyZi5qcGcmaGFzaD00NWQzY2E4M2FiZTBjNzc4OWJkZTJiMDEyNWQ0ZjRjYg==.jpg",
+      "publishedAt": "2026-12-10T10:00:04.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
     },
     {
-      "id": "betis-como-0-0-trei-bare-un-rosu-anulat-si-intensitate-in-etapa-a-6-a-din-uefa-c",
-      "title": "Betis - Como 0-0. Trei bare, un ”roșu” anulat și intensitate în etapa a 6-a din UEFA Champions League",
-      "summary": "Betis - Como 0-0. Trei bare, un ”roșu” anulat și intensitate în etapa a 6-a din UEFA Champions League",
-      "link": "https://www.digisport.ro/fotbal/champions-league/betis-como-0-0-trei-bare-un-rosu-anulat-si-intensitate-in-etapa-a-6-a-din-uefa-champions-league-4651715",
-      "source": "Digi Sport",
+      "id": "elias-charalambous-dezvaluiri-despre-situatia-lui-cu-mihai-pintilii-a-fost-o-mar",
+      "title": "Elias Charalambous, dezvăluiri despre situația lui cu Mihai Pintilii: „A fost o marfă bună de vândut la început”",
+      "summary": "Elias Charalambous, 46 de ani, a explicat pentru GSP.ro cum a decurs relația profesională dintre el și Mihai Pintilii, 41 de ani, și de ce a plecat românul de la Levadiakos Elias Charalambous, 46 de ani, a preluat vara…",
+      "link": "https://www.gsp.ro/fotbal/liga-1/elias-charalambous-dezvaluiri-despre-situatia-lui-cu-mihai-pintilii-a-fost-o-marfa-buna-de-vandut-la-inceput-1008037.html",
+      "source": "GSP",
       "scope": "sport",
       "bucket": "sport",
       "section": "sport",
-      "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTAxZGlnaXMucmNzLXJkcy5y/byUyRnN0b3JhZ2UlMkYyMDI2JTJGMTIl/MkYwOSUyRjMxMjAxNDRfMzEyMDE0NF9C/ZXRpcy1Db21vLmpwZyZoYXNoPWZkNmM3/NWJiMmU5YzRiZjFkM2Q4OGVmNDQwMWQ2ZWU3.jpg",
-      "publishedAt": "2026-12-09T20:05:08.000Z",
+      "image": "https://sportal365images.com/autocrop/smp-images-production/gsp.ro/10122026/08271186-efbe-431d-9770-d22e165f4003.jpg?width=290&height=208",
+      "publishedAt": "2026-12-10T09:56:10.000Z",
       "promoted": false,
       "coverage": 1,
       "alsoIn": []
